@@ -5,7 +5,40 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abhay Prajapati</title>
+  <title>Abhay Prajapati — Portfolio, Projects &amp; Resume</title>
+  <meta name="description" content="Portfolio of Abhay Prajapati, full-stack developer and UI/UX designer from Ahmedabad: projects, work experience at KiarX, education, skills, certifications and contact.">
+  <meta name="author" content="Abhay Prajapati">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://www.abhayprajapati.in/portfolio/">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Abhay Prajapati">
+  <meta property="og:title" content="Abhay Prajapati — Portfolio, Projects &amp; Resume">
+  <meta property="og:description" content="Projects, experience, skills and resume of Abhay Prajapati, full-stack developer and UI/UX designer.">
+  <meta property="og:url" content="https://www.abhayprajapati.in/portfolio/">
+  <meta property="og:image" content="https://www.abhayprajapati.in/assets/brand/og-image.png">
+  <meta property="og:image:width" content="1500">
+  <meta property="og:image:height" content="788">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@abhaypry">
+  <meta name="twitter:image" content="https://www.abhayprajapati.in/assets/brand/og-image.png">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://www.abhayprajapati.in/portfolio/",
+    "name": "Abhay Prajapati — Portfolio",
+    "isPartOf": { "@id": "https://www.abhayprajapati.in/#website" },
+    "mainEntity": { "@id": "https://www.abhayprajapati.in/#person" },
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.abhayprajapati.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://www.abhayprajapati.in/portfolio/" }
+      ]
+    }
+  }
+  </script>
 
   <!--
     - favicon
@@ -23,9 +56,109 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!--
+    - 3D entrance when arriving from the homepage's Portfolio button
+  -->
+  <style>
+    html.warp-in body { overflow-x: hidden; }
+    html.warp-in body > main {
+      animation: warpIn 1s cubic-bezier(.2, .8, .2, 1) both;
+      transform-origin: 50% 40vh;
+    }
+    @keyframes warpIn {
+      0%   { transform: perspective(1400px) translateZ(-900px) rotateX(-14deg) rotateY(38deg) translateX(30%); filter: blur(6px); opacity: 0; }
+      60%  { filter: blur(0); opacity: 1; }
+      100% { transform: perspective(1400px); filter: none; opacity: 1; }
+    }
+    html.warp-in body::after {
+      content: '';
+      position: fixed; inset: 0; z-index: 9999; pointer-events: none;
+      background: url(../assets/brand/logo.svg) center / 150px no-repeat,
+                  radial-gradient(circle at 50% 50%, rgba(59, 130, 246, .18), #000 62%);
+      animation: warpCover .7s ease forwards;
+    }
+    @keyframes warpCover {
+      0%   { opacity: 1; background-size: 150px, auto; }
+      100% { opacity: 0; background-size: 900px, auto; }
+    }
+    /* back-to-home button */
+    .back-home {
+      position: fixed; z-index: 20;
+      top: 12px; left: max(12px, calc(50% - 600px));
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px 6px 6px;
+      background: hsla(240, 2%, 12%, .85);
+      border: 1px solid var(--jet);
+      border-radius: 999px;
+      color: var(--light-gray);
+      font-family: var(--ff-poppins); font-size: 13px; font-weight: 500;
+      box-shadow: 0 8px 20px hsla(0, 0%, 0%, .35);
+      -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+      transition: color .25s, border-color .25s, transform .25s;
+    }
+    .back-home .bh-icon {
+      width: 26px; height: 26px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: #000; border: 1px solid var(--jet);
+      transition: transform .35s cubic-bezier(.2, .8, .2, 1), border-color .25s;
+    }
+    .back-home .bh-icon img { width: 22px; height: 22px; }
+    .back-home ion-icon { font-size: 15px; transition: transform .25s; }
+    .back-home:hover { color: var(--orange-yellow-crayola); border-color: var(--vegas-gold); }
+    .back-home:hover ion-icon { transform: translateX(-3px); }
+    .back-home:hover .bh-icon { border-color: var(--vegas-gold); }
+    .back-home:focus-visible { outline: 2px solid var(--orange-yellow-crayola); outline-offset: 3px; }
+    @media (max-width: 579px) { main { margin-top: 64px; } }
+
+    /* exit animation back to the homepage */
+    body.warping-back { overflow: hidden; }
+    body.warping-back > main { animation: mainOut .9s cubic-bezier(.7, 0, .3, 1) forwards; }
+    body.warping-back .back-home { animation: bhOut .4s ease forwards; }
+    @keyframes mainOut {
+      0%   { transform: perspective(1400px); filter: none; opacity: 1; }
+      35%  { transform: perspective(1400px) translateZ(-160px) rotateX(8deg) rotateY(6deg); opacity: 1; }
+      100% { transform: perspective(1400px) translateZ(-900px) rotateX(18deg) rotateY(38deg) translateX(30%); filter: blur(6px); opacity: 0; }
+    }
+    @keyframes bhOut { to { transform: translateY(-140%); opacity: 0; } }
+    body.warping-back::after {
+      content: ''; position: fixed; inset: 0; z-index: 9999; pointer-events: none;
+      background: url(../assets/brand/logo.svg) center / 150px no-repeat,
+                  radial-gradient(circle at 50% 50%, rgba(59, 130, 246, .18), #000 62%);
+      animation: coverIn .9s ease forwards;
+    }
+    @keyframes coverIn {
+      0%   { opacity: 0; background-size: 900px, auto; }
+      60%  { opacity: 1; }
+      100% { opacity: 1; background-size: 150px, auto; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html.warp-in body > main, html.warp-in body::after { animation: none; }
+      html.warp-in body::after { display: none; }
+    }
+  </style>
+  <script>
+    try {
+      if (sessionStorage.getItem('ap-warp') === '1') {
+        sessionStorage.removeItem('ap-warp');
+        document.documentElement.classList.add('warp-in');
+        setTimeout(function () { document.documentElement.classList.remove('warp-in'); }, 1100);
+      }
+    } catch (e) {}
+  </script>
 </head>
 
 <body>
+
+  <!--
+    - back to homepage
+  -->
+  <a class="back-home" href="../" aria-label="Back to homepage">
+    <ion-icon name="arrow-back-outline" aria-hidden="true"></ion-icon>
+    <span class="bh-icon"><img src="../assets/brand/logo.svg" alt=""></span>
+    <span>Home</span>
+  </a>
 
   <!--
     - #MAIN
@@ -1327,6 +1460,29 @@
       100% { transform:translate(-50%,-100%) scale(1); opacity:0; }
     }
   </style>
+
+  <script src="../assets/brand/warp-sound.js"></script>
+  <script>
+    (function () {
+      var back = document.querySelector('.back-home');
+      if (!back) return;
+      // opened straight from disk: a folder link won't load its index.html
+      if (location.protocol === 'file:') back.setAttribute('href', '../index.html');
+      back.addEventListener('click', function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
+        var href = back.getAttribute('href');
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) { location.href = href; return; }
+        if (window.playWarpSound) playWarpSound();
+        var main = document.querySelector('body > main');
+        if (main) main.style.transformOrigin = '50% ' + (window.scrollY + window.innerHeight / 2) + 'px';
+        document.body.classList.add('warping-back');
+        try { sessionStorage.setItem('ap-warp-back', '1'); } catch (err) {}
+        setTimeout(function () { location.href = href; }, 950);
+      });
+      window.addEventListener('pageshow', function (e) { if (e.persisted) document.body.classList.remove('warping-back'); });
+    })();
+  </script>
 
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
