@@ -1,0 +1,41 @@
+# Site settings — GitHub Pages builds the blog from this with Jekyll.
+title: Abhay Prajapati
+description: Thoughts, notes and lessons from Abhay Prajapati, a full-stack developer and UI/UX designer from Ahmedabad, India.
+url: https://www.abhayprajapati.in
+baseurl: ""
+lang: en
+locale: en_IN
+timezone: Asia/Kolkata
+
+author:
+  name: Abhay Prajapati
+  url: https://www.abhayprajapati.in/
+  twitter: abhaypry
+
+# Every post lives at /blog/<post-name>/
+permalink: /blog/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+
+# RSS feed for the blog: /blog/feed.xml
+feed:
+  path: blog/feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - BLOGGING.md
+  - LICENSE
+  - .claude

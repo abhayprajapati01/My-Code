@@ -1,17 +1,42 @@
+---
+layout: null
+sitemap: false
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.abhayprajapati.in/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.abhayprajapati.in/assets/gallery/abhay-rooftop.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.abhayprajapati.in/assets/brand/og-image.png</image:loc></image:image>
+    <image:image><image:loc>https://www.abhayprajapati.in/assets/gallery/abhay-window.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.abhayprajapati.in/assets/gallery/abhay-striped-shirt.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.abhayprajapati.in/portfolio/assets/images/Abhay_Image.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.abhayprajapati.in/assets/brand/og-image.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.abhayprajapati.in/portfolio/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.abhayprajapati.in/portfolio/assets/images/avatar-logo.png</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://www.abhayprajapati.in/blog/</loc>
+    <lastmod>{% if site.posts.size > 0 %}{{ site.posts.first.last_modified_at | default: site.posts.first.date | date: '%Y-%m-%d' }}{% else %}2026-12-19{% endif %}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+{%- for post in site.posts %}
+  <url>
+    <loc>{{ post.url | absolute_url }}</loc>
+    <lastmod>{{ post.last_modified_at | default: post.date | date: '%Y-%m-%d' }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    {%- if post.image %}
+    <image:image><image:loc>{{ post.image | absolute_url }}</image:loc></image:image>
+    {%- endif %}
+  </url>
+{%- endfor %}
 </urlset>

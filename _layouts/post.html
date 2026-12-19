@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include blog-head.html %}
+{%- assign words = content | number_of_words -%}
+{%- assign minutes = words | divided_by: 200 | plus: 1 -%}
+{%- if page.description -%}
+  {%- assign post_desc = page.description -%}
+{%- else -%}
+  {%- assign post_desc = page.excerpt | strip_html | normalize_whitespace | truncate: 160 -%}
+{%- endif -%}
+{%- if page.image -%}
+  {%- assign post_image = page.image | absolute_url -%}
+{%- else -%}
+  {%- assign post_image = '/assets/brand/og-image.jpg' | absolute_url -%}
+{%- endif %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": {{ page.url | absolute_url | append: '#article' | jsonify }},
+        "headline": {{ page.title | jsonify }},
+        "description": {{ post_desc | jsonify }},
+        "image": {{ post_image | jsonify }},
+        "url": {{ page.url | absolute_url | jsonify }},
+        "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
+        "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+        "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+        "wordCount": {{ words }},
+        "inLanguage": "en",
+        "keywords": {{ page.tags | jsonify }},
+        "isPartOf": { "@type": "Blog", "@id": "https://www.abhayprajapati.in/blog/#blog", "name": "Abhay Prajapati — Blog", "url": "https://www.abhayprajapati.in/blog/" },
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.abhayprajapati.in/#person",
+          "name": "Abhay Prajapati",
+          "url": "https://www.abhayprajapati.in/",
+          "sameAs": [
+            "https://github.com/abhaypry",
+            "https://www.linkedin.com/in/abhaypr/",
+            "https://x.com/abhaypry",
+            "https://www.instagram.com/abhaypry/",
+            "https://leetcode.com/u/abhaypry/"
+          ]
+        },
+        "publisher": { "@id": "https://www.abhayprajapati.in/#person" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.abhayprajapati.in/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.abhayprajapati.in/blog/" },
+          { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }} }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+{% include blog-nav.html %}
+  <main id="main" class="wrap post-wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a>
+    </nav>
+
+    <article class="post">
+      <header class="post-head">
+        {%- if page.tags.size > 0 %}
+        <ul class="tags" aria-label="Topics">
+          {%- for tag in page.tags %}<li>{{ tag }}</li>{% endfor %}
+        </ul>
+        {%- endif %}
+        <h1>{{ page.title }}</h1>
+        {%- if page.description %}
+        <p class="dek">{{ page.description }}</p>
+        {%- endif %}
+        <div class="byline">
+          <img src="/portfolio/assets/images/avatar-logo.png" alt="" width="36" height="36">
+          <span>
+            <b>Abhay Prajapati</b>
+            <small>
+              <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time>
+              · {{ minutes }} min read
+            </small>
+          </span>
+        </div>
+      </header>
+
+      {%- if page.image %}
+      <figure class="post-cover">
+        <img src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}">
+      </figure>
+      {%- endif %}
+
+      <div class="prose">
+{{ content }}
+      </div>
+    </article>
+
+    <aside class="author-card" aria-label="About the author">
+      <img src="/portfolio/assets/images/avatar-logo.png" alt="Abhay Prajapati" width="64" height="64" loading="lazy">
+      <div>
+        <p class="eyebrow">Written by</p>
+        <p class="author-name"><a href="/">Abhay Prajapati</a></p>
+        <p>Full-stack developer, app developer and UI/UX designer from Ahmedabad, India. I build with Angular, TypeScript, PHP and Flutter, and write here about what I learn along the way.</p>
+        <p class="author-links">
+          <a href="https://github.com/abhaypry" rel="me noopener" target="_blank">GitHub</a>
+          <a href="https://www.instagram.com/abhaypry/" rel="me noopener" target="_blank">Instagram</a>
+          <a href="https://www.linkedin.com/in/abhaypr/" rel="me noopener" target="_blank">LinkedIn</a>
+          <a href="https://x.com/abhaypry" rel="me noopener" target="_blank">X</a>
+          <a href="/portfolio/">Portfolio</a>
+        </p>
+      </div>
+    </aside>
+
+    {%- if page.previous or page.next %}
+    <nav class="post-nav" aria-label="More posts">
+      {%- if page.previous %}
+      <a class="prev" href="{{ page.previous.url }}"><small>← Older</small><span>{{ page.previous.title }}</span></a>
+      {%- else %}<span></span>{% endif %}
+      {%- if page.next %}
+      <a class="next" href="{{ page.next.url }}"><small>Newer →</small><span>{{ page.next.title }}</span></a>
+      {%- endif %}
+    </nav>
+    {%- endif %}
+
+    <p class="back"><a href="/blog/">← All posts</a></p>
+  </main>
+{% include blog-footer.html %}
+</body>
+</html>

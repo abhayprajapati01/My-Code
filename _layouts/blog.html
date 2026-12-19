@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include blog-head.html %}
+{%- if page.schema %}
+  <script type="application/ld+json">{{ page.schema }}</script>
+{%- endif %}
+</head>
+<body>
+{% include blog-nav.html %}
+  <main id="main">
+{{ content }}
+  </main>
+{% include blog-footer.html %}
+</body>
+</html>

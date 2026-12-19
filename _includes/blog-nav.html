@@ -1,0 +1,11 @@
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="/" aria-label="Abhay Prajapati home">
+      <span class="logo-mark"><img src="/assets/brand/logo.svg" alt="" width="30" height="30"></span>
+      <span>abhayprajapati</span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-link{% if page.url == '/blog/' or page.layout == 'post' %} is-active{% endif %}" href="/blog/">Blog</a>
+      <a class="nav-link" href="/portfolio/">Portfolio</a>
+      <a class="btn-dark" href="/#contact">Let's talk <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </nav>

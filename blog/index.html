@@ -1,0 +1,65 @@
+---
+layout: blog
+title: Blog — Abhay Prajapati
+description: Thoughts, notes and lessons from Abhay Prajapati, a full-stack developer and UI/UX designer from Ahmedabad, India, on building software, design and growing as a developer.
+---
+{%- capture blog_schema -%}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Blog",
+      "@id": "https://www.abhayprajapati.in/blog/#blog",
+      "name": "Abhay Prajapati — Blog",
+      "url": "https://www.abhayprajapati.in/blog/",
+      "description": {{ page.description | jsonify }},
+      "inLanguage": "en",
+      "author": { "@type": "Person", "@id": "https://www.abhayprajapati.in/#person", "name": "Abhay Prajapati", "url": "https://www.abhayprajapati.in/" },
+      "blogPost": [
+        {%- for post in site.posts -%}
+        { "@type": "BlogPosting", "headline": {{ post.title | jsonify }}, "url": {{ post.url | absolute_url | jsonify }}, "datePublished": {{ post.date | date_to_xmlschema | jsonify }} }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.abhayprajapati.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.abhayprajapati.in/blog/" }
+      ]
+    }
+  ]
+}
+{%- endcapture -%}
+<script type="application/ld+json">{{ blog_schema }}</script>
+
+    <section class="wrap blog-hero">
+      <span class="badge">Blog</span>
+      <h1>Thoughts, notes and lessons.</h1>
+      <p>I'm Abhay Prajapati, a full-stack developer and UI/UX designer from Ahmedabad. This is where I write about what I build, what I learn, and what I think about along the way.</p>
+      <p class="hero-links"><a href="/blog/feed.xml">Subscribe via RSS</a> · <a href="/portfolio/">See my work</a></p>
+    </section>
+
+    <section class="wrap post-list" aria-label="All posts">
+      {%- if site.posts.size == 0 %}
+      <p class="empty">First post coming soon.</p>
+      {%- endif %}
+      {%- for post in site.posts %}
+      {%- assign words = post.content | number_of_words -%}
+      {%- assign minutes = words | divided_by: 200 | plus: 1 %}
+      <article class="post-card">
+        <a href="{{ post.url }}">
+          <div class="meta">
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b %Y' }}</time>
+            <span>· {{ minutes }} min read</span>
+          </div>
+          <h2>{{ post.title }}</h2>
+          <p>{% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | normalize_whitespace | truncate: 180 }}{% endif %}</p>
+          {%- if post.tags.size > 0 %}
+          <ul class="tags">{% for tag in post.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+          {%- endif %}
+          <span class="read">Read post →</span>
+        </a>
+      </article>
+      {%- endfor %}
+    </section>

@@ -1,3 +1,6 @@
+---
+# Processed by Jekyll so the Blog tab can list real posts.
+---
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,6 +8,8 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com/ionicons@7.1.0/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.web3forms.com https://unpkg.com/ionicons@7.1.0/; frame-src 'self' https://www.google.com; object-src 'none'; base-uri 'self'; form-action https://api.web3forms.com; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Abhay Prajapati — Portfolio, Projects &amp; Resume</title>
   <meta name="description" content="Portfolio of Abhay Prajapati, full-stack developer and UI/UX designer from Ahmedabad: projects, work experience at KiarX, education, skills, certifications and contact.">
   <meta name="author" content="Abhay Prajapati">
@@ -15,12 +20,23 @@
   <meta property="og:title" content="Abhay Prajapati — Portfolio, Projects &amp; Resume">
   <meta property="og:description" content="Projects, experience, skills and resume of Abhay Prajapati, full-stack developer and UI/UX designer.">
   <meta property="og:url" content="https://www.abhayprajapati.in/portfolio/">
-  <meta property="og:image" content="https://www.abhayprajapati.in/assets/brand/og-image.png">
+  <meta property="og:image" content="https://www.abhayprajapati.in/assets/brand/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Abhay Prajapati — Full-Stack Developer and UI/UX Designer">
+  <meta property="og:locale" content="en_IN">
   <meta property="og:image:width" content="1500">
   <meta property="og:image:height" content="788">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@abhaypry">
-  <meta name="twitter:image" content="https://www.abhayprajapati.in/assets/brand/og-image.png">
+  <meta name="twitter:site" content="@abhaypry">
+  <meta name="twitter:title" content="Abhay Prajapati — Portfolio, Projects &amp; Resume">
+  <meta name="twitter:description" content="Projects, experience, skills and resume of Abhay Prajapati, full-stack developer and UI/UX designer.">
+  <meta name="twitter:image" content="https://www.abhayprajapati.in/assets/brand/og-image.jpg">
+  <link rel="me" href="https://github.com/abhaypry">
+  <link rel="me" href="https://www.instagram.com/abhaypry/">
+  <link rel="me" href="https://www.linkedin.com/in/abhaypr/">
+  <link rel="me" href="https://x.com/abhaypry">
+  <link rel="me" href="https://leetcode.com/u/abhaypry/">
   <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
   <script type="application/ld+json">
   {
@@ -29,7 +45,25 @@
     "url": "https://www.abhayprajapati.in/portfolio/",
     "name": "Abhay Prajapati — Portfolio",
     "isPartOf": { "@id": "https://www.abhayprajapati.in/#website" },
-    "mainEntity": { "@id": "https://www.abhayprajapati.in/#person" },
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://www.abhayprajapati.in/#person",
+      "name": "Abhay Prajapati",
+      "alternateName": "abhaypry",
+      "url": "https://www.abhayprajapati.in/",
+      "image": "https://www.abhayprajapati.in/assets/gallery/abhay-rooftop.jpg",
+      "jobTitle": "Full-Stack Developer & UI/UX Designer",
+      "worksFor": { "@type": "Organization", "name": "KiarX — Uddeshya Technologies" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "U.V. Patel College of Engineering" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Ahmedabad", "addressRegion": "Gujarat", "addressCountry": "IN" },
+      "sameAs": [
+        "https://github.com/abhaypry",
+        "https://www.linkedin.com/in/abhaypr/",
+        "https://x.com/abhaypry",
+        "https://www.instagram.com/abhaypry/",
+        "https://leetcode.com/u/abhaypry/"
+      ]
+    },
     "breadcrumb": {
       "@type": "BreadcrumbList",
       "itemListElement": [
@@ -43,7 +77,7 @@
   <!--
     - favicon
   -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <link rel="icon" type="image/svg+xml" href="../assets/brand/favicon.svg">
 
   <!--
     - custom css link
@@ -111,6 +145,11 @@
     .back-home:focus-visible { outline: 2px solid var(--orange-yellow-crayola); outline-offset: 3px; }
     @media (max-width: 579px) { main { margin-top: 64px; } }
 
+    /* link from the Blog tab to the full blog */
+    .blog-all-link { margin-top: 24px; font-size: var(--fs-6, 14px); }
+    .blog-all-link a { color: var(--orange-yellow-crayola); font-weight: 500; }
+    .blog-all-link a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
     /* exit animation back to the homepage */
     body.warping-back { overflow: hidden; }
     body.warping-back > main { animation: mainOut .9s cubic-bezier(.7, 0, .3, 1) forwards; }
@@ -175,13 +214,13 @@
       <div class="sidebar-info">
           
         <figure class="avatar-box">
-          <img src="./assets/images/logo.ico" alt="Richard hanrick" width="80">
+          <img src="./assets/images/avatar-logo.png" alt="Abhay Prajapati avatar" width="80" height="80">
           <span class="active-status" title="Available for work!">
 </span>
         </figure>
 
         <div class="info-content">
-          <h1 class="name" title="Richard hanrick">Abhay Prajapati</h1>
+          <h1 class="name" title="Abhay Prajapati">Abhay Prajapati</h1>
 
           <div class="title-group">
             <p class="title">Full Stack Dev</p>
@@ -480,7 +519,7 @@
 
             <div class="modal-img-wrapper">
               <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
+                <img src="./assets/images/avatar-1.png" alt="" width="80" data-modal-img>
               </figure>
 
               <img src="./assets/images/icon-quote.svg" alt="quote icon">
@@ -488,19 +527,11 @@
 
             <div class="modal-content">
 
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
+              <h4 class="h3 modal-title" data-modal-title></h4>
 
-              <time datetime="2021-06-14">14 June, 2021</time>
 
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
+
+              <div data-modal-text></div>
 
             </div>
 
@@ -521,61 +552,61 @@
 
             <li class="clients-item">
               <a href="#">
-                <img src="./assets/images/Claude.svg" alt="client logo">
+                <img src="./assets/images/Claude.svg" alt="Claude" title="Claude" loading="lazy">
               </a>
             </li>
 
             <li class="clients-item">
               <a href="#">
-                <img src="./assets/images/Dart.svg" alt="client logo">
+                <img src="./assets/images/Dart.svg" alt="Dart" title="Dart" loading="lazy">
               </a>
             </li>
 
             <li class="clients-item">
               <a href="#">
-                <img src="./assets/images/Flutter.svg" alt="client logo">
+                <img src="./assets/images/Flutter.svg" alt="Flutter" title="Flutter" loading="lazy">
               </a>
             </li>
 
             <li class="clients-item">
               <a href="#">
-                <img src="./assets/images/Firebase.svg" alt="client logo">
+                <img src="./assets/images/Firebase.svg" alt="Firebase" title="Firebase" loading="lazy">
               </a>
             </li>
 
             <li class="clients-item">
               <a href="#">
-                <img src="./assets/images/Postman.svg" alt="client logo">
+                <img src="./assets/images/Postman.svg" alt="Postman" title="Postman" loading="lazy">
               </a>
             </li>
 
             <li class="clients-item">
               <a href="#">
-                <img src="./assets/images/Figma.svg" alt="client logo">
+                <img src="./assets/images/Figma.svg" alt="Figma" title="Figma" loading="lazy">
               </a>
             </li>
 
             <li class="clients-item">
               <a href="#">
-                <img src="./assets/images/AndroidStudio.svg" alt="client logo">
+                <img src="./assets/images/AndroidStudio.svg" alt="Android Studio" title="Android Studio" loading="lazy">
               </a>
             </li>
 
             <li class="clients-item">
               <a href="#">
-                <img src="./assets/images/Angular.svg" alt="client logo">
+                <img src="./assets/images/Angular.svg" alt="Angular" title="Angular" loading="lazy">
               </a>
             </li>
 
             <li class="clients-item">
               <a href="#">
-                <img src="./assets/images/PHP.svg" alt="client logo">
+                <img src="./assets/images/PHP.svg" alt="PHP" title="PHP" loading="lazy">
               </a>
             </li>
 
             <li class="clients-item">
               <a href="#">
-                <img src="./assets/images/MySQL.svg" alt="client logo">
+                <img src="./assets/images/MySQL.svg" alt="MySQL" title="MySQL" loading="lazy">
               </a>
             </li>
 
@@ -1076,176 +1107,39 @@
         <section class="blog-posts">
 
           <ul class="blog-posts-list">
-
+            {%- for post in site.posts limit: 6 %}
             <li class="blog-post-item">
-              <a href="#">
+              <a href="{{ post.url }}">
 
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
+                  <img src="{{ post.image | default: '/assets/brand/og-image.jpg' }}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
                 </figure>
 
                 <div class="blog-content">
 
                   <div class="blog-meta">
-                    <p class="blog-category">Design</p>
+                    <p class="blog-category">{{ post.tags.first | default: 'Thoughts' | capitalize }}</p>
 
                     <span class="dot"></span>
 
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
+                    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
                   </div>
 
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
+                  <h3 class="h3 blog-item-title">{{ post.title }}</h3>
 
                   <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
+                    {% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | normalize_whitespace | truncate: 140 }}{% endif %}
                   </p>
 
                 </div>
 
               </a>
             </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
+            {%- endfor %}
 
           </ul>
+
+          <p class="blog-all-link"><a href="/blog/">Read all posts on the blog →</a></p>
 
         </section>
 
@@ -1270,8 +1164,7 @@
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d235018.12138802924!2d72.41054263835961!3d23.020539128783004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e848aba5bd449%3A0x4fcedd11614f6516!2sAhmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1714220000000!5m2!1sen!2sin"
               width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"></iframe>"
-            width="400" height="300" loading="lazy"></iframe>
+              referrerpolicy="strict-origin-when-cross-origin" title="Map of Ahmedabad, Gujarat"></iframe>
           </figure>
         </section>
 
@@ -1329,7 +1222,7 @@
           </button>
         </div>
       </div>
-      <iframe src="./assets/Abhay_Prajapati_Resume.pdf" class="cv-iframe"></iframe>
+      <iframe src="./assets/Abhay_Prajapati_Resume.pdf" class="cv-iframe" title="Abhay Prajapati resume" loading="lazy"></iframe>
     </div>
   </div>
 
@@ -1484,11 +1377,8 @@
     })();
   </script>
 
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
-  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js" integrity="sha384-xyQ/Vpt1cq1pdPYlRaT/QkcSj2vrYyWI3WOhxGBzqnP1vgvsS2yrhWXe3/wIoCr5" crossorigin="anonymous"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js" integrity="sha384-KAUcUASKfGZ0sxENVFRiH12jtpvd9SsVpgzvYdvv8ZMLqB99G3gX3DAts418wzIC" crossorigin="anonymous"></script>
 
 </body>
 
