@@ -2,6 +2,8 @@
 
 Your blog lives at **https://www.abhayprajapati.in/blog/**. GitHub builds it for you: add a file, and about a minute later the post is live. Nothing to install.
 
+> **Easier way:** use your dashboard at https://www.abhayprajapati.in/backyard-of-site/ (see DASHBOARD.md). The steps below still work from github.com.
+
 ## Write a new post (from your phone or laptop)
 
 1. Open https://github.com/abhayprajapati01/My-Code/tree/main/_posts

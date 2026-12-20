@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Strict policy: scripts only from this site and Google sign-in; network only to Google APIs and GitHub. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' https://accounts.google.com/gsi/style https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.github.com https://analyticsdata.googleapis.com https://www.googleapis.com https://accounts.google.com; frame-src https://accounts.google.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Dashboard · Abhay Prajapati</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/assets/backyard/dashboard.css">
+</head>
+<body>
+  <div class="lock" id="lock" hidden></div>
+  <noscript><p class="notice">This dashboard needs JavaScript.</p></noscript>
+  <div class="app" id="app" hidden>
+    <aside class="side">
+      <a class="brand" href="#overview">
+        <img src="/assets/brand/favicon.svg" alt="" width="28" height="28">
+        <span>Dashboard</span>
+      </a>
+      <nav class="nav" aria-label="Dashboard sections">
+        <a href="#overview">Traffic</a>
+        <a href="#keywords">Keywords</a>
+        <a href="#blog">Blog</a>
+        <a href="#security">Security</a>
+        <a href="#settings">Settings</a>
+      </nav>
+      <div class="conn" id="conn"></div>
+      <a class="back" href="/" target="_blank" rel="noopener">View website ↗</a>
+    </aside>
+    <main class="main" id="main" tabindex="-1">
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://accounts.google.com/gsi/client" async></script>
+  <script src="/assets/backyard/dashboard.js" defer></script>
+</body>
+</html>
