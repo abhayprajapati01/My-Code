@@ -728,20 +728,23 @@
       .bar { width: 80px; }
     }
     @media (max-width: 600px) {
-      /* phones: keep Blog + Portfolio reachable, make room by hiding the logo text */
-      .nav { padding-left: 10px; gap: .5rem; }
+      /* phones: keep Blog + Portfolio reachable, compact so the bar stays slim */
+      .nav { top: 10px; padding: 5px 5px 5px 6px; gap: .4rem; width: calc(100% - 1.25rem); border-radius: 12px; }
       .logo > span:last-child { display: none; }
-      .nav-right { gap: .35rem; }
-      .nav-right .ghost-link {
-        padding: 9px 11px; font-size: 14px; border-radius: 10px; min-height: 40px;
-        background: rgba(255, 255, 255, .04); border: 0.8px solid var(--border);
+      .logo-mark { width: 28px; height: 28px; border-radius: 7px; }
+      .logo-mark img { width: 24px; height: 24px; }
+      .nav-right { gap: .25rem; }
+      .nav-right .ghost-link, .nav-right .btn-dark {
+        padding: 5px 9px; font-size: 12.5px; line-height: 1.2; border-radius: 8px; gap: 4px; white-space: nowrap;
       }
-      .nav-right .btn-dark { padding: 9px 12px; font-size: 14px; min-height: 40px; white-space: nowrap; }
+      .nav-right .ghost-link { background: rgba(255, 255, 255, .04); border: 0.8px solid var(--border); }
+      .nav-right svg { width: 12px; height: 12px; }
     }
     @media (max-width: 380px) {
-      .nav { padding: 6px; }
       .nav-right .ghost-link svg, .nav-right .btn-dark .arrow { display: none; }
-      .nav-right .ghost-link, .nav-right .btn-dark { padding: 9px 9px; font-size: 13.5px; }
+      .nav-right .ghost-link, .nav-right .btn-dark { padding: 5px 8px; font-size: 12px; }
+    }
+    @media (max-width: 600px) {
       .board { grid-template-columns: 1fr; padding: 28px 18px; }
       .stat-side div { padding: 0 14px; }
       .bar { display: none; }
