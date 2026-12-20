@@ -1,0 +1,134 @@
+/*-----------------------------------*\
+  #MOTION
+  Extra animation layer for the portfolio. Uses only the existing
+  theme variables (gold accent, onyx/jet surfaces), so the look stays
+  the same; it only moves. Everything is switched off for
+  prefers-reduced-motion.
+\*-----------------------------------*/
+
+/* ---------- sidebar entrance ---------- */
+.m-ready .sidebar { animation: m-rise .7s cubic-bezier(.2, .8, .2, 1) both; }
+.m-ready .sidebar .contact-item,
+.m-ready .sidebar .social-item {
+  animation: m-rise .55s cubic-bezier(.2, .8, .2, 1) both;
+  animation-delay: calc(.25s + var(--i, 0) * 70ms);
+}
+
+/* avatar: gentle float + rotating gold ring */
+.avatar-box { position: relative; isolation: isolate; }
+.m-ready .avatar-box { animation: m-float 6s ease-in-out infinite; }
+.avatar-box::before {
+  content: ''; position: absolute; inset: -3px; z-index: -1; border-radius: inherit;
+  background: conic-gradient(from var(--m-angle, 0deg), transparent 0 55%, var(--orange-yellow-crayola) 75%, transparent 95%);
+  opacity: .55; animation: m-spin 6s linear infinite;
+}
+@property --m-angle { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+
+/* name: one soft shimmer sweep */
+.m-ready .info-content .name {
+  background: linear-gradient(100deg, var(--white-2) 40%, var(--orange-yellow-crayola) 50%, var(--white-2) 60%) 0 0 / 250% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: m-shimmer 2.4s .6s ease both;
+}
+
+/* ---------- navbar: sliding gold indicator ---------- */
+.navbar-list { position: relative; }
+.m-nav-ind {
+  position: absolute; bottom: 12px; left: 0; height: 2px; width: 0; border-radius: 2px;
+  background: var(--orange-yellow-crayola); box-shadow: 0 0 10px hsla(45, 100%, 72%, .6);
+  transition: transform .45s cubic-bezier(.2, .8, .2, 1), width .45s cubic-bezier(.2, .8, .2, 1);
+  pointer-events: none;
+}
+.navbar-link { transition: color var(--transition-1), transform .2s ease; }
+.navbar-link:hover { transform: translateY(-2px); }
+
+/* ---------- page switch: staggered content ---------- */
+article.m-enter > * { animation: m-rise .6s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--i, 0) * 80ms); }
+.article-title::after { transform-origin: left; }
+article.m-enter .article-title::after { animation: m-grow .7s .2s cubic-bezier(.2, .8, .2, 1) both; }
+
+/* ---------- reveal on scroll ---------- */
+.m-reveal { opacity: 0; transform: translateY(22px) scale(.98); }
+.m-reveal.m-in {
+  opacity: 1; transform: none;
+  transition: opacity .6s ease, transform .6s cubic-bezier(.2, .8, .2, 1);
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+
+/* skill bars fill up when seen */
+.skill-progress-fill { transition: width 1.2s cubic-bezier(.2, .8, .2, 1); }
+.skills-item data { transition: color .3s; }
+.skills-item.m-counting data { color: var(--orange-yellow-crayola); }
+
+/* timeline dots pulse once */
+.timeline-item.m-in::after { animation: m-ping 1.2s ease-out .2s 1; }
+
+/* ---------- card spotlight (follows the pointer) ---------- */
+.service-item, .content-card, .project-item > a, .quick-contact-item { position: relative; }
+.m-spot::after {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 1;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), hsla(45, 100%, 72%, .12), transparent 60%);
+  opacity: 0; transition: opacity .3s ease;
+}
+.m-spot:hover::after { opacity: 1; }
+
+/* service icons bounce on hover */
+.service-icon-box img { transition: transform .4s cubic-bezier(.3, 1.6, .5, 1); }
+.service-item:hover .service-icon-box img { transform: translateY(-4px) rotate(-6deg) scale(1.08); }
+
+/* project cards: 3D tilt */
+.project-item > a { display: block; transform-style: preserve-3d; transition: transform .25s ease; will-change: transform; }
+.project-img img { transition: transform .5s ease !important; }
+
+/* clients logos float */
+.m-ready .clients-item img { transition: transform .3s ease, filter .3s ease; }
+.clients-item:hover img { transform: translateY(-4px) scale(1.04); }
+
+/* ---------- contact: direct options ---------- */
+.quick-contact { margin-bottom: 30px; }
+.quick-contact .form-title { margin-bottom: 18px; }
+.quick-contact-list { display: grid; gap: 14px; }
+@media (min-width: 580px) { .quick-contact-list { grid-template-columns: 1fr 1fr; } }
+.quick-contact-item {
+  display: flex; align-items: center; gap: 14px; padding: 16px 18px;
+  background: var(--border-gradient-onyx); border-radius: 14px; box-shadow: var(--shadow-2);
+  overflow: hidden; z-index: 1; transition: transform .25s ease;
+}
+.quick-contact-item::before {
+  content: ''; position: absolute; inset: 1px; border-radius: inherit; z-index: -1;
+  background: var(--bg-gradient-jet);
+}
+.quick-contact-item:hover { transform: translateY(-3px); }
+.quick-contact-item .icon-box { flex: none; }
+.qc-text { display: flex; flex-direction: column; min-width: 0; }
+.qc-text b { color: var(--white-2); font-size: var(--fs-6); font-weight: var(--fw-500); }
+.qc-text small { color: var(--light-gray-70); font-size: var(--fs-8); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qc-arrow { margin-left: auto; color: var(--orange-yellow-crayola); font-size: 18px; transition: transform .25s ease; flex: none; }
+.quick-contact-item:hover .qc-arrow { transform: translateX(4px); }
+.quick-contact-item:focus-visible { outline: 2px solid var(--orange-yellow-crayola); outline-offset: 3px; }
+.qc-or { display: flex; align-items: center; gap: 12px; margin-top: 26px; color: var(--light-gray-70); font-size: var(--fs-8); }
+.qc-or::before, .qc-or::after { content: ''; flex: 1; height: 1px; background: var(--jet); }
+
+/* form: send button sheen */
+.form-btn { position: relative; overflow: hidden; }
+.form-btn:not(:disabled)::after {
+  content: ''; position: absolute; top: 0; left: -60%; width: 40%; height: 100%;
+  background: linear-gradient(100deg, transparent, hsla(45, 100%, 72%, .25), transparent);
+  animation: m-sheen 3.2s ease-in-out infinite;
+}
+
+/* ---------- keyframes ---------- */
+@keyframes m-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes m-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes m-spin { to { --m-angle: 360deg; } }
+@keyframes m-shimmer { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@keyframes m-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes m-ping { 0% { box-shadow: 0 0 0 0 hsla(45, 100%, 72%, .6); } 100% { box-shadow: 0 0 0 12px hsla(45, 100%, 72%, 0); } }
+@keyframes m-sheen { 0%, 60% { left: -60%; } 100% { left: 130%; } }
+
+/* ---------- accessibility ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .m-ready *, .m-ready *::before, .m-ready *::after { animation: none !important; transition: none !important; }
+  .m-reveal { opacity: 1; transform: none; }
+  .m-ready .info-content .name { color: var(--white-2); background: none; }
+}

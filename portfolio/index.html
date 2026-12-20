@@ -1,5 +1,5 @@
 ---
-# Processed by Jekyll so the Blog tab can list real posts.
+# Processed by Jekyll (kept for site-wide variables).
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -84,6 +84,7 @@
     - custom css link
   -->
   <link rel="stylesheet" href="./assets/css/style.css?v=3">
+  <link rel="stylesheet" href="./assets/css/motion.css?v=1">
 
   <!--
     - google font link
@@ -145,11 +146,6 @@
     .back-home:hover .bh-icon { border-color: var(--vegas-gold); }
     .back-home:focus-visible { outline: 2px solid var(--orange-yellow-crayola); outline-offset: 3px; }
     @media (max-width: 579px) { main { margin-top: 64px; } }
-
-    /* link from the Blog tab to the full blog */
-    .blog-all-link { margin-top: 24px; font-size: var(--fs-6, 14px); }
-    .blog-all-link a { color: var(--orange-yellow-crayola); font-weight: 500; }
-    .blog-all-link a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
     /* exit animation back to the homepage */
     body.warping-back { overflow: hidden; }
@@ -372,10 +368,6 @@
 
           <li class="navbar-item">
             <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
           </li>
 
           <li class="navbar-item">
@@ -1096,61 +1088,6 @@
 
 
       <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-            {%- for post in site.posts limit: 6 %}
-            <li class="blog-post-item">
-              <a href="{{ post.url }}">
-
-                <figure class="blog-banner-box">
-                  <img src="{{ post.image | default: '/assets/brand/og-image.jpg' }}" alt="{{ post.image_alt | default: post.title | escape }}" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">{{ post.tags.first | default: 'Thoughts' | capitalize }}</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">{{ post.title }}</h3>
-
-                  <p class="blog-text">
-                    {% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | normalize_whitespace | truncate: 140 }}{% endif %}
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-            {%- endfor %}
-
-          </ul>
-
-          <p class="blog-all-link"><a href="/blog/">Read all posts on the blog →</a></p>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
         - #CONTACT
       -->
 
@@ -1167,6 +1104,23 @@
               width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
               referrerpolicy="strict-origin-when-cross-origin" title="Map of Ahmedabad, Gujarat"></iframe>
           </figure>
+        </section>
+
+        <section class="quick-contact" aria-labelledby="quick-contact-title">
+          <h3 class="h3 form-title" id="quick-contact-title">Message me directly</h3>
+          <div class="quick-contact-list">
+            <a class="quick-contact-item" href="mailto:abhayprajapatibusiness@gmail.com?subject=Hello%20Abhay" aria-label="Email Abhay Prajapati">
+              <span class="icon-box"><ion-icon name="mail-outline" aria-hidden="true"></ion-icon></span>
+              <span class="qc-text"><b>Email</b><small>abhayprajapatibusiness@gmail.com</small></span>
+              <ion-icon class="qc-arrow" name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+            </a>
+            <a class="quick-contact-item" href="https://www.linkedin.com/in/abhaypr/" target="_blank" rel="noopener" aria-label="Message Abhay Prajapati on LinkedIn">
+              <span class="icon-box"><ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon></span>
+              <span class="qc-text"><b>LinkedIn</b><small>Send me a message</small></span>
+              <ion-icon class="qc-arrow" name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+            </a>
+          </div>
+          <p class="qc-or"><span>or use the form</span></p>
         </section>
 
         <section class="contact-form">
@@ -1228,6 +1182,7 @@
   </div>
 
   <script src="./assets/js/script.js"></script>
+  <script src="./assets/js/motion.js?v=1" defer></script>
 
   <script>
     const contactForm = document.getElementById('contact-form');
