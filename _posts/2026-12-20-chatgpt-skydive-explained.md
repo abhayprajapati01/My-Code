@@ -20,6 +20,13 @@ Skydive is OpenAI's real-time **computer use** feature for the ChatGPT desktop a
 
 It runs on **GPT-6.1 Terra**, according to OpenAI's system card appendix as reported by [9to5Mac](https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/) and [DataCamp](https://www.datacamp.com/blog/openai-skydive). It doesn't yet use the newer GPT-6.3 Astra.
 
+## Watch Skydive in action
+
+Here is OpenAI's official launch video, showing the real feature on a Mac:
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/PTuBIC_1tmc?rel=0" title="Meet Skydive in ChatGPT — official video by OpenAI" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="video-cap">Video: “Meet Skydive in ChatGPT” by OpenAI, embedded from <a href="https://www.youtube.com/watch?v=PTuBIC_1tmc" target="_blank" rel="noopener">YouTube</a>.</p>
+
 ## How Skydive works: a live video instead of screenshots
 
 ![Diagram comparing the old screenshot loop with Skydive's live video stream](/assets/blog/chatgpt-skydive-how-it-works.webp)

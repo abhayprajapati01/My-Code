@@ -87,6 +87,7 @@
             </small>
           </span>
         </div>
+        <div class="share-top">{% include share.html %}</div>
       </header>
 
       {%- if page.image %}
@@ -98,6 +99,7 @@
       <div class="prose">
 {{ content }}
       </div>
+      {% include share.html %}
     </article>
 
     <aside class="author-card" aria-label="About the author">
@@ -130,5 +132,6 @@
     <p class="back"><a href="/blog/">← All posts</a></p>
   </main>
 {% include blog-footer.html %}
+  <script src="/assets/blog/share.js" defer></script>
 </body>
 </html>
