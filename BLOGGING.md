@@ -67,3 +67,13 @@ To add an image, upload it to `assets/blog/` first (Add file → Upload files), 
 
 - **Unpublish without deleting:** add `published: false` to the top block.
 - **Delete:** open the file on GitHub, click the trash icon and commit.
+
+## Ads (Google AdSense)
+
+Ads are off until `adsense:` in `_config.yml` has your publisher ID. They show only on blog posts, never on the homepage, portfolio, dashboard or profile posts.
+
+1. Put your publisher ID in `client` (like `ca-pub-1234567890123456`). This also fills in `ads.txt`.
+2. After Google approves the site, create two **Display** ad units in AdSense and put their numbers in `slot_in_article` and `slot_end`.
+3. To keep one post free of ads, add `ads: false` to its top block.
+
+**Never click your own ads or ask others to.** Google closes accounts for it.

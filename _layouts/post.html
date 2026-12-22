@@ -97,8 +97,17 @@
       {%- endif %}
 
       <div class="prose">
+{%- assign sections = content | split: '<h2' -%}
+{%- if ads_on and sections.size > 4 -%}
+  {%- for section in sections -%}
+    {%- if forloop.index0 == 3 %}{% include ad.html slot=site.adsense.slot_in_article %}{% endif -%}
+    {%- unless forloop.first %}<h2{% endunless %}{{ section }}
+  {%- endfor -%}
+{%- else %}
 {{ content }}
+{%- endif %}
       </div>
+      {% include ad.html slot=site.adsense.slot_end %}
       {% include share.html %}
     </article>
 

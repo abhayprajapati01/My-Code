@@ -3,6 +3,7 @@ title: "Abhay Prajapati: official Instagram, LinkedIn, GitHub, Twitter and LeetC
 description: "Official social media links of Abhay Prajapati, full-stack developer and UI/UX designer from Ahmedabad: Instagram @abhaypry, LinkedIn, GitHub, Twitter/X and LeetCode."
 tags: [abhay-prajapati, social-media, instagram, linkedin, about-me]
 last_modified_at: 2026-12-22
+ads: false
 image: /assets/blog/abhay-prajapati-social-links-cover.jpg
 image_alt: "Abhay Prajapati official social media links"
 ---

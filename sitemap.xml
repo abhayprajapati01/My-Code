@@ -32,6 +32,11 @@ sitemap: false
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://www.abhayprajapati.in/privacy/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.2</priority>
+  </url>
 {%- for post in site.posts %}
   <url>
     <loc>{{ post.url | absolute_url }}</loc>

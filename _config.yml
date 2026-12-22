@@ -12,6 +12,15 @@ author:
   url: https://www.abhayprajapati.in/
   twitter: abhaypry
 
+# Google AdSense. Ads stay off until "client" is filled in.
+# client: your publisher ID, like ca-pub-1234567890123456
+# slot_*: the number of each "Display" ad unit you create in AdSense
+# To keep one post free of ads, add  ads: false  to its top block.
+adsense:
+  client: ""
+  slot_in_article: ""
+  slot_end: ""
+
 # Every post lives at /blog/<post-name>/
 permalink: /blog/:title/
 
