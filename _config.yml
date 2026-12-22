@@ -18,7 +18,7 @@ author:
 # To keep one post free of ads, add  ads: false  to its top block.
 adsense:
   client: "ca-pub-9186600609424268"
-  slot_in_article: ""
+  slot_in_article: "5045272950"
   slot_end: ""
 
 # Every post lives at /blog/<post-name>/
