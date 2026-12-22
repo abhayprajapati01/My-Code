@@ -12,12 +12,12 @@ author:
   url: https://www.abhayprajapati.in/
   twitter: abhaypry
 
-# Google AdSense. Ads stay off until "client" is filled in.
+# Google AdSense. Ads stay off until a slot number is filled in.
 # client: your publisher ID, like ca-pub-1234567890123456
 # slot_*: the number of each "Display" ad unit you create in AdSense
 # To keep one post free of ads, add  ads: false  to its top block.
 adsense:
-  client: ""
+  client: "ca-pub-9186600609424268"
   slot_in_article: ""
   slot_end: ""
 

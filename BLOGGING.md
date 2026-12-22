@@ -70,7 +70,7 @@ To add an image, upload it to `assets/blog/` first (Add file → Upload files), 
 
 ## Ads (Google AdSense)
 
-Ads are off until `adsense:` in `_config.yml` has your publisher ID. They show only on blog posts, never on the homepage, portfolio, dashboard or profile posts.
+Ads are off until `adsense:` in `_config.yml` has your publisher ID and at least one ad unit number. They show only on blog posts, never on the homepage, portfolio, dashboard or profile posts.
 
 1. Put your publisher ID in `client` (like `ca-pub-1234567890123456`). This also fills in `ads.txt`.
 2. After Google approves the site, create two **Display** ad units in AdSense and put their numbers in `slot_in_article` and `slot_end`.

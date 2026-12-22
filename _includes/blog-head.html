@@ -24,7 +24,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 {%- comment -%} Ads: posts only, never on profile posts or posts with "ads: false". {%- endcomment -%}
 {%- assign ads_on = false -%}
-{%- if site.adsense.client and site.adsense.client != "" and page.layout == 'post' and page.ads != false -%}
+{%- assign ad_slots = site.adsense.slot_in_article | append: site.adsense.slot_end -%}
+{%- if site.adsense.client and site.adsense.client != "" and ad_slots != "" and page.layout == 'post' and page.ads != false -%}
   {%- unless page.tags contains 'profiles' -%}{%- assign ads_on = true -%}{%- endunless -%}
 {%- endif %}
 {%- if ads_on %}
