@@ -209,8 +209,10 @@ img { max-width: 100%; display: block; }
 .ad { margin: 36px 0; padding: 14px 0; border-block: 0.8px solid var(--border); text-align: center; clear: both; }
 .ad small { display: block; margin-bottom: 8px; color: var(--dim); font-size: 12px; }
 .ad ins { display: block; min-height: 250px; }
-/* collapsed (not display:none, AdSense needs the width) until an ad arrives */
-.ad:not(:has(ins[data-ad-status="filled"])) { height: 0; margin: 0; padding: 0; border: 0; overflow: hidden; }
+/* keep the space until Google answers: a collapsed box never requests its ad */
+.ad:not(:has(ins[data-ad-status="filled"])) { border-color: transparent; }
+.ad:not(:has(ins[data-ad-status="filled"])) small { visibility: hidden; }
+.ad:has(ins[data-ad-status="unfilled"]) { display: none; }
 
 /* wide tables scroll inside the post on small screens instead of stretching the page */
 @media (max-width: 640px) {
