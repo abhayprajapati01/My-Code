@@ -2,6 +2,7 @@
 title: "Abhay Prajapati: official Instagram, LinkedIn, GitHub, Twitter and LeetCode links"
 description: "Official social media links of Abhay Prajapati, full-stack developer and UI/UX designer from Ahmedabad: Instagram @abhaypry, LinkedIn, GitHub, Twitter/X and LeetCode."
 tags: [abhay-prajapati, social-media, instagram, linkedin, about-me]
+last_modified_at: 2026-12-22
 image: /assets/blog/abhay-prajapati-social-links-cover.jpg
 image_alt: "Abhay Prajapati official social media links"
 ---
@@ -25,23 +26,23 @@ Hi, I'm **Abhay Prajapati**, a **full-stack developer, app developer and UI/UX d
 
 ## Abhay Prajapati on Instagram
 
-My Instagram is **[@abhaypry](https://www.instagram.com/abhaypry/)**. It's the more personal side: photos, travel, college life and behind-the-scenes from projects.
+My Instagram is **[@abhaypry](https://www.instagram.com/abhaypry/)**. It's the more personal side: photos, travel, college life and behind-the-scenes from projects. More: [Abhay Prajapati on Instagram](/blog/abhay-prajapati-instagram/).
 
 ## Abhay Prajapati on LinkedIn
 
-On **[LinkedIn](https://www.linkedin.com/in/abhaypr/)** you'll find my work experience, including my time at **KiarX**, where I started as a UI/UX intern and went on to own full-stack modules now live in production. You'll also find my education at **U.V. Patel College of Engineering** (B.E. in Computer Science & Business Systems) and my certifications. It's the best place to reach me for jobs, freelance work or collaborations.
+On **[LinkedIn](https://www.linkedin.com/in/abhaypr/)** you'll find my work experience, including my time at **KiarX**, where I started as a UI/UX intern and went on to own full-stack modules now live in production. You'll also find my education at **U.V. Patel College of Engineering** (B.E. in Computer Science & Business Systems) and my certifications. It's the best place to reach me for jobs, freelance work or collaborations. More: [Abhay Prajapati on LinkedIn](/blog/abhay-prajapati-linkedin/).
 
 ## Abhay Prajapati on GitHub
 
-My code lives on **[GitHub @abhaypry](https://github.com/abhaypry)**, including projects built with **Angular, TypeScript, PHP and Flutter**.
+My code lives on **[GitHub @abhaypry](https://github.com/abhaypry)**, including projects built with **Angular, TypeScript, PHP and Flutter**. More: [a guide to my GitHub projects](/blog/abhay-prajapati-github/).
 
 ## Abhay Prajapati on Twitter (X)
 
-I post short thoughts on tech, AI and building things on **[Twitter @abhaypry](https://x.com/abhaypry)**.
+I post short thoughts on tech, AI and building things on **[Twitter @abhaypry](https://x.com/abhaypry)**. More: [Abhay Prajapati on X](/blog/abhay-prajapati-twitter-x/).
 
 ## Abhay Prajapati on LeetCode
 
-I practise data structures and algorithms on **[LeetCode](https://leetcode.com/u/abhaypry/)**.
+I practise data structures and algorithms on **[LeetCode](https://leetcode.com/u/abhaypry/)**. More: [my LeetCode stats and tips](/blog/abhay-prajapati-leetcode/).
 
 ## About me
 

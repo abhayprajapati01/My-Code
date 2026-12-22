@@ -6,7 +6,7 @@ sitemap: false
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.abhayprajapati.in/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.abhayprajapati.in/assets/gallery/abhay-rooftop.jpg</image:loc></image:image>
@@ -21,7 +21,7 @@ sitemap: false
   </url>
   <url>
     <loc>https://www.abhayprajapati.in/portfolio/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.abhayprajapati.in/portfolio/assets/images/avatar-logo.png</image:loc></image:image>

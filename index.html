@@ -89,6 +89,7 @@
         "@id": "https://www.abhayprajapati.in/#website",
         "url": "https://www.abhayprajapati.in/",
         "name": "Abhay Prajapati",
+        "alternateName": ["abhaypry", "abhayprajapati.in"],
         "publisher": { "@id": "https://www.abhayprajapati.in/#person" },
         "inLanguage": "en"
       },
@@ -629,6 +630,9 @@
     .final .small a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 
     /* ---------- FOOTER ---------- */
+    .foot-profiles { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 36px 0 20px; font-size: 14px; color: #8b8b93; }
+    .foot-profiles a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(252,252,253,.25); }
+    .foot-profiles a:hover { color: #fcfcfd; }
     footer { margin-top: 70px; background: #0c0c0e; border-top: 1px solid #151518; position: relative; overflow: hidden; }
     .foot { display: grid; grid-template-columns: repeat(4, 1fr) 1.2fr; gap: 30px; padding: 44px 0 30px; }
     .foot h4 { color: var(--dim); font-weight: 400; font-size: 15px; margin-bottom: 14px; }
@@ -1090,6 +1094,16 @@
           <p class="copy">Copyright © <span id="year"></span><br>Abhay Prajapati</p>
         </div>
       </div>
+
+      <nav class="foot-profiles" aria-label="Abhay Prajapati's profiles">
+        <span>Abhay Prajapati on</span>
+        <a href="/blog/abhay-prajapati-instagram/">Instagram</a>
+        <a href="/blog/abhay-prajapati-linkedin/">LinkedIn</a>
+        <a href="/blog/abhay-prajapati-github/">GitHub</a>
+        <a href="/blog/abhay-prajapati-leetcode/">LeetCode</a>
+        <a href="/blog/abhay-prajapati-twitter-x/">X (Twitter)</a>
+        <a href="/blog/abhay-prajapati-social-links/">All official links</a>
+      </nav>
 
       <div class="socials">
         <a href="https://github.com/abhaypry" target="_blank" rel="me noopener" aria-label="Abhay Prajapati on GitHub" title="Abhay Prajapati on GitHub"><span class="brand" style="--src:url(https://cdn.simpleicons.org/github)"></span></a>
