@@ -147,6 +147,15 @@ img { max-width: 100%; display: block; }
 .author-links a { color: var(--text); font-weight: 500; }
 .author-links a:hover { color: var(--badge-text); }
 
+.related { margin-top: 32px; }
+.related h2 { font-size: 20px; letter-spacing: -0.02em; margin-bottom: 12px; }
+.related ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.related a {
+  display: block; padding: 14px 18px; font-weight: 600;
+  background: var(--panel); border: 0.8px solid var(--border); border-radius: 12px; transition: border-color .2s;
+}
+.related a:hover { border-color: #2f3a52; }
+
 .post-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
 .post-nav a {
   display: block; padding: 16px 18px;
