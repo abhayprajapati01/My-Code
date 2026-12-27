@@ -26,6 +26,7 @@ def get(url, pause=1.2):
             time.sleep(pause)
             return data
         except urllib.error.HTTPError as e:
+            print("HTTP", e.code, url[:60], (e.read() or b"")[:150])
             if e.code != 429 or n == 3:
                 raise
             time.sleep(15 * (n + 1))
@@ -34,8 +35,15 @@ def get(url, pause=1.2):
 def api(**p):
     base = dict(action="query", format="json", prop="imageinfo|categories", cllimit="max",
                 iiprop="url|size|mime|extmetadata", iiurlwidth=1920)
-    d = json.loads(get(API + urllib.parse.urlencode({**base, **p})))
-    return list(d.get("query", {}).get("pages", {}).values())
+    for n in range(4):
+        d = json.loads(get(API + urllib.parse.urlencode({**base, **p})))
+        if "error" not in d:
+            if "query" not in d:
+                print("no matches in Commons for this search. Reply keys:", list(d), d.get("warnings", ""))
+            return list(d.get("query", {}).get("pages", {}).values())
+        print("Commons error:", d["error"].get("code"), str(d["error"].get("info"))[:200])
+        time.sleep(10 * (n + 1))
+    sys.exit("Photo search is not working: Commons kept refusing. This is not a lack of photos.")
 
 
 def info(page):
@@ -63,10 +71,12 @@ def info(page):
 
 def find(work, queries):
     os.makedirs(work, exist_ok=True)
-    found, seen = [], set()
+    found, seen, skipped = [], set(), {}
     for q in queries:
         for p in api(generator="search", gsrsearch=q + " filetype:bitmap", gsrnamespace=6, gsrlimit=12):
             x = info(p)
+            if x and x["why"]:
+                skipped[x["why"]] = skipped.get(x["why"], 0) + 1
             if x and not x["why"] and x["title"] not in seen and len(found) < 24:
                 seen.add(x["title"])
                 found.append(x)
@@ -94,7 +104,7 @@ def find(work, queries):
         print(f"{n} | {x['title']} | {x['lic']} | {x['w']}x{x['h']} | {x['date']} | {x['desc'][:110]}")
     sheet.save(os.path.join(work, "sheet.png"))
     json.dump(found, open(os.path.join(work, "found.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(len(found), "usable photos")
+    print(len(found), "usable photos. Skipped:", skipped or "none")
 
 
 def use(slug, title, vy=0.35):
