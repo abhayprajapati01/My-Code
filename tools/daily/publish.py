@@ -18,7 +18,8 @@ LIMIT = 20
 def git(*a, ok=True):
     r = subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
     if ok and r.returncode:
-        sys.exit(f"git {" ".join(x for x in a if "credential" not in x)[:60]} failed: {r.stderr.strip()[-400:]}")
+        shown = " ".join(x for x in a if "credential" not in x)[:60]
+        sys.exit(f"git {shown} failed: {r.stderr.strip()[-400:]}")
     return r.stdout.strip()
 
 
