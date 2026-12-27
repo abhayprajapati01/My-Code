@@ -7,6 +7,24 @@ from PIL import Image
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PAGES = {"/", "/blog/", "/portfolio/", "/privacy/", "/blog/subscribe/"}
+# Raw HTML, hidden characters, template code and kramdown attributes (list numbering is fine).
+UNSAFE = re.compile(r'<\s*/?\s*[a-z!?]|&(#|colon|tab|newline)|javascript:|\{%|\{\{|\{:(?!\s*start="\d+"\s*\})', re.I)
+
+
+def strip_safe(body):
+    """Drop code samples and <https://...> link targets, where HTML is only shown as text."""
+    body = re.sub(r"^```[^`\n]*\n.*?^```[ \t]*$", "", body, flags=re.S | re.M)
+    body = re.sub(r"(?<![\\`])`[^`\n]+`(?!`)", "", body)
+    return re.sub(r"\]\(<https?://[^>\s]+>", "](", body)
+
+
+def flat(value):
+    """All text in the front matter, including nested lists such as faq."""
+    if isinstance(value, dict):
+        return " ".join(flat(x) for kv in value.items() for x in kv)
+    if isinstance(value, list):
+        return " ".join(map(flat, value))
+    return str(value)
 
 
 def load(path):
@@ -100,8 +118,12 @@ def check(day):
             say("needs at least 3 ## headings")
         if re.search(r"^# ", body, re.M):
             say("no # heading inside the post")
+        # Checked in code samples too: Jekyll runs template code even there.
         if re.search(r"<\s*(script|iframe|object|embed|style|form)\b|\son\w+\s*=|javascript:|\{%|\{\{", body, re.I):
             say("raw scripts, embeds or template code are not allowed")
+        for where, found in (("post", UNSAFE.search(strip_safe(body))), ("top block", UNSAFE.search(flat(d)))):
+            if found:
+                say(f"raw HTML or template code is not allowed (in the {where}: {found[0]!r})")
         if re.search(r"\b(TODO|TKTK|lorem ipsum|as an AI)\b", body, re.I):
             say("placeholder text left in")
         links = re.findall(r"\]\((/[^)#\s]*)", body)

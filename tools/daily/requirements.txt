@@ -1,2 +1,2 @@
-pillow
-pyyaml
+pillow==13.0.0
+pyyaml==6.0.5

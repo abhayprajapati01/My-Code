@@ -1183,7 +1183,7 @@
           el('button', { type: 'button', class: 'btn small', text: 'Upload cover', onclick: () => withUpload((url) => { f.image.value = url; onEdit(); }) })),
         el('label', { class: 'field' }, 'Cover image description', f.image_alt)),
       el('div', { class: 'field' }, el('span', { text: 'Post' }), toolbar, f.body),
-      el('label', { class: 'check' }, f.published, 'Published (untick to keep it as a hidden draft)'),
+      el('label', { class: 'check' }, f.published, 'Published (untick to hide it from the website; drafts are still visible on GitHub)'),
       isNew ? null : el('label', { class: 'check' }, f.updated, 'Show "updated today" on the post'),
       el('div', { class: 'actions' }, btnPublish, btnDelete, status)));
 
@@ -1231,7 +1231,7 @@
         const res = await ghPutFile(target, b64encode(content), (isNew ? 'Blog: publish "' : 'Blog: update "') + post.title.slice(0, 60) + '"', sha);
         sha = res.content.sha;
         try { localStorage.removeItem(draftKey); } catch (e) { /* ignore */ }
-        status.replaceChildren(post.published ? 'Saved. Live in about a minute at ' : 'Saved as a hidden draft.',
+        status.replaceChildren(post.published ? 'Saved. Live in about a minute at ' : 'Saved as a draft: not on the website, but visible on GitHub.',
           post.published ? el('a', { href: postUrl(target), target: '_blank', rel: 'noopener', text: postUrl(target) }) : '');
         toast(post.published ? 'Published.' : 'Draft saved.', 'ok');
         if (isNew) { history.replaceState(null, '', '#blog/edit/' + encodeURIComponent(target)); path = target; }
@@ -1258,10 +1258,12 @@
   // ---------- Security tab ----------
   // Scripts, frames and form targets the site is expected to use. Anything else is flagged.
   const ALLOWED = {
-    script: ['self', 'https://unpkg.com/lucide@0.468.0/', 'https://unpkg.com/ionicons@7.1.0/', 'https://www.googletagmanager.com/', 'https://accounts.google.com/gsi/client'],
+    script: ['self', 'https://unpkg.com/lucide@0.468.0/', 'https://unpkg.com/ionicons@7.1.0/', 'https://www.googletagmanager.com/', 'https://accounts.google.com/gsi/client', 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'],
     frame: ['self', 'https://www.google.com/maps', 'https://www.youtube-nocookie.com/'],
     form: ['self', 'https://api.web3forms.com/'],
   };
+  // Your other GitHub accounts whose commits are also yours (lowercase).
+  const OWNER_ALIASES = ['abhaypry'];
   const SENSITIVE_PATHS = ['CNAME', 'backyard-of-site', 'assets/backyard', 'assets/js', 'assets/site-config.json', '_includes', '_layouts', '_config.yml', 'index.html', 'portfolio/index.html'];
 
   function originOk(url, list) {
@@ -1290,9 +1292,11 @@
     doc.querySelectorAll('form[action]').forEach((f) => { if (!originOk(f.getAttribute('action'), ALLOWED.form)) bad.push('Form sends data to: ' + f.getAttribute('action')); });
     doc.querySelectorAll('meta[http-equiv="refresh" i]').forEach((m) => bad.push('Automatic redirect: ' + m.getAttribute('content')));
     if (/<script[^>]*>[^<]*(eval\(|atob\(|document\.write\(|String\.fromCharCode\()/i.test(doc.documentElement.innerHTML)) bad.push('Inline script uses code-hiding functions (eval/atob/document.write).');
+    const hasAds = path.startsWith('/blog/') && !!doc.querySelector('script[src^="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]');
     const cspText = csp ? csp.getAttribute('content') : '';
     if (!csp) bad.push('Security policy (CSP) is missing.');
-    else if (/script-src[^;]*\s(https:|\*)(\s|;|$)/.test(cspText)) bad.push('Security policy allows scripts from any website.');
+    // Posts with ads need the wider policy (see _includes/blog-head.html); every other page must stay strict.
+    else if (!hasAds && /script-src[^;]*\s(https:|\*)(\s|;|$)/.test(cspText)) bad.push('Security policy allows scripts from any website.');
     return { path, bad };
   }
 
@@ -1334,8 +1338,8 @@
       // Recent changes by someone other than the owner
       try {
         const commits = await gh('/repos/' + repo() + '/commits?per_page=50&sha=' + encodeURIComponent(branch()));
-        const isOwner = (c) => [c.author && c.author.login, c.committer && c.committer.login].some((l) => l && l.toLowerCase() === owner) ||
-          (c.committer && c.committer.login === 'web-flow' && c.author && c.author.login && c.author.login.toLowerCase() === owner);
+        // Author names come from the commit email and can be faked: a hint, not proof.
+        const isOwner = (c) => [owner, ...OWNER_ALIASES].includes(((c.author && c.author.login) || '').toLowerCase());
         const strangers = commits.filter((c) => !isOwner(c));
         if (strangers.length) add(repoList, 'bad', strangers.length + ' recent change(s) not made by you', 'Open each one on GitHub and check what it changed:',
           strangers.slice(0, 10).map((c) => c.sha.slice(0, 7) + ' · ' + (c.commit.author.date || '').slice(0, 10) + ' · ' + ((c.author && c.author.login) || c.commit.author.name) + ' · ' + c.commit.message.split('\n')[0]));
