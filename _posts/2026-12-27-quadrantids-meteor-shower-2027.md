@@ -8,7 +8,7 @@ image: /assets/blog/quadrantids-meteor-shower-2027-cover.jpg
 image_alt: "A meteor streaking across a starry sky above telescopes in Chile"
 faq:
   - q: "When do the Quadrantids peak in 2027?"
-    a: "On 4 January 2027. Forecasts differ on the hour, from about 03:30 to 05:47 UTC."
+    a: "On 4 January 2027. The forecast is about 03:30 UTC, which is 9:00 am in India, but it could shift by a few hours."
   - q: "Can I see the Quadrantids from India?"
     a: "Yes, mainly before dawn on 4 January, from a dark place. Expect far fewer than the headline numbers."
   - q: "Do I need a telescope?"
@@ -19,9 +19,9 @@ faq:
 
 ## When is the peak?
 
-Forecasts do not fully agree. Star Walk puts it at about **03:30 UTC** (9:00 am in India). EarthSky gives **05:47 UTC** (about 11:17 am in India). The International Meteor Organization also warns that the timing could be off by a couple of hours.
+EarthSky and Star Walk both put it at about **03:30 UTC**, which is 9:00 am in India. Star Walk notes that the International Meteor Organization's calendar allows for an error of about 2.5 hours, so treat the time as a guide.
 
-Both times fall in daylight here. So Indian viewers should look **before dawn on 4 January**, while the shower is building up.
+That is daylight here. So Indian viewers should look **before dawn on 4 January**, while the shower is building up.
 
 This matters because the Quadrantid peak is short. The best rates last only a few hours.
 
@@ -31,7 +31,7 @@ The Moon will be a thin crescent, with the new Moon on 7 January. A bright Moon 
 
 ## How many will you see?
 
-Under perfect skies at the exact peak, sources quote roughly **80 to 120 meteors an hour**. Real life is usually much lower, especially if you are away from the peak time or near city lights. Treat those numbers as a ceiling, not a promise.
+Under perfect skies at the exact peak, sources quote roughly **80 to 100 meteors an hour**, and sometimes more. Real life is usually much lower, especially if you are away from the peak time or near city lights. Treat those numbers as a ceiling, not a promise.
 
 ## How to watch
 
@@ -56,7 +56,7 @@ Later in the year, there is a much rarer event. Read about the [solar eclipse of
 ## FAQ
 
 **When do the Quadrantids peak in 2027?**
-On 4 January 2027. Forecasts differ on the hour, from about 03:30 to 05:47 UTC.
+On 4 January 2027. The forecast is about 03:30 UTC, which is 9:00 am in India, but it could shift by a few hours.
 
 **Can I see the Quadrantids from India?**
 Yes, mainly before dawn on 4 January, from a dark place. Expect far fewer than the headline numbers.

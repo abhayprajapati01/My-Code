@@ -47,7 +47,7 @@ In January, Melbourne is **5 hours 30 minutes ahead of India**. A match that sta
 
 ## Prize money
 
-The 2027 figure was not found in our research. For scale, the 2026 purse was **A$111.5 million**, up from A$96.5 million in 2025.
+We have not seen a confirmed 2027 figure yet. For scale, the 2026 purse was **A$111.5 million**, up from A$96.5 million in 2025.
 
 ## Planning your sports year
 

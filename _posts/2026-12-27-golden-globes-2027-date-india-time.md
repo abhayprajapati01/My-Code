@@ -17,7 +17,7 @@ faq:
 
 **The 84th Golden Globes are on Sunday, 10 January 2027.** The show is listed for 7:30 pm US Eastern time, which is **6:00 am on Monday, 11 January in India**.
 
-Some listings show an 8 pm start, so check closer to the day.
+Start times can change, so check again closer to the day.
 
 ## The basics
 
@@ -28,7 +28,7 @@ Some listings show an 8 pm start, so check closer to the day.
 | US broadcast | CBS and Paramount+ |
 | Nominations announced | 7 December 2026 |
 
-We did not find a confirmed India broadcaster or streaming partner. Check local listings rather than trusting random links.
+For India, check local TV and streaming listings closer to the date rather than trusting random links.
 
 ## Top nominations
 
@@ -66,7 +66,7 @@ Because the show starts around sunrise here, most people will not watch it live 
 - **Watch official clips** of the opening monologue and speeches later in the day.
 - **Avoid spoilers** by muting the awards name on social media if you plan to watch a replay.
 
-Nikki Glaser is returning after hosting the previous two shows, so expect the opening monologue to be one of the most shared clips. Start times can change, so confirm it a day before.
+Nikki Glaser is returning after hosting the previous two shows, so expect the opening monologue to be one of the most shared clips.
 
 ## Make a watchlist
 
