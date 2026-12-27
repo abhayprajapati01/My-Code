@@ -92,6 +92,35 @@ img { max-width: 100%; display: block; }
 .post-card .read { display: inline-block; margin-top: 14px; font-size: 13px; font-weight: 600; color: var(--badge-text); }
 .empty { color: var(--dim); }
 
+/* list / grid switch */
+.view-bar { display: flex; align-items: center; gap: 6px; }
+.view-bar[hidden] { display: none; }
+.view-count { color: var(--dim); font-size: 13px; margin-right: auto; }
+.view-bar button {
+  display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px;
+  font: inherit; font-size: 13.5px; font-weight: 500; color: var(--muted); cursor: pointer;
+  background: var(--panel); border: 0.8px solid var(--border); border-radius: 10px; transition: color .15s, border-color .15s, background .15s;
+}
+.view-bar button:hover { color: var(--text); border-color: #3a3d45; }
+.view-bar button[aria-pressed="true"] { color: var(--badge-text); background: var(--badge-bg); border-color: #2f3a52; }
+.post-card .thumb { display: none; } /* hidden + lazy: covers are not downloaded in list view */
+
+.post-list.is-grid { max-width: 1152px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.is-grid .view-bar { grid-column: 1 / -1; }
+.is-grid .post-card a { height: 100%; padding: 0 0 14px; overflow: hidden; }
+.is-grid .thumb { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; }
+.is-grid .meta { padding: 12px 14px 0; font-size: 12px; flex-wrap: wrap; white-space: nowrap; gap: 0 5px; }
+.is-grid .post-card h2 {
+  margin: 4px 14px 0; font-size: 15.5px; line-height: 1.35; letter-spacing: -0.01em;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden;
+}
+.is-grid .post-card p, .is-grid .post-card .tags, .is-grid .post-card .read { display: none; }
+@media (max-width: 640px) {
+  .post-list.is-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .is-grid .meta { padding: 10px 10px 0; font-size: 11px; }
+  .is-grid .post-card h2 { margin-inline: 10px; font-size: 13.5px; }
+}
+
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .tags li {
   font-size: 12px; font-weight: 500; color: var(--badge-text);
