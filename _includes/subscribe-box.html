@@ -1,0 +1,15 @@
+<section class="sub-box" aria-labelledby="sub-box-title">
+  <h2 id="sub-box-title">Subscribe to my blog</h2>
+  <p>Leave your email and I'll let you know about new posts.</p>
+  <form id="subscribe-form" class="sub-form sub-inline" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="5ea57ef5-7e99-4813-9985-8338e1f39fb4">
+    <input type="hidden" name="subject" value="New blog subscriber">
+    <input type="hidden" name="from_name" value="Abhay Prajapati Blog">
+    <input type="hidden" name="subscribed_from" value="{{ page.url | absolute_url }}">
+    <input type="checkbox" name="botcheck" class="sub-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input type="email" name="email" aria-label="Email" autocomplete="email" placeholder="you@example.com" maxlength="120" required>
+    <button type="submit">Subscribe</button>
+  </form>
+  <p id="sub-result" class="sub-result" role="status" hidden></p>
+  <p class="sub-note">Used only to tell you about new posts. Unsubscribe any time. <a href="/privacy/">Privacy policy</a></p>
+</section>

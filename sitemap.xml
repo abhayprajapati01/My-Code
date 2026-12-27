@@ -34,7 +34,7 @@ sitemap: false
   </url>
   <url>
     <loc>https://www.abhayprajapati.in/privacy/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.2</priority>
   </url>
 {%- for post in site.posts %}

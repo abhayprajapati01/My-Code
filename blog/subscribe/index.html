@@ -1,38 +1,39 @@
 ---
 layout: blog
-title: Get new posts — Abhay Prajapati
-description: How to get new posts from Abhay Prajapati's blog, on social media or in a free reader app.
+title: Subscribe to my blog — Abhay Prajapati
+description: Subscribe to Abhay Prajapati's blog. Leave your email to hear about new posts, or follow on Instagram, LinkedIn and X.
+web3form: true
 ---
     <div class="wrap post-wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
       <header class="post-head">
-        <h1>Get new posts</h1>
-        <p class="dek">Two free ways to keep up with this blog. No email needed.</p>
+        <h1>Subscribe to my blog</h1>
+        <p class="dek">Leave your email and I'll let you know about new posts.</p>
       </header>
-      <div class="prose">
-        <h2>Follow me</h2>
-        <p>Follow me on social media for updates.</p>
-      </div>
-      <div class="share">
-        <a class="share-btn" href="https://www.instagram.com/abhaypry/" target="_blank" rel="me noopener">Instagram</a>
-        <a class="share-btn" href="https://www.linkedin.com/in/abhaypr/" target="_blank" rel="me noopener">LinkedIn</a>
-        <a class="share-btn" href="https://x.com/abhaypry" target="_blank" rel="me noopener">X</a>
-      </div>
-      <div class="prose">
-        <h2>Use a reader app</h2>
-        <p>A reader app collects new posts from all your favourite sites in one place. Pick one to add this blog:</p>
-      </div>
-      <div class="share">
-        <a class="share-btn" href="https://feedly.com/i/subscription/feed%2Fhttps%3A%2F%2Fwww.abhayprajapati.in%2Fblog%2Ffeed.xml" target="_blank" rel="noopener">Open in Feedly</a>
-        <a class="share-btn" href="https://www.inoreader.com/?add_feed=https%3A%2F%2Fwww.abhayprajapati.in%2Fblog%2Ffeed.xml" target="_blank" rel="noopener">Open in Inoreader</a>
-      </div>
-      <div class="prose">
-        <p>Using another app? Paste this address (the RSS feed) into it:</p>
-        <p><code>https://www.abhayprajapati.in/blog/feed.xml</code></p>
-      </div>
-      <div class="share">
-        <button class="share-btn" type="button" data-copy-link="https://www.abhayprajapati.in/blog/feed.xml" hidden><span>Copy link</span></button>
-      </div>
+
+      <form id="subscribe-form" class="sub-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="5ea57ef5-7e99-4813-9985-8338e1f39fb4">
+        <input type="hidden" name="subject" value="New blog subscriber">
+        <input type="hidden" name="from_name" value="Abhay Prajapati Blog">
+        <input type="checkbox" name="botcheck" class="sub-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label for="sub-email">Email</label>
+        <input id="sub-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" maxlength="120" required>
+        <label for="sub-phone">Phone number <small>(optional)</small></label>
+        <input id="sub-phone" type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210" maxlength="20" pattern="[+]?[0-9][0-9 \-]{7,17}" title="Digits only, for example +91 98765 43210">
+        <button type="submit">Subscribe</button>
+        <p class="sub-note">Used only to tell you about new posts. Unsubscribe any time. <a href="/privacy/">Privacy policy</a></p>
+        <p id="sub-result" class="sub-result" role="status" hidden></p>
+      </form>
+
+      <section class="follow" aria-labelledby="follow-title">
+        <h2 id="follow-title">Or follow me</h2>
+        <div class="follow-links">
+          <a class="follow-btn ig" href="https://www.instagram.com/abhaypry/" target="_blank" rel="me noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
+          <a class="follow-btn li" href="https://www.linkedin.com/in/abhaypr/" target="_blank" rel="me noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13M7.12 20.45H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0"/></svg>LinkedIn</a>
+          <a class="follow-btn x" href="https://x.com/abhaypry" target="_blank" rel="me noopener"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>X</a>
+        </div>
+        <p class="sub-note">Use a reader app? <a href="https://feedly.com/i/subscription/feed%2Fhttps%3A%2F%2Fwww.abhayprajapati.in%2Fblog%2Ffeed.xml" target="_blank" rel="noopener">Add this blog in Feedly</a></p>
+      </section>
       <p class="back"><a href="/blog/">← All posts</a></p>
     </div>
-    <script src="/assets/blog/share.js" defer></script>
+    <script src="/assets/blog/subscribe.js" defer></script>

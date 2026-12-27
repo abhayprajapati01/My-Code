@@ -103,7 +103,7 @@
 
       {%- if page.image %}
       <figure class="post-cover">
-        <img src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="630" fetchpriority="high">
+        <a class="zoom" href="{{ page.image }}" title="Click to enlarge"><img src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="630" fetchpriority="high"></a>
       </figure>
       {%- endif %}
 
@@ -122,6 +122,7 @@
       {% include share.html %}
     </article>
 
+    {% include subscribe-box.html %}
     <aside class="author-card" aria-label="About the author">
       <img src="/portfolio/assets/images/avatar-logo.png" alt="Abhay Prajapati" width="64" height="64" loading="lazy">
       <div>
@@ -142,7 +143,7 @@
     {%- assign related = '' | split: '' -%}
     {%- for want in (1..4) -%}
       {%- assign need = 5 | minus: want -%}
-      {%- for post in site.posts -%}
+      {%- for post in site.posts limit: 200 -%}
         {%- if related.size >= 4 -%}{%- break -%}{%- endif -%}
         {%- if post.url == page.url -%}{%- continue -%}{%- endif -%}
         {%- assign shared = 0 -%}
@@ -178,5 +179,7 @@
   </main>
 {% include blog-footer.html %}
   <script src="/assets/blog/share.js" defer></script>
+  <script src="/assets/blog/zoom.js" defer></script>
+  <script src="/assets/blog/subscribe.js" defer></script>
 </body>
 </html>
