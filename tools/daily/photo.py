@@ -1,6 +1,9 @@
 """Find and prepare real, openly licensed cover photos from Wikimedia Commons.
 
-  python tools/daily/photo.py find <workdir> "query" ["query" ...]
+  python tools/daily/photo.py cats "Eiffel Tower" ["Paris at night" ...]
+      Lists photo categories whose names start with these words. Works when search is busy.
+  python tools/daily/photo.py find <workdir> "Category:Name" ["search words" ...]
+      Takes category names or search words.
       Writes <workdir>/sheet.png (numbered thumbnails) and <workdir>/found.json.
   python tools/daily/photo.py use <slug> "File:Name.jpg" [vertical 0-1]
       Saves assets/blog/<slug>-cover.jpg and prints the credit line for the post.
@@ -43,9 +46,28 @@ def api(**p):
             if "query" not in d:
                 print("no matches in Commons for this search. Reply keys:", list(d), d.get("warnings", ""))
             return list(d.get("query", {}).get("pages", {}).values())
-        print("Commons error:", d["error"].get("code"), str(d["error"].get("info"))[:200])
+        code = d["error"].get("code", "")
+        print("Commons error:", code, str(d["error"].get("info"))[:200], flush=True)
+        if "too-busy" in code:  # their search is overloaded: leave it alone, categories do not use it
+            return None
         time.sleep(10 * (n + 1))
-    sys.exit("Photo search is not working: Commons kept refusing. This is not a lack of photos.")
+    sys.exit("Commons kept refusing. This is not a lack of photos.")
+
+
+def category(name):
+    title = "Category:" + name[:1].upper() + name[1:]
+    return api(generator="categorymembers", gcmtitle=title, gcmtype="file", gcmlimit=40)
+
+
+def cats(prefixes):
+    for q in prefixes:
+        q = q[:1].upper() + q[1:]
+        p = dict(action="query", format="json", list="allcategories", acprefix=q, acprop="size", aclimit=200)
+        rows = json.loads(get(API + urllib.parse.urlencode(p))).get("query", {}).get("allcategories", [])
+        rows = sorted((x for x in rows if x.get("files", 0) >= 3), key=lambda x: -x["files"])[:25]
+        print("##", q, "" if rows else "- no categories, try other words")
+        for x in rows:
+            print(f"Category:{x['*']} | {x['files']} files")
 
 
 def info(page):
@@ -75,11 +97,18 @@ def find(work, queries):
     os.makedirs(work, exist_ok=True)
     found, seen, skipped = [], set(), {}
     for q in queries:
-        for p in api(generator="search", gsrsearch=q + " filetype:bitmap", gsrnamespace=6, gsrlimit=12):
+        if q.startswith("Category:"):
+            pages = category(q[9:])
+        else:
+            pages = api(generator="search", gsrsearch=q + " filetype:bitmap", gsrnamespace=6, gsrlimit=12)
+            if pages is None:
+                print(f"Search is busy. Trying Category:{q} instead. For more, use: cats \"{q}\"")
+                pages = category(q)
+        for p in pages or []:
             x = info(p)
             if x and x["why"]:
                 skipped[x["why"]] = skipped.get(x["why"], 0) + 1
-            if x and not x["why"] and x["title"] not in seen and len(found) < 24:
+            if x and not x["why"] and x["title"] not in seen and len(found) < 30:
                 seen.add(x["title"])
                 found.append(x)
     sheet = Image.new("RGB", (1200, 230 * max(1, -(-len(found) // 4))), "white")
@@ -144,7 +173,9 @@ def use(slug, title, vy=0.35):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if len(a) >= 3 and a[0] == "find":
+    if len(a) >= 2 and a[0] == "cats":
+        cats(a[1:])
+    elif len(a) >= 3 and a[0] == "find":
         find(a[1], a[2:])
     elif len(a) >= 3 and a[0] == "use":
         use(a[1], a[2], float(a[3]) if len(a) > 3 else 0.35)
