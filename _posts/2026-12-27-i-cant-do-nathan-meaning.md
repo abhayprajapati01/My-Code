@@ -5,7 +5,7 @@ tags: [i-cant-do-nathan, meme, trending, gaming, slang]
 seo_title: "I can't do Nathan meaning: the viral meme explained"
 keywords: ["i can't do nathan meaning", "i can't do nathan meme", "who is nathan meme", "can't do nathan fortnite", "i can't do nathan original video"]
 image: /assets/blog/i-cant-do-nathan-meaning-cover.jpg
-image_alt: "I can't do Nathan meaning: the viral meme explained"
+image_alt: "A gamer playing with a controller at a gaming event"
 faq:
   - q: "Who is Nathan in the meme?"
     a: "Nobody. It's how the word \"nothing\" sounds in the clip."
@@ -64,4 +64,6 @@ In late August and early September 2026, on TikTok and Instagram.
 
 ---
 
-*Sources: [Know Your Meme: I Can't Do Nathan](https://knowyourmeme.com/memes/i-cant-do-nathan). Cover is my own design.*
+*Sources: [Know Your Meme: I Can't Do Nathan](https://knowyourmeme.com/memes/i-cant-do-nathan).*
+
+*Cover photo: [RTX 2015 - Gaming (19824807853)](<https://commons.wikimedia.org/wiki/File:RTX_2015_-_Gaming_(19824807853).jpg>) by Daniel Benavides, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons. Cropped.*

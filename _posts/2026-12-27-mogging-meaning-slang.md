@@ -5,7 +5,7 @@ tags: [mogging, slang, trending, gen-z, word-of-the-year]
 seo_title: "Mogging meaning: what does \"mogged\" mean in slang?"
 keywords: ["mogging meaning", "mogged meaning", "what does mogging mean", "mog meaning slang", "mogging meaning in hindi"]
 image: /assets/blog/mogging-meaning-slang-cover.jpg
-image_alt: "Mogging meaning: what does \"mogged\" mean in slang?"
+image_alt: "Bodybuilders lined up in front of judges"
 faq:
   - q: "What does mogged mean?"
     a: "It means someone next to you made you look less impressive. \"He got mogged\" means he was outshone."
@@ -66,4 +66,6 @@ Among friends it's usually a joke. Used to rank people's bodies or faces, it can
 
 ---
 
-*Sources: [The Irish Times](https://www.irishtimes.com/culture/books/2026/11/03/mogging-collins-word-of-the-year-for-2026-has-roots-in-the-manosphere/), [CTV News](https://www.ctvnews.ca/lifestyle/article/mogging-is-collins-word-of-the-year-but-what-does-it-mean/), [NewsBytes](https://www.newsbytesapp.com/news/world/mogging-the-word-of-the-year-2026/story). Cover is my own design.*
+*Sources: [The Irish Times](https://www.irishtimes.com/culture/books/2026/11/03/mogging-collins-word-of-the-year-for-2026-has-roots-in-the-manosphere/), [CTV News](https://www.ctvnews.ca/lifestyle/article/mogging-is-collins-word-of-the-year-but-what-does-it-mean/), [NewsBytes](https://www.newsbytesapp.com/news/world/mogging-the-word-of-the-year-2026/story).*
+
+*Cover photo: [2826251 Soldiers and civilians pose for a panel of judges at “The Rock…](<https://commons.wikimedia.org/wiki/File:2826251_Soldiers_and_civilians_pose_for_a_panel_of_judges_at_%E2%80%9CThe_Rock%E2%80%9D_Bodybuilding_and_Figure_Competition_at_Woodruff_Theater,_Fort_Stewart.jpg>) by Sgt. Joshua Laidacker, U.S. Army, public domain, via Wikimedia Commons. Cropped.*

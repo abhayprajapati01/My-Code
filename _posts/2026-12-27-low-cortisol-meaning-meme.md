@@ -5,7 +5,7 @@ tags: [low-cortisol, meme, trending, slang, internet-culture]
 seo_title: "Low cortisol meaning: the meme and dance explained"
 keywords: ["low cortisol meaning", "low cortisol meme", "low cortisol dance", "low cortisol song name", "high cortisol meaning slang"]
 image: /assets/blog/low-cortisol-meaning-meme-cover.jpg
-image_alt: "Low cortisol meaning: the meme and dance explained"
+image_alt: "Someone relaxing in a hammock beside a dog"
 faq:
   - q: "What is the low cortisol song called?"
     a: "The dance is set to \"Ai Đưa Em Về\", a Vietnamese song by TIA."
@@ -64,4 +64,6 @@ As a joke, yes. Medically, no. Very low cortisol can point to a serious conditio
 
 ---
 
-*Sources: [Know Your Meme: Low Cortisol Dance](https://knowyourmeme.com/memes/low-cortisol-dance), [Medical Channel Asia](https://medicalchannelasia.com/endocrine/low-cortisol-high-cortisol-the-hormone-behind-the-meme/), [Free Press Journal: India's top memes of 2026](https://www.freepressjournal.in/viral/google-indias-top-10-trending-memes-of-2026-from-6-7-to-ravi-kishans-jaldi-the-late). Cover is my own design.*
+*Sources: [Know Your Meme: Low Cortisol Dance](https://knowyourmeme.com/memes/low-cortisol-dance), [Medical Channel Asia](https://medicalchannelasia.com/endocrine/low-cortisol-high-cortisol-the-hormone-behind-the-meme/), [Free Press Journal: India's top memes of 2026](https://www.freepressjournal.in/viral/google-indias-top-10-trending-memes-of-2026-from-6-7-to-ravi-kishans-jaldi-the-late).*
+
+*Cover photo: [Dog and hammock (Unsplash)](<https://commons.wikimedia.org/wiki/File:Dog_and_hammock_(Unsplash).jpg>) by Drew Coffman, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via Wikimedia Commons. Cropped.*

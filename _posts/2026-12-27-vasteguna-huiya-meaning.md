@@ -5,7 +5,7 @@ tags: [vasteguna-huiya, meme, trending, slang, internet-culture]
 seo_title: "Vasteguna Huiya meaning: the viral meme explained"
 keywords: ["vasteguna huiya meaning", "vaste gana huiya meaning", "vastuguna huiya", "vasteguna huiya meme", "vasteguna huiya origin"]
 image: /assets/blog/vasteguna-huiya-meaning-cover.jpg
-image_alt: "Vasteguna Huiya meaning: the viral meme explained"
+image_alt: "Students at the Jantar Mantar protest in Delhi, July 2026"
 faq:
   - q: "What is the meaning of Vasteguna Huiya?"
     a: "It has no meaning in Hindi, Sanskrit or any other recognised language. It's a nonsense catchphrase people say for fun."
@@ -62,4 +62,6 @@ All three are used. It's a spoken joke, so there is no official spelling.
 
 ---
 
-*Sources: [Free Press Journal](https://www.freepressjournal.in/viral/what-is-vasteguna-huiya-the-viral-gen-z-phrase-that-has-made-its-way-to-parliament), [Oneindia](https://www.oneindia.com/india/what-is-vastuguna-huiya-viral-cjp-protest-reels-explained-8158543.html), [Brut India on 2026's "meaning" searches](https://www.brut.media/in/articles/culture-lifestyle/social-media/from-67-to-ragebait-india-s-top-10-trending-meaning-searches-of-2026-explained). Cover is my own design.*
+*Sources: [Free Press Journal](https://www.freepressjournal.in/viral/what-is-vasteguna-huiya-the-viral-gen-z-phrase-that-has-made-its-way-to-parliament), [Oneindia](https://www.oneindia.com/india/what-is-vastuguna-huiya-viral-cjp-protest-reels-explained-8158543.html), [Brut India on 2026's "meaning" searches](https://www.brut.media/in/articles/culture-lifestyle/social-media/from-67-to-ragebait-india-s-top-10-trending-meaning-searches-of-2026-explained).*
+
+*Cover photo: [Students from All Over India protesting against 2026 NEET UG paper lea…](<https://commons.wikimedia.org/wiki/File:Students_from_All_Over_India_protesting_against_2026_NEET_UG_paper_leak_place_Jantar_Mantar_on_20_July_2026_ahead_of_Parliament_March_27.jpg>) by Sumita Roy Dutta, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons. Cropped.*

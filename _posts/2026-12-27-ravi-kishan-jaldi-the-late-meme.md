@@ -5,7 +5,7 @@ tags: [ravi-kishan, jaldi-the-late, meme, trending, internet-culture]
 seo_title: "Jaldi the late meaning: Ravi Kishan memes explained"
 keywords: ["jaldi the late meaning", "ravi kishan meme", "jaldi the late meme", "money follows my brother", "home from work ravi kishan"]
 image: /assets/blog/ravi-kishan-jaldi-the-late-meme-cover.jpg
-image_alt: "Jaldi the late meaning: Ravi Kishan memes explained"
+image_alt: "Ravi Kishan at an airport"
 faq:
   - q: "What does Jaldi the late mean?"
     a: "Nothing exact. It's a jumbled phrase Ravi Kishan said to reporters, now used as a joke about rushing, being late or mixing up words."
@@ -70,4 +70,6 @@ An actor in Bhojpuri and Hindi films, and the BJP MP from Gorakhpur.
 
 ---
 
-*Sources: [Outlook India](https://www.outlookindia.com/national/from-jaldi-the-late-to-home-from-work-why-ravi-kishans-viral-clips-keep-taking-over-social-media), [Brut India](https://www.brut.media/in/articles/culture-lifestyle/social-media/ravi-kishan-vs-the-internet-how-every-appearance-becomes-a-meme), [Free Press Journal](https://www.freepressjournal.in/viral/ravi-kishans-jaldi-the-late-meme-reaches-liverpool-fc-fans-react-watch). Cover is my own design.*
+*Sources: [Outlook India](https://www.outlookindia.com/national/from-jaldi-the-late-to-home-from-work-why-ravi-kishans-viral-clips-keep-taking-over-social-media), [Brut India](https://www.brut.media/in/articles/culture-lifestyle/social-media/ravi-kishan-vs-the-internet-how-every-appearance-becomes-a-meme), [Free Press Journal](https://www.freepressjournal.in/viral/ravi-kishans-jaldi-the-late-meme-reaches-liverpool-fc-fans-react-watch).*
+
+*Cover photo: [Photos-Ravi-Kishan-snapped-at-the-airport-2](<https://commons.wikimedia.org/wiki/File:Photos-Ravi-Kishan-snapped-at-the-airport-2.jpg>) by Bollywood Hungama, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons. Cropped, with a blurred background added.*

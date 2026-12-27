@@ -5,7 +5,7 @@ tags: [clock-it, slang, trending, gen-z, internet-culture]
 seo_title: "Clock it meaning in slang, with the finger tap gesture"
 keywords: ["clock it meaning", "clock it slang meaning", "clock it meaning in hindi", "clock it finger tap", "clock that tea meaning"]
 image: /assets/blog/clock-it-meaning-slang-cover.jpg
-image_alt: "Clock it meaning in slang, with the finger tap gesture"
+image_alt: "A dancer at a vogue ball, the scene where clock it began"
 faq:
   - q: "What does clock it mean in Hindi?"
     a: "Roughly \"pakad liya\" or \"sahi pakda\": you noticed something and said it out loud."
@@ -66,4 +66,6 @@ Not usually. It depends on what you're pointing out. Calling out someone's insec
 
 ---
 
-*Sources: [Merriam-Webster](https://www.merriam-webster.com/slang/clock), [Know Your Meme](https://knowyourmeme.com/memes/clock-it-clock-that-tea-finger-thumb-tap), [Defender Network](https://defendernetwork.com/under-40/clock-it-misused-social-media/), [Brut India](https://www.brut.media/in/articles/culture-lifestyle/social-media/from-67-to-ragebait-india-s-top-10-trending-meaning-searches-of-2026-explained). Cover is my own design.*
+*Sources: [Merriam-Webster](https://www.merriam-webster.com/slang/clock), [Know Your Meme](https://knowyourmeme.com/memes/clock-it-clock-that-tea-finger-thumb-tap), [Defender Network](https://defendernetwork.com/under-40/clock-it-misused-social-media/), [Brut India](https://www.brut.media/in/articles/culture-lifestyle/social-media/from-67-to-ragebait-india-s-top-10-trending-meaning-searches-of-2026-explained).*
+
+*Cover photo: [Vogue en La Purísima](<https://commons.wikimedia.org/wiki/File:Vogue_en_La_Pur%C3%ADsima.jpg>) by Miguel Martínez Díaz, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons. Cropped.*

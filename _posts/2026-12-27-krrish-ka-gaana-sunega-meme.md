@@ -5,7 +5,7 @@ tags: [krrish-ka-gaana, meme, trending, bollywood, viral]
 seo_title: "Krrish ka gaana sunega meme: who is he and which song?"
 keywords: ["krrish ka gaana sunega", "krrish ka gaana sunega meme", "krrish ka gaana sunega song name", "krish ka gana sunega viral boy", "dhoom boy jamshedpur"]
 image: /assets/blog/krrish-ka-gaana-sunega-meme-cover.jpg
-image_alt: "Krrish ka gaana sunega meme: who is he and which song?"
+image_alt: "Krrish star Hrithik Roshan at a trailer launch"
 faq:
   - q: "Which song is in the Krrish ka gaana sunega meme?"
     a: "\"Dil Na Diya\" from the 2006 film Krrish, starring Hrithik Roshan."
@@ -65,4 +65,6 @@ Pintu Prasad from Jamshedpur, Jharkhand, also known online as Dhoom.
 
 ---
 
-*Sources: [Free Press Journal: India's top memes of 2026](https://www.freepressjournal.in/viral/google-indias-top-10-trending-memes-of-2026-from-6-7-to-ravi-kishans-jaldi-the-late), [Aaj Tak](https://www.aajtak.in/trending/story/dhoom-viral-boy-reaches-ranchi-jpsc-student-protest-sings-krish-ka-gaana-sunega-tstsd-dskc-2616915-2026-08-06), [Amar Ujala](https://www.amarujala.com/bizarre-news/2026-top-10-viral-memes-india-google-year-in-search-trending-viral-videos-2026-12-23). Cover is my own design.*
+*Sources: [Free Press Journal: India's top memes of 2026](https://www.freepressjournal.in/viral/google-indias-top-10-trending-memes-of-2026-from-6-7-to-ravi-kishans-jaldi-the-late), [Aaj Tak](https://www.aajtak.in/trending/story/dhoom-viral-boy-reaches-ranchi-jpsc-student-protest-sings-krish-ka-gaana-sunega-tstsd-dskc-2616915-2026-08-06), [Amar Ujala](https://www.amarujala.com/bizarre-news/2026-top-10-viral-memes-india-google-year-in-search-trending-viral-videos-2026-12-23).*
+
+*Cover photo: [Hrithik Roshan at trailer launch of The Roshans](<https://commons.wikimedia.org/wiki/File:Hrithik_Roshan_at_trailer_launch_of_The_Roshans.jpg>) by Bollywood Hungama, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons. Cropped, with a blurred background added.*

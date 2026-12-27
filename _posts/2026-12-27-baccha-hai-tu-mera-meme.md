@@ -5,7 +5,7 @@ tags: [baccha-hai-tu-mera, meme, trending, dhurandhar, bollywood]
 seo_title: "Baccha hai tu mera meme: meaning, movie and scene"
 keywords: ["baccha hai tu mera meme", "baccha hai tu mera meaning", "baccha hai tu mera movie name", "jameel jamali dialogue", "rakesh bedi dhurandhar dialogue"]
 image: /assets/blog/baccha-hai-tu-mera-meme-cover.jpg
-image_alt: "Baccha hai tu mera meme: meaning, movie and scene"
+image_alt: "Actor Rakesh Bedi at the Indian Telly Awards"
 faq:
   - q: "Which movie is Baccha hai tu mera from?"
     a: "Dhurandhar: The Revenge (2026)."
@@ -67,4 +67,6 @@ Word for word, "you are my child". In the meme it means "you're still a kid comp
 
 ---
 
-*Sources: [afaqs!](https://www.afaqs.com/news/advertising/baccha-hai-tu-mera-goes-viral-brands-rope-in-rakesh-bedi-after-dhurandhar-2-11432024), [Free Press Journal](https://www.freepressjournal.in/viral/baccha-hai-tu-mera-top-brands-government-services-join-viral-trend-of-jameel-jamalis-dialogue-from-dhurandhar-2-check-it-out), [BestMediaInfo](https://bestmediainfo.com/mediainfo/advertising/bachcha-hai-tu-mera-floods-brand-feeds-but-trend-fatigue-and-credit-concerns-surface-11265049). Cover is my own design.*
+*Sources: [afaqs!](https://www.afaqs.com/news/advertising/baccha-hai-tu-mera-goes-viral-brands-rope-in-rakesh-bedi-after-dhurandhar-2-11432024), [Free Press Journal](https://www.freepressjournal.in/viral/baccha-hai-tu-mera-top-brands-government-services-join-viral-trend-of-jameel-jamalis-dialogue-from-dhurandhar-2-check-it-out), [BestMediaInfo](https://bestmediainfo.com/mediainfo/advertising/bachcha-hai-tu-mera-floods-brand-feeds-but-trend-fatigue-and-credit-concerns-surface-11265049).*
+
+*Cover photo: [Rakesh bedi colors indian telly awards](<https://commons.wikimedia.org/wiki/File:Rakesh_bedi_colors_indian_telly_awards.jpg>) by Bollywood Hungama, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons. Cropped, with a blurred background added.*

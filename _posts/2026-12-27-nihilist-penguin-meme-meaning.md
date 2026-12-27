@@ -5,7 +5,7 @@ tags: [nihilist-penguin, meme, trending, explained, internet-culture]
 seo_title: "Nihilist penguin meme: meaning and the real story"
 keywords: ["nihilist penguin meme", "nihilist penguin meaning", "penguin walking to mountains meme", "nihilist penguin documentary", "why did the penguin leave the colony"]
 image: /assets/blog/nihilist-penguin-meme-meaning-cover.jpg
-image_alt: "Nihilist penguin meme: meaning and the real story"
+image_alt: "A lone Adélie penguin on an Antarctic shore"
 faq:
   - q: "Is the nihilist penguin video real?"
     a: "Yes. It's real footage from Werner Herzog's 2007 documentary Encounters at the End of the World."
@@ -62,4 +62,6 @@ A nihilist believes life has no built-in meaning or purpose.
 
 ---
 
-*Sources: [Little White Lies](https://lwlies.com/article/werner-herzog-penguin-encounters-at-the-end-of-the-world), [The Business Standard](https://www.tbsnews.net/world/penguin-walked-away-why-though-1343751), [Business Today: India's top memes of 2026](https://www.businesstoday.in/trending/story/from-ravi-kishan-to-messi-google-reveals-top-10-memes-that-had-indians-laughing-scrolling-and-searching-in-2026-572785-2026-12-13). Cover is my own design.*
+*Sources: [Little White Lies](https://lwlies.com/article/werner-herzog-penguin-encounters-at-the-end-of-the-world), [The Business Standard](https://www.tbsnews.net/world/penguin-walked-away-why-though-1343751), [Business Today: India's top memes of 2026](https://www.businesstoday.in/trending/story/from-ravi-kishan-to-messi-google-reveals-top-10-memes-that-had-indians-laughing-scrolling-and-searching-in-2026-572785-2026-12-13).*
+
+*Cover photo: [092-antartica 4O7A9857 (33167116410)](<https://commons.wikimedia.org/wiki/File:092-antartica_4O7A9857_(33167116410).jpg>) by Marinha do Brasil, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), via Wikimedia Commons. Cropped.*

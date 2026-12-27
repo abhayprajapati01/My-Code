@@ -5,7 +5,7 @@ tags: [maxxing, looksmaxxing, slang, trending, word-of-the-year]
 seo_title: "Maxxing meaning: looksmaxxing and other types explained"
 keywords: ["maxxing meaning", "looksmaxxing meaning", "what does maxxing mean", "sleepmaxxing meaning", "what is looksmaxxing"]
 image: /assets/blog/maxxing-meaning-looksmaxxing-cover.jpg
-image_alt: "Maxxing meaning: looksmaxxing and other types explained"
+image_alt: "A barber cutting a man's hair"
 faq:
   - q: "What does maxxing mean in slang?"
     a: "Putting maximum effort into one area of life. The area goes in front: sleepmaxxing, studymaxxing, looksmaxxing."
@@ -71,4 +71,6 @@ It's an internet spelling that stuck. The word is short for "maximizing".
 
 ---
 
-*Sources: [Dictionary.com: Word of the Year 2026](https://www.dictionary.com/e/word-of-the-year-2026/), [Scripps News](https://www.scrippsnews.com/us-news/are-you-maxxing-dictionary-com-names-its-2026-word-of-the-year), [Dexerto](https://www.dexerto.com/entertainment/maxxing-named-2026-word-of-the-year-after-67-and-rage-bait-3421840/). Cover is my own design.*
+*Sources: [Dictionary.com: Word of the Year 2026](https://www.dictionary.com/e/word-of-the-year-2026/), [Scripps News](https://www.scrippsnews.com/us-news/are-you-maxxing-dictionary-com-names-its-2026-word-of-the-year), [Dexerto](https://www.dexerto.com/entertainment/maxxing-named-2026-word-of-the-year-after-67-and-rage-bait-3421840/).*
+
+*Cover photo: [Barber cutting hair with comb. Back view of man in barber shop](<https://commons.wikimedia.org/wiki/File:Barber_cutting_hair_with_comb._Back_view_of_man_in_barber_shop.jpg>) by Nenad Stojkovic, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons. Cropped.*
