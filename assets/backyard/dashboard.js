@@ -1546,6 +1546,21 @@
       } }),
       saveStatus)));
 
+    // Take tracked keywords, unsaved drafts and index results to the new dashboard (never the login or token)
+    main.append(card('Move to the new dashboard', null, el('div', { class: 'form' },
+      el('p', { class: 'muted', text: 'Downloads your tracked keywords, unsaved drafts and index results. Add the file in the new dashboard under Settings, "Data from the old dashboard". Your password and GitHub token are not included.' }),
+      el('button', { class: 'btn', type: 'button', text: 'Download my old data', onclick: () => {
+        const data = { type: 'ap-dashboard-data', v: 1, watch: readJSON(KEY.watch, []), drafts: {}, index: readJSON(KEY.index, {}) };
+        for (const k of Object.keys(localStorage)) {
+          const d = k.startsWith(KEY.draft) ? readJSON(k, null) : null;
+          if (d) data.drafts[k.slice(KEY.draft.length)] = d;
+        }
+        const a = el('a', { href: URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' })), download: 'old-dashboard-data.json' });
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+        toast('Downloaded ' + data.watch.length + ' tracked keywords and ' + Object.keys(data.drafts).length + ' unsaved drafts.', 'ok');
+      } }))));
+
     // Privacy note
     main.append(card('Your own visits', null, el('p', { class: 'muted', text: 'Visits from this browser are not counted in your traffic, because you opened this dashboard here. Open the dashboard once on each device you use.' })));
   }
