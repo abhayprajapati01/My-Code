@@ -79,3 +79,9 @@ Ads are off until `adsense:` in `_config.yml` has your publisher ID and at least
 3. To keep one post free of ads, add `ads: false` to its top block.
 
 **Never click your own ads or ask others to.** Google closes accounts for it.
+
+## Daily automatic posts
+
+A scheduled task in the Claude app writes posts every morning at 6 AM and publishes them. To pause it, change the time or read a run, open **Scheduled** in the app.
+
+The scripts it uses are in `tools/daily/`: `photo.py` finds openly licensed real photos, `check.py` refuses posts with missing tags, sources, credits or repeated topics, and `publish.py` publishes only that day's checked posts, 20 a day at most.

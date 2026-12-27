@@ -49,3 +49,4 @@ exclude:
   - DASHBOARD.md
   - LICENSE
   - .claude
+  - tools
