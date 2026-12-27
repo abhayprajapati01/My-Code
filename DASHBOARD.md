@@ -1,6 +1,6 @@
 # Your website dashboard
 
-Open **https://www.abhayprajapati.in/backyard-of-site/** to see traffic and Google keywords, write and publish blog posts, and run security checks.
+Open **https://admin.abhayprajapati.in** to see traffic and Google keywords, write and publish blog posts, and run security checks.
 
 It has three locks:
 1. **Your own dashboard username and password.** Nothing shows until you log in.
@@ -53,7 +53,7 @@ The token is saved encrypted with your dashboard password. When it expires, make
 2. APIs & Services → Library: enable **Google Analytics Data API** and **Google Search Console API**.
 3. APIs & Services → OAuth consent screen: User type **External**, app name `Website dashboard`, your email. Under **Test users** add your own Gmail. Leave it in **Testing** mode, so only you can sign in.
 4. APIs & Services → Credentials → Create credentials → **OAuth client ID** → Web application.
-   - Authorized JavaScript origins: `https://www.abhayprajapati.in`
+   - Authorized JavaScript origins: `https://admin.abhayprajapati.in`
    - No redirect URIs needed.
 5. Copy the **Client ID** (`…apps.googleusercontent.com`) into Settings.
 
@@ -71,14 +71,15 @@ Click **Save to website** in Settings. This commits the IDs to `assets/site-conf
 
 ## How the dashboard is protected
 
+- The dashboard has its own address and its own repository (`abhayprajapati01/site-dashboard`), so ads and other scripts on the public website can't reach your login or token. Never add ads or analytics to it.
 - There's no server or database to break into: the site is static files on GitHub Pages.
 - Google data needs a sign-in from an account with access to your Analytics and Search Console. GitHub changes need your token.
 - **Dashboard login:** your password is turned into an AES-256 encryption key (PBKDF2, 600,000 rounds), which makes guessing very slow. The GitHub token is stored only in encrypted form.
 - **Wrong passwords:** after 5 wrong tries you have to wait (30 seconds, then longer each time, up to 15 minutes). After 10 wrong tries the saved token is erased.
 - **Auto-lock:** the dashboard locks after 15 minutes idle, or when you click 🔒 Lock dashboard. Reloading the page also locks it.
-- Tokens never leave your browser except to Google and GitHub; the page's security policy blocks every other address. The Google sign-in lasts at most an hour.
+- Tokens never leave your browser except to Google and GitHub; besides your own website, the page's security policy blocks every other address. The Google sign-in lasts at most an hour.
 - The page can't be embedded in other sites. Everything shown is treated as text, so a post can't inject code into the dashboard. Uploads are checked to be real images (no SVG).
-- Your own visits aren't counted once you've opened the dashboard on that device.
+- To stop counting your own visits, open https://www.abhayprajapati.in/backyard-of-site/ once in each browser you use.
 
 **Most important:** turn on 2-step verification for your GitHub and Google accounts. Whoever controls those controls the website.
 

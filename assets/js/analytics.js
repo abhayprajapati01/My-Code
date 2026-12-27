@@ -1,7 +1,7 @@
 /*
  * Visitor analytics (Google Analytics 4).
- * The Measurement ID lives in /assets/site-config.json and is set from the dashboard (/backyard-of-site/).
- * Nothing loads until a valid ID exists, on localhost, or for the site owner (opt-out set by the dashboard).
+ * The Measurement ID lives in /assets/site-config.json and is set from the dashboard (admin.abhayprajapati.in).
+ * Nothing loads until a valid ID exists, on localhost, or for the site owner (opt-out set by opening /backyard-of-site/).
  */
 (function () {
   'use strict';
