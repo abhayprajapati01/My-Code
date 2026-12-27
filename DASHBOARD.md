@@ -79,7 +79,7 @@ Click **Save to website** in Settings. This commits the IDs to `assets/site-conf
 - **Auto-lock:** the dashboard locks after 15 minutes idle, or when you click 🔒 Lock dashboard. Reloading the page also locks it.
 - Tokens never leave your browser except to Google and GitHub; besides your own website, the page's security policy blocks every other address. The Google sign-in lasts at most an hour.
 - The page can't be embedded in other sites. Everything shown is treated as text, so a post can't inject code into the dashboard. Uploads are checked to be real images (no SVG).
-- To stop counting your own visits, open https://www.abhayprajapati.in/backyard-of-site/ once in each browser you use.
+- To stop counting your own visits, open https://www.abhayprajapati.in/#no-track once in each browser you use. The page looks normal; it also erases any login and token the old dashboard left in that browser.
 
 **Most important:** turn on 2-step verification for your GitHub and Google accounts. Whoever controls those controls the website.
 
