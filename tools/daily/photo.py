@@ -12,7 +12,8 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 API = "https://commons.wikimedia.org/w/api.php?"
-UA = {"User-Agent": "blog-cover-finder/1.0"}
+# Wikimedia asks automated tools to say who they are. The site owner agreed to give the website address.
+UA = {"User-Agent": "BlogCoverFinder/1.0 (https://www.abhayprajapati.in/) Python-urllib/3"}
 # Free licences only. NonCommercial and NoDerivatives never match.
 FREE = re.compile(r"^(CC BY(-SA)? \d(\.\d)?( \w+)?|CC0|Public domain|GODL-India)$", re.I)
 AI = re.compile(r"\bAI[- ]generated|midjourney|stable diffusion|dall[- ·]?e\b|artificial intelligence generated|generative ai", re.I)
@@ -26,10 +27,11 @@ def get(url, pause=1.2):
             time.sleep(pause)
             return data
         except urllib.error.HTTPError as e:
-            print("HTTP", e.code, url[:60], (e.read() or b"")[:150])
+            wait = e.headers.get("Retry-After") or ""
+            print("HTTP", e.code, url[:60], "Retry-After:", wait or "none", (e.read() or b"")[:200], flush=True)
             if e.code != 429 or n == 3:
                 raise
-            time.sleep(15 * (n + 1))
+            time.sleep(min(int(wait), 60) + 1 if wait.isdigit() else 15 * (n + 1))
 
 
 def api(**p):
