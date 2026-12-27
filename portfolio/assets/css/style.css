@@ -337,6 +337,14 @@ main {
   position: relative;
 }
 
+/* keep the picture square at every width; the img tag has a fixed height attribute */
+.avatar-box img {
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
 .info-content .name {
   color: var(--white-2);
   font-size: var(--fs-3);
