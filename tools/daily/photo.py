@@ -32,14 +32,18 @@ def get(url, pause=1.2):
         except urllib.error.HTTPError as e:
             wait = e.headers.get("Retry-After") or ""
             print("HTTP", e.code, "from", url.split("/")[2], "- asked to wait", wait or "?", "s", flush=True)
-            if e.code not in (429, 503) or n == 5:
+            secs = int(wait) if wait.isdigit() else 0
+            if e.code not in (429, 503) or n == 5 or secs > 120:  # long wait asked: stop, never retry early
                 raise
-            time.sleep(max(min(int(wait), 60) if wait.isdigit() else 0, 5 * (n + 1)))
+            time.sleep(max(secs + 1, 5 * (n + 1)))
+        except urllib.error.URLError as e:
+            print("Could not reach", url.split("/")[2], "-", e.reason, flush=True)
+            raise
 
 
 def api(**p):
     base = dict(action="query", format="json", prop="imageinfo|categories", cllimit="max",
-                iiprop="url|size|mime|extmetadata", iiurlwidth=1920)
+                iiprop="url|size|mime|extmetadata", iiurlwidth=1280)
     for n in range(4):
         d = json.loads(get(API + urllib.parse.urlencode({**base, **p})))
         if "error" not in d:
@@ -85,12 +89,12 @@ def info(page):
         why = "licence not allowed: " + g("LicenseShortName")
     elif AI.search(text):
         why = "looks AI-generated"
-    elif i["width"] < 580:
+    elif i["width"] <= 1280:  # no resized copy exists, and full originals are strictly limited
         why = "too small"
     return dict(title=page["title"], w=i["width"], h=i["height"], lic=g("LicenseShortName"),
                 licurl=m.get("LicenseUrl", {}).get("value", ""), by=g("Artist") or "unknown author",
                 desc=g("ImageDescription")[:200], date=g("DateTimeOriginal")[:20], page=i["descriptionurl"],
-                src=i["url"] if i["width"] <= 1920 else i["thumburl"], why=why)
+                src=i.get("thumburl", ""), why=why)
 
 
 def find(work, queries):
