@@ -9,7 +9,6 @@
       Saves assets/blog/<slug>-cover.jpg and prints the credit line for the post.
 """
 import io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
-from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -21,20 +20,21 @@ UA = {"User-Agent": "BlogCoverFinder/1.0 (https://www.abhayprajapati.in/) Python
 FREE = re.compile(r"^(CC BY(-SA)? \d(\.\d)?( \w+)?|CC0|Public domain|GODL-India)$", re.I)
 AI = re.compile(r"\bAI[- ]generated|midjourney|stable diffusion|dall[- ·]?e\b|artificial intelligence generated|generative ai", re.I)
 W, H = 1200, 630
+PREVIEWS = 10  # keep requests to Wikimedia low
 
 
 def get(url, pause=1.2):
-    for n in range(4):
+    for n in range(6):
         try:
             data = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read()
             time.sleep(pause)
             return data
         except urllib.error.HTTPError as e:
             wait = e.headers.get("Retry-After") or ""
-            print("HTTP", e.code, url[:60], "Retry-After:", wait or "none", (e.read() or b"")[:200], flush=True)
-            if e.code != 429 or n == 3:
+            print("HTTP", e.code, "from", url.split("/")[2], "- asked to wait", wait or "?", "s", flush=True)
+            if e.code not in (429, 503) or n == 5:
                 raise
-            time.sleep(min(int(wait), 60) + 1 if wait.isdigit() else 15 * (n + 1))
+            time.sleep(max(min(int(wait), 60) if wait.isdigit() else 0, 5 * (n + 1)))
 
 
 def api(**p):
@@ -104,11 +104,15 @@ def find(work, queries):
             if pages is None:
                 print(f"Search is busy. Trying Category:{q} instead. For more, use: cats \"{q}\"")
                 pages = category(q)
-        for p in pages or []:
+        pages = sorted(pages or [], key=lambda p: p.get("index", 0))
+        room = max(1, PREVIEWS // len(queries))
+        if len(pages) > room and "index" not in pages[0]:
+            pages = pages[::len(pages) // room]
+        for p in pages:
             x = info(p)
             if x and x["why"]:
                 skipped[x["why"]] = skipped.get(x["why"], 0) + 1
-            if x and not x["why"] and x["title"] not in seen and len(found) < 30:
+            if x and not x["why"] and x["title"] not in seen and len(found) < PREVIEWS:
                 seen.add(x["title"])
                 found.append(x)
     sheet = Image.new("RGB", (1200, 230 * max(1, -(-len(found) // 4))), "white")
@@ -117,12 +121,11 @@ def find(work, queries):
     def thumb(x):
         small = re.sub(r"/\d+px-", "/330px-", x["src"]) if "/thumb/" in x["src"] else x["src"]
         try:
-            return get(small, 0.2)
+            return get(small, 0.5)
         except Exception as e:
             return e
 
-    with ThreadPoolExecutor(3) as pool:
-        thumbs = list(pool.map(thumb, found))
+    thumbs = [thumb(x) for x in found]
     for n, x in enumerate(found):
         at = (300 * (n % 4), 230 * (n // 4))
         try:
