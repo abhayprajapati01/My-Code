@@ -9,23 +9,27 @@ from check import ROOT, check, load
 REPO = "https://github.com/abhayprajapati01/My-Code"
 OWNER = "abhayprajapati01"
 SITE = "https://www.abhayprajapati.in"
-DAY = datetime.date.today().isoformat()
+IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+DAY = datetime.datetime.now(IST).date().isoformat()  # the site runs on India time
+CLOUD = os.environ.get("CLAUDE_CODE_REMOTE") == "true"  # cloud run: fresh checkout, its own GitHub access
 LIMIT = 20
 
 
 def git(*a, ok=True):
     r = subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
     if ok and r.returncode:
-        sys.exit(f"git {a[0]} failed: {r.stderr.strip()[-400:]}")
+        sys.exit(f"git {" ".join(x for x in a if "credential" not in x)[:60]} failed: {r.stderr.strip()[-400:]}")
     return r.stdout.strip()
 
 
 def ready():
-    if git("branch", "--show-current") != "main":
-        sys.exit("STOP: folder is not on the main branch.")
     if git("diff", "--cached", "--name-only"):
         sys.exit("STOP: there are staged changes that are not mine.")
-    git("fetch", "-q", "origin")
+    git("fetch", "-q", "origin", "+refs/heads/main:refs/remotes/origin/main")
+    if git("branch", "--show-current") != "main":
+        if not CLOUD or git("log", "--oneline", "origin/main..HEAD"):
+            sys.exit("STOP: folder is not on the main branch.")
+        git("checkout", "-q", "-B", "main", "origin/main")
     if git("log", "--oneline", "origin/main..main"):
         sys.exit("STOP: main has commits that were never pushed. Pushing would publish them too.")
     git("merge", "--ff-only", "-q", "origin/main")
@@ -65,9 +69,12 @@ def main(mode, dry):
     git("add", "--", *files)
     git("commit", "-q", "-m", f"Daily posts for {DAY} ({len(new)})", "-m",
         "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>", "--", *files)
+    push = ["push", "origin", "main:main"]
     helper = '!f() { test "$1" = get && echo username=%s && echo "password=$(gh auth token --user %s)"; }; f' % (OWNER, OWNER)
-    git("-c", "credential.helper=", "-c", "credential.helper=" + helper, "push", REPO, "main:main")
-    git("fetch", "-q", "origin")
+    if not CLOUD:
+        push = ["-c", "credential.helper=", "-c", "credential.helper=" + helper, "push", REPO, "main:main"]
+    git(*push)
+    git("fetch", "-q", "origin", "+refs/heads/main:refs/remotes/origin/main")
     left = [f"{SITE}/blog/{s}/" for s in slugs] + [f"{SITE}/assets/blog/{s}-cover.jpg" for s in slugs]
     for _ in range(30):
         left = [u for u in left if status(u) != 200]
