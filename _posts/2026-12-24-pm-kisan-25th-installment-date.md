@@ -2,6 +2,9 @@
 title: "PM Kisan 25th instalment: when it comes and 3 checks so ₹2,000 isn't stopped"
 description: "The PM Kisan 25th instalment is expected around February 2027. How to check your status, finish e-KYC and avoid a stopped payment."
 tags: [pm-kisan, farmers, government-schemes, trending, pm-kisan-25th-instalment, pm-kisan-status]
+seo_title: "PM Kisan 25th installment date and status check"
+keywords: ["pm kisan 25th installment date", "pm kisan status check", "pm kisan ekyc", "pm kisan next installment", "pm kisan payment not received"]
+last_modified_at: 2026-12-27
 image: /assets/blog/pm-kisan-25th-installment-date-cover.jpg
 image_alt: "Tractor ploughing a field in India"
 faq:

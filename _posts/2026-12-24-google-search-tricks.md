@@ -2,6 +2,9 @@
 title: "12 Google search tricks most people never use (number 4 saves hours)"
 description: "Find PDFs, search inside one website, remove junk results and more. Twelve Google search tricks with examples you can copy and use today."
 tags: [google, search, productivity, tech, tips, search-operators, google-tips]
+seo_title: "12 Google search tricks and operators, with examples"
+keywords: ["google search tricks", "google search operators", "google search tips", "how to search pdf on google", "how to search within a website"]
+last_modified_at: 2026-12-27
 image: /assets/blog/google-search-tricks-cover.jpg
 image_alt: "Google sign at its headquarters in Mountain View"
 faq:

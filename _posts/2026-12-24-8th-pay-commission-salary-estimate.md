@@ -2,6 +2,9 @@
 title: "8th Pay Commission: your ₹18,000 basic could become this much"
 description: "What the 8th Pay Commission could do to your salary at each fitment factor, why the real rise is smaller than it looks, and when the report is due."
 tags: [8th-pay-commission, salary, government-jobs, trending, fitment-factor, salary-calculator]
+seo_title: "8th Pay Commission salary: estimate by fitment factor"
+keywords: ["8th pay commission salary", "8th pay commission fitment factor", "8th pay commission salary calculator", "8th pay commission latest news", "18000 basic pay 8th pay commission"]
+last_modified_at: 2026-12-27
 image: /assets/blog/8th-pay-commission-salary-estimate-cover.jpg
 image_alt: "Secretariat Building in New Delhi"
 faq:

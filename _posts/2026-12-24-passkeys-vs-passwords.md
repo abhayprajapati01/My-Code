@@ -2,6 +2,9 @@
 title: "Stop using passwords: what passkeys are and how to switch in 2 minutes"
 description: "Passkeys let you sign in with a fingerprint and can't be phished. How they work, how to set one up on Google, and what happens if you lose your phone."
 tags: [passkeys, passwords, security, google, how-to, what-is-passkey, privacy]
+seo_title: "Passkeys vs passwords: what is a passkey and how to use it"
+keywords: ["passkeys vs passwords", "what is a passkey", "how to set up a passkey on google", "are passkeys safe", "passkey lost phone"]
+last_modified_at: 2026-12-27
 image: /assets/blog/passkeys-vs-passwords-cover.jpg
 image_alt: "A hardware security key"
 faq:

@@ -2,6 +2,9 @@
 title: "Will AI take your coding job? An honest answer from a working developer"
 description: "AI writes code quickly, but the job is more than typing. Which developer tasks are at risk, which are safe, and the skills to build in 2027."
 tags: [ai, programming, career, jobs, developers, ai-jobs, software-engineering]
+seo_title: "Will AI replace programmers? A developer's honest answer"
+keywords: ["will ai replace programmers", "will ai replace software engineers", "is coding still worth learning in 2027", "future of programming jobs", "ai and coding jobs"]
+last_modified_at: 2026-12-27
 image: /assets/blog/will-ai-replace-programmers-cover.jpg
 image_alt: "Code and a terminal window on a computer screen"
 faq:

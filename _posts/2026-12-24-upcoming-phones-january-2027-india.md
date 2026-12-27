@@ -2,6 +2,9 @@
 title: "Don't buy a phone before 7 January: 5 launches worth waiting for"
 description: "iQOO 16, Xiaomi 18 Pro and Redmi Note 17 Aura have confirmed January 2027 India dates. See what's official, what's a leak and who should wait."
 tags: [upcoming-phones, smartphones, tech, trending, iqoo-16, xiaomi-18-pro]
+seo_title: "Upcoming phones in January 2027 in India: launch dates"
+keywords: ["upcoming phones january 2027 india", "iqoo 16 launch date in india", "xiaomi 18 pro india launch", "redmi note 17 aura launch date", "upcoming smartphones 2027"]
+last_modified_at: 2026-12-27
 image: /assets/blog/upcoming-phones-january-2027-india-cover.jpg
 image_alt: "Back of a smartphone with its camera module, on a wooden table"
 faq:

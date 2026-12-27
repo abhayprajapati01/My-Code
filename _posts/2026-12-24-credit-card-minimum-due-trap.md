@@ -2,6 +2,9 @@
 title: "Paying only the \"minimum due\"? A ₹50,000 bill could take 16 years to clear"
 description: "What really happens when you pay only the minimum due on a credit card. A ₹50,000 example with numbers, and the fastest way out of card debt."
 tags: [credit-card, debt, money, explained, minimum-due, credit-card-interest]
+seo_title: "Credit card minimum due: what happens if you pay only that"
+keywords: ["credit card minimum due", "what happens if i pay only minimum due", "minimum amount due meaning", "credit card interest calculation", "how to clear credit card debt"]
+last_modified_at: 2026-12-27
 image: /assets/blog/credit-card-minimum-due-trap-cover.jpg
 image_alt: "A card inserted in a payment terminal"
 faq:

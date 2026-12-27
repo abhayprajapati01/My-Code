@@ -2,6 +2,9 @@
 title: "Real or AI? 9 ways to spot a fake photo or video before you forward it"
 description: "AI photos no longer have six fingers. Nine checks that still work for images, videos and voice calls, plus free tools to find the original."
 tags: [ai, deepfake, fact-check, safety, how-to, ai-images, scams]
+seo_title: "How to spot AI images and deepfakes: 9 checks"
+keywords: ["how to spot ai images", "how to identify deepfake video", "how to check if a photo is ai generated", "deepfake detection", "ai voice call scam"]
+last_modified_at: 2026-12-27
 image: /assets/blog/how-to-spot-ai-images-deepfakes-cover.jpg
 image_alt: "A magnifying glass held over a postage stamp"
 faq:

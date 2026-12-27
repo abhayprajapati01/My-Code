@@ -2,6 +2,9 @@
 title: "Golmaal 5, Mahakali, Love & War: January 2027 is stacked. Full release list"
 description: "Every big Indian film releasing in January 2027, with dates, cast and which weekends will clash: Mysaa, Golmaal 5, Mahakali, Love & War and more."
 tags: [movies, bollywood, golmaal-5, love-and-war, trending, mahakali, january-2027-movies]
+seo_title: "Upcoming movies in January 2027 in India: release list"
+keywords: ["upcoming movies january 2027", "bollywood movies january 2027", "golmaal 5 release date", "love and war release date", "mahakali release date"]
+last_modified_at: 2026-12-27
 image: /assets/blog/upcoming-movies-january-2027-india-cover.jpg
 image_alt: "Red-lit curtain and seats inside the Raj Mandir cinema, Jaipur"
 faq:

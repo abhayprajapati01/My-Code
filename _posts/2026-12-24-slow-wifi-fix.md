@@ -2,6 +2,9 @@
 title: "Paying for 100 Mbps and getting 12? Fix slow Wi-Fi in 10 minutes"
 description: "Slow Wi-Fi at home? Test it properly, move the router, pick the right band and channel, and know when it's your provider's fault."
 tags: [wifi, internet, how-to, tech, slow-internet, router]
+seo_title: "Slow Wi-Fi at home? How to fix it in 10 minutes"
+keywords: ["slow wifi fix", "why is my wifi so slow", "how to increase wifi speed", "2.4 ghz vs 5 ghz wifi", "best place for wifi router"]
+last_modified_at: 2026-12-27
 image: /assets/blog/slow-wifi-fix-cover.jpg
 image_alt: "A Wi-Fi router with three antennas"
 faq:

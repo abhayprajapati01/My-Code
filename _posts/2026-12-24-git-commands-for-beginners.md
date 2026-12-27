@@ -2,6 +2,9 @@
 title: "Broke your Git repo? 12 commands to save you, and how to undo anything"
 description: "The 12 Git commands beginners use every day, plus how to undo a commit, recover deleted work and fix a merge conflict without panic."
 tags: [git, github, programming, developers, how-to, git-commands, undo-commit]
+seo_title: "Git commands for beginners: 12 to know, plus undo"
+keywords: ["git commands for beginners", "basic git commands", "how to undo a git commit", "git merge conflict fix", "git fetch vs git pull"]
+last_modified_at: 2026-12-27
 image: /assets/blog/git-commands-for-beginners-cover.jpg
 image_alt: "Source code on a dark screen"
 faq:

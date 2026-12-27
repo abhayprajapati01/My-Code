@@ -38,7 +38,7 @@
 {%- endif %}
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <script src="/assets/js/analytics.js" defer></script>
-  <title>{{ seo_title | escape }}</title>
+  <title>{{ page.seo_title | default: seo_title | escape }}</title>
   <meta name="description" content="{{ seo_desc | escape }}">
   <meta name="author" content="Abhay Prajapati">
   <meta name="robots" content="index, follow, max-image-preview:large">

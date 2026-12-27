@@ -2,6 +2,9 @@
 title: "You unlock your phone more than you think. A 7-day plan to cut screen time"
 description: "A realistic 7-day plan to use your phone less without quitting social media. One small change a day, and the settings that do the work for you."
 tags: [screen-time, digital-wellbeing, habits, health, phone-addiction, digital-detox]
+seo_title: "How to reduce screen time: a 7-day phone plan"
+keywords: ["how to reduce screen time", "phone addiction", "how to stop phone addiction", "digital detox plan", "how much screen time is too much"]
+last_modified_at: 2026-12-27
 image: /assets/blog/phone-addiction-reduce-screen-time-cover.jpg
 image_alt: "Three people standing together, each looking at a phone"
 faq:

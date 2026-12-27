@@ -65,6 +65,7 @@ Click **Save to website** in Settings. This commits the IDs to `assets/site-conf
 
 - **Traffic:** visitors right now, visitors per day, top pages, where people come from, countries, devices.
 - **Keywords:** what people search on Google to find you, your position, and quick wins. Add keywords you want to rank for under "Keywords you are tracking". Search Console data is about 2 days behind.
+- **Posts:** views, Google clicks, position and target keyword for each post. **Check index status** asks Google whether each post is indexed; for one that isn't, follow **Request indexing** to Search Console.
 - **Blog:** New post → write → Publish. It's live in about a minute. Untick "Published" to keep a hidden draft. Images: use "+ Image" or "Upload cover" (JPG/PNG/WebP/GIF, up to 3 MB).
 - **Security:** run it every week or two. A red **Alert** means something unexpected: a change you didn't make, an unknown script on a page, someone else with access, or HTTPS turned off.
 

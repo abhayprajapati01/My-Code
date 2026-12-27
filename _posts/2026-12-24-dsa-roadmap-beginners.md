@@ -2,6 +2,9 @@
 title: "DSA roadmap: what to learn first, what to skip, and how many problems you need"
 description: "A 16-week DSA roadmap for beginners: topics in order, how many problems to solve, what to do when you're stuck, and what you can skip at first."
 tags: [dsa, leetcode, programming, placements, students, dsa-roadmap, data-structures, coding-interview]
+seo_title: "DSA roadmap for beginners: 16-week plan"
+keywords: ["dsa roadmap for beginners", "dsa roadmap", "how to start dsa", "dsa topics in order", "how many leetcode problems to solve"]
+last_modified_at: 2026-12-27
 image: /assets/blog/dsa-roadmap-beginners-cover.jpg
 image_alt: "Whiteboard with diagrams and notes"
 faq:

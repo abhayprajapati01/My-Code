@@ -2,6 +2,9 @@
 title: "WhatsApp usernames: how to chat without sharing your phone number"
 description: "WhatsApp usernames let people message you without seeing your number. How they work, what a username key is, and how to pick a safe name."
 tags: [whatsapp, privacy, apps, how-to, trending, whatsapp-username, username-key]
+seo_title: "WhatsApp username: how to set it and hide your number"
+keywords: ["whatsapp username", "how to create whatsapp username", "whatsapp username key", "how to hide phone number on whatsapp", "whatsapp username feature"]
+last_modified_at: 2026-12-27
 image: /assets/blog/whatsapp-username-feature-cover.jpg
 image_alt: "Person typing in a WhatsApp chat on a phone"
 faq:

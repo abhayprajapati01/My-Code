@@ -56,7 +56,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .dot.on { background: var(--green); }
 .back { font-size: 12px; color: var(--dim); }
 
-.main { padding: 28px 32px 60px; max-width: 1280px; width: 100%; outline: none; }
+.main { padding: 28px 32px 60px; min-width: 0; max-width: 1280px; width: 100%; outline: none; }
 .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
 .head h1 { font-size: 24px; font-weight: 700; letter-spacing: -0.01em; }
 .head p { color: var(--dim); margin-top: 2px; }
@@ -72,6 +72,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .card h2 { font-size: 14px; font-weight: 600; margin-bottom: 12px; display: flex; justify-content: space-between; gap: 8px; align-items: center; }
 .card h2 small { color: var(--dim); font-weight: 400; font-size: 12px; }
 .card + .card, .grid + .card, .card + .grid, .grid + .grid { margin-top: 16px; }
+.grid > .card { margin-top: 0; }
 
 .kpi .label { color: var(--dim); font-size: 12px; }
 .kpi .value { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; margin-top: 2px; font-variant-numeric: tabular-nums; }

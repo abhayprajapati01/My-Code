@@ -27,7 +27,7 @@
   }
 
   const IDLE_LIMIT_MS = 15 * 60 * 1000;
-  const KEY = { cfg: 'ap_admin_cfg', gh: 'ap_admin_gh', watch: 'ap_admin_watch', range: 'ap_admin_range', draft: 'ap_admin_draft:' };
+  const KEY = { cfg: 'ap_admin_cfg', gh: 'ap_admin_gh', watch: 'ap_admin_watch', range: 'ap_admin_range', index: 'ap_admin_index', draft: 'ap_admin_draft:' };
   const GOOGLE_SCOPES = 'https://www.googleapis.com/auth/analytics.readonly https://www.googleapis.com/auth/webmasters.readonly';
   const IMAGE_TYPES = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/gif': 'gif' };
   const MAX_IMAGE_BYTES = 3 * 1024 * 1024;
@@ -751,6 +751,153 @@
     main.append(card('Pages that rank on Google', 'Clicks', barList((pages.rows || []).map((r) => ({ name: r.keys[0].replace(/^https?:\/\/[^/]+/, '') || '/', value: r.clicks })))));
   }
 
+  // ---------- Posts tab: numbers for each blog post ----------
+  // URL Inspection allows 2,000 checks a day, so results are kept on this device and refreshed on request.
+  const inspectUrl = (path) => gapi('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { inspectionUrl: SITE_ORIGIN + path, siteUrl: cfg.gsc_site });
+  const postPath = (u) => u.replace(/^https?:\/\/[^/]+/, '').replace(/[?#].*$/, '').replace(/\/?$/, '/');
+
+  async function renderPosts(main) {
+    const days = currentRange();
+    main.append(header('Posts', 'Visitors, Google search and index status for every blog post.', rangeSelector(days, setRange)));
+    if (!cfg.ga_property_id && !cfg.gsc_site) {
+      main.append(notice('Connect Google', 'Add your Analytics and Search Console details in Settings.', el('a', { class: 'btn primary', href: '#settings', text: 'Open Settings' })));
+      return;
+    }
+    if (!googleReady()) { main.append(googleGate('your Analytics and Search Console')); return; }
+    const wait = loading('Loading posts…');
+    main.append(wait);
+
+    const gscRange = { startDate: isoDate(daysAgo(days + 1)), endDate: isoDate(daysAgo(2)) };
+    const blogOnly = [{ filters: [{ dimension: 'page', operator: 'contains', expression: '/blog/' }] }];
+    const need = (ok, what) => (ok ? null : Promise.reject(new Error(what + ' is not connected in Settings.')));
+    const [postsRes, gaRes, pageRes, queryRes] = await Promise.allSettled([
+      fetch('/blog/posts.json', { cache: 'no-cache', credentials: 'omit' }).then((r) => { if (!r.ok) throw new Error('Could not load the list of posts (' + r.status + ').'); return r.json(); }),
+      need(cfg.ga_property_id, 'Google Analytics') || ga({
+        dateRanges: [{ startDate: (days - 1) + 'daysAgo', endDate: 'today' }],
+        dimensions: [{ name: 'pagePath' }], metrics: [{ name: 'screenPageViews' }, { name: 'activeUsers' }], limit: 5000,
+        dimensionFilter: { filter: { fieldName: 'pagePath', stringFilter: { matchType: 'BEGINS_WITH', value: '/blog/' } } },
+      }),
+      need(cfg.gsc_site, 'Search Console') || gsc({ ...gscRange, dimensions: ['page'], dimensionFilterGroups: blogOnly, rowLimit: 5000 }),
+      need(cfg.gsc_site, 'Search Console') || gsc({ ...gscRange, dimensions: ['page', 'query'], dimensionFilterGroups: blogOnly, rowLimit: 25000 }),
+    ]);
+    wait.remove();
+    if (postsRes.status === 'rejected') throw postsRes.reason;
+    const gaOk = gaRes.status === 'fulfilled';
+    const gscOk = pageRes.status === 'fulfilled' && queryRes.status === 'fulfilled';
+    if (!gaOk) main.append(notice('Visitor numbers are missing', gaRes.reason.message));
+    if (!gscOk) main.append(notice('Google search numbers are missing', (pageRes.reason || queryRes.reason).message));
+
+    const cache = readJSON(KEY.index, {});
+    const posts = new Map(postsRes.value.map((p) => [p.url, {
+      ...p, views: 0, users: 0, clicks: 0, impressions: 0, posSum: 0, queries: [], index: cache[p.url] || null,
+    }]));
+    if (gaOk) for (const r of gaRows(gaRes.value)) {
+      const p = posts.get(postPath(r.d[0]));
+      if (p) { p.views += r.m[0]; p.users += r.m[1]; }
+    }
+    if (gscOk) {
+      for (const r of pageRes.value.rows || []) {
+        const p = posts.get(postPath(r.keys[0]));
+        if (p) { p.clicks += r.clicks; p.impressions += r.impressions; p.posSum += r.position * r.impressions; }
+      }
+      for (const r of queryRes.value.rows || []) {
+        const p = posts.get(postPath(r.keys[0]));
+        if (p) p.queries.push({ query: r.keys[1].toLowerCase(), clicks: r.clicks, impressions: r.impressions, position: r.position });
+      }
+    }
+    const list = [...posts.values()];
+    for (const p of list) {
+      p.position = p.impressions ? p.posSum / p.impressions : null;
+      p.queries.sort((a, b) => b.clicks - a.clicks || b.impressions - a.impressions);
+    }
+    const sum = (k) => list.reduce((n, p) => n + p[k], 0);
+
+    const kpis = el('div', { class: 'grid kpis' });
+    const drawKpis = () => {
+      const checked = list.filter((p) => p.index);
+      kpis.replaceChildren(
+        kpi('Posts', nf(list.length)),
+        kpi('Post views', gaOk ? nf(sum('views')) : '—'),
+        kpi('Clicks from Google', gscOk ? nf(sum('clicks')) : '—'),
+        kpi('Posts shown on Google', gscOk ? nf(list.filter((p) => p.impressions).length) : '—'),
+        kpi('Indexed', checked.length ? nf(checked.filter((p) => p.index.ok).length) + ' / ' + nf(checked.length) : '—', null, { note: checked.length ? 'of posts checked' : 'Not checked yet' }));
+    };
+
+    const indexCell = (p) => {
+      if (!p.index) return el('td', null, badge('Not checked'));
+      const link = /^https:\/\/search\.google\.com\//.test(p.index.link || '') ? p.index.link : null;
+      return el('td', { title: 'Checked ' + new Date(p.index.t).toLocaleString() + (p.index.crawled ? '. Google last visited ' + new Date(p.index.crawled).toLocaleDateString() : '') },
+        badge(p.index.ok ? 'Indexed' : 'Not indexed', p.index.ok ? 'ok' : 'warn'),
+        p.index.ok ? null : el('div', { class: 'muted', text: p.index.state }),
+        !p.index.ok && link ? el('a', { href: link, target: '_blank', rel: 'noopener noreferrer', text: 'Request indexing ↗' }) : null);
+    };
+    const keywordCell = (p) => {
+      const td = el('td', { class: 'wrap' });
+      if (!p.keywords.length && !p.queries.length) { td.append(el('span', { class: 'muted', text: '—' })); return td; }
+      if (p.keywords.length) {
+        const hit = p.queries.find((q) => q.query === p.keywords[0].toLowerCase());
+        td.append(el('div', { title: 'Also targeting: ' + p.keywords.slice(1).join(', ') }, p.keywords[0], ' ',
+          hit ? badge('#' + hit.position.toFixed(1), hit.position <= 10 ? 'ok' : 'info') : gscOk ? badge('not ranking yet') : null));
+      }
+      if (p.queries.length) td.append(el('div', { class: 'muted', text: 'Top search: ' + p.queries[0].query + ' (#' + p.queries[0].position.toFixed(1) + ')' }));
+      return td;
+    };
+
+    let sortKey = 'views', sortDesc = true, filter = '';
+    const tbody = el('tbody');
+    const draw = () => {
+      const val = (p) => (p[sortKey] == null ? (sortDesc ? -Infinity : Infinity) : p[sortKey]);
+      const rows = list.filter((p) => (p.title + ' ' + p.keywords.join(' ')).toLowerCase().includes(filter))
+        .sort((a, b) => { const x = val(a), y = val(b); return x === y ? 0 : (x > y ? 1 : -1) * (sortDesc ? -1 : 1); });
+      tbody.replaceChildren(...(rows.length ? rows.map((p) => el('tr', null,
+        el('td', { class: 'wrap' }, el('a', { href: p.url, target: '_blank', rel: 'noopener', text: p.title }), el('div', { class: 'muted', text: p.date })),
+        el('td', { class: 'n', text: gaOk ? nf(p.views) : '—' }),
+        el('td', { class: 'n', text: gaOk ? nf(p.users) : '—' }),
+        el('td', { class: 'n', text: gscOk ? nf(p.clicks) : '—' }),
+        el('td', { class: 'n', text: gscOk ? nf(p.impressions) : '—' }),
+        el('td', { class: 'n', text: p.position ? p.position.toFixed(1) : '—' }),
+        keywordCell(p), indexCell(p)))
+        : [el('tr', null, el('td', { colspan: 8, class: 'empty', text: 'No posts match.' }))]));
+    };
+    const th = (label, key) => {
+      const sort = () => { sortDesc = sortKey === key ? !sortDesc : key !== 'position'; sortKey = key; draw(); };
+      return el('th', { class: 'n sortable', text: label, tabindex: 0, onclick: sort, onkeydown: (e) => { if (e.key === 'Enter') sort(); } });
+    };
+
+    const search = el('input', { class: 'input', placeholder: 'Filter by title or keyword…', 'aria-label': 'Filter posts' });
+    search.addEventListener('input', () => { filter = search.value.trim().toLowerCase(); draw(); });
+    const btnCheck = el('button', { class: 'btn primary', text: 'Check index status', disabled: !cfg.gsc_site });
+    btnCheck.addEventListener('click', async () => {
+      btnCheck.disabled = true;
+      let next = 0, done = 0, failed = null;
+      const worker = async () => {
+        while (next < list.length && !failed) {
+          const p = list[next++];
+          try {
+            const res = (await inspectUrl(p.url)).inspectionResult || {};
+            const s = res.indexStatusResult || {};
+            p.index = { ok: s.verdict === 'PASS', state: s.coverageState || 'Unknown', crawled: s.lastCrawlTime || null, link: res.inspectionResultLink || null, t: Date.now() };
+            btnCheck.textContent = 'Checking ' + (++done) + ' / ' + list.length;
+          } catch (e) { failed = e; }
+        }
+      };
+      await Promise.all([worker(), worker(), worker(), worker(), worker()]);
+      writeJSON(KEY.index, Object.fromEntries(list.filter((p) => p.index).map((p) => [p.url, p.index])));
+      btnCheck.disabled = false;
+      btnCheck.textContent = 'Check index status';
+      drawKpis();
+      draw();
+      if (failed) toast('Index check stopped: ' + failed.message, 'bad'); else toast('Checked ' + done + ' posts.', 'ok');
+    });
+
+    drawKpis();
+    draw();
+    main.append(kpis, card('All posts', 'Last ' + days + ' days. Google search data is ~2 days behind',
+      el('div', { class: 'head-actions', style: 'margin-bottom:12px' }, search, btnCheck),
+      el('div', { class: 'tbl-wrap' }, el('table', { class: 'tbl' },
+        el('thead', null, el('tr', null, el('th', { text: 'Post', style: 'min-width:220px' }), th('Views', 'views'), th('Visitors', 'users'), th('Google clicks', 'clicks'), th('Shown', 'impressions'), th('Position', 'position'), el('th', { text: 'Target keyword' }), el('th', { text: 'Google index' }))), tbody))));
+  }
+
   // ---------- Markdown preview (safe) ----------
   function escapeHtml(s) {
     return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
@@ -1400,7 +1547,7 @@
   }
 
   // ---------- router ----------
-  const routes = { overview: renderOverview, keywords: renderKeywords, blog: renderBlog, security: renderSecurity, settings: renderSettings };
+  const routes = { overview: renderOverview, keywords: renderKeywords, posts: renderPosts, blog: renderBlog, security: renderSecurity, settings: renderSettings };
   let routeToken = 0;
   function route() {
     if (!vaultKey) { showLock(); return; }

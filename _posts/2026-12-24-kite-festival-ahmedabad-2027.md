@@ -2,6 +2,9 @@
 title: "Ahmedabad kite festival 2027: free entry, dates and how to plan your visit"
 description: "The International Kite Festival 2027 runs 10 to 15 January in Ahmedabad and entry is free. Best days to go, what to carry and kite safety rules."
 tags: [uttarayan, kite-festival, ahmedabad, gujarat, travel, trending, international-kite-festival, makar-sankranti]
+seo_title: "International Kite Festival Ahmedabad 2027: dates, entry"
+keywords: ["international kite festival ahmedabad 2027", "kite festival ahmedabad 2027 dates", "uttarayan 2027", "ahmedabad kite festival tickets", "kite festival gujarat 2027"]
+last_modified_at: 2026-12-27
 image: /assets/blog/kite-festival-ahmedabad-2027-cover.jpg
 image_alt: "A string of colourful kites in the sky in India"
 faq:

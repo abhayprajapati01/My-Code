@@ -2,6 +2,9 @@
 title: "\"Storage full\" again? Free up 10 GB without deleting a single photo you love"
 description: "Phone storage full? Clear WhatsApp media, app cache, downloads and duplicates in 15 minutes, in the order that frees the most space first."
 tags: [android, iphone, storage, how-to, tech, free-up-space, whatsapp]
+seo_title: "Phone storage full? How to free up space fast"
+keywords: ["phone storage full", "how to free up space on phone", "how to clear whatsapp storage", "clear app cache android", "iphone storage full"]
+last_modified_at: 2026-12-27
 image: /assets/blog/phone-storage-full-fix-cover.jpg
 image_alt: "A microSD card on a fingertip"
 faq:

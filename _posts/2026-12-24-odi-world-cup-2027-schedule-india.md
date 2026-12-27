@@ -2,6 +2,9 @@
 title: "India vs Pakistan on 10 October: ODI World Cup 2027 dates, teams and format"
 description: "The 2027 ODI World Cup runs from 2 October to 21 November in South Africa, Zimbabwe and Namibia. India's early games, teams and the new format."
 tags: [cricket, odi-world-cup-2027, india-vs-pakistan, trending, world-cup-2027-schedule, icc]
+seo_title: "ODI World Cup 2027 schedule: India matches and format"
+keywords: ["odi world cup 2027 schedule", "india vs pakistan world cup 2027 date", "world cup 2027 host country", "world cup 2027 teams", "world cup 2027 final venue"]
+last_modified_at: 2026-12-27
 image: /assets/blog/odi-world-cup-2027-schedule-india-cover.jpg
 image_alt: "Wanderers Stadium in Johannesburg, venue of the 2027 World Cup final"
 faq:

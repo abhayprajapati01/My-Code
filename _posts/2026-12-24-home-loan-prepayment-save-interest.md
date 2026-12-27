@@ -2,6 +2,9 @@
 title: "One extra EMI a year saves ₹10 lakh on a ₹50 lakh home loan"
 description: "On a ₹50 lakh home loan at 8.5% for 20 years, one extra EMI a year saves over ₹10 lakh. See the maths for three ways to prepay."
 tags: [home-loan, emi, money, savings, home-loan-prepayment, loan-calculator]
+seo_title: "Home loan prepayment: how much interest you save"
+keywords: ["home loan prepayment", "one extra emi per year home loan", "how to reduce home loan interest", "how much to prepay on home loan", "best time to prepay home loan"]
+last_modified_at: 2026-12-27
 image: /assets/blog/home-loan-prepayment-save-interest-cover.jpg
 image_alt: "An old key in the lock of a wooden door"
 faq:

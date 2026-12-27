@@ -2,6 +2,9 @@
 title: "\"Tell me about yourself\": a 60-second answer that works (with examples)"
 description: "A simple formula for \"Tell me about yourself\", with sample answers for freshers, experienced people and career switchers, and lines to avoid."
 tags: [interview, jobs, freshers, career, placements, interview-questions, self-introduction]
+seo_title: "\"Tell me about yourself\" answer for freshers and others"
+keywords: ["tell me about yourself interview answer", "tell me about yourself for freshers", "self introduction in interview", "how to introduce yourself in interview", "tell me about yourself sample answer"]
+last_modified_at: 2026-12-27
 image: /assets/blog/tell-me-about-yourself-interview-answer-cover.jpg
 image_alt: "Two people facing each other in a job interview"
 faq:

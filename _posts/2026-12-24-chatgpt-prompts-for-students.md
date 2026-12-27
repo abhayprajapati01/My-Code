@@ -2,6 +2,9 @@
 title: "15 ChatGPT prompts that help you study, instead of doing it for you"
 description: "Copy-paste AI prompts for understanding hard topics, making quizzes, fixing essays and planning revision. They work in ChatGPT, Gemini and Claude."
 tags: [chatgpt, ai, students, study-tips, prompts, chatgpt-prompts, exams]
+seo_title: "15 best ChatGPT prompts for students (copy and paste)"
+keywords: ["chatgpt prompts for students", "chatgpt prompts for studying", "ai prompts for students", "chatgpt prompts for exam preparation", "best chatgpt prompts for study"]
+last_modified_at: 2026-12-27
 image: /assets/blog/chatgpt-prompts-for-students-cover.jpg
 image_alt: "Students studying together with books and a laptop in a library"
 faq:

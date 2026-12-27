@@ -2,6 +2,9 @@
 title: "Can't study for more than 10 minutes? 8 focus methods that work"
 description: "Lose focus after 10 minutes? Eight practical ways to concentrate on studies, including a phone rule, a 25-minute method and active recall."
 tags: [study-tips, focus, students, exams, productivity, concentration, how-to-focus]
+seo_title: "How to focus on studies: 8 methods that work"
+keywords: ["how to focus on studies", "how to concentrate on studies", "how to study without distraction", "pomodoro technique for studying", "active recall"]
+last_modified_at: 2026-12-27
 image: /assets/blog/how-to-focus-on-studies-cover.jpg
 image_alt: "A notebook, pens and glasses on a study desk"
 faq:

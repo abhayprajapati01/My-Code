@@ -2,6 +2,9 @@
 title: "GTA 6 is out, but not on PC. When will it come, and what will it cost?"
 description: "GTA 6 costs ₹5,999 in India on PS5 and Xbox. There's no PC date yet. What Rockstar's past releases tell us, and whether to buy a console now."
 tags: [gta-6, gaming, pc, ps5, trending, gta-6-pc, gta-6-price]
+seo_title: "GTA 6 price in India and PC release date"
+keywords: ["gta 6 price in india", "gta 6 pc release date", "is gta 6 available on pc", "gta 6 ps5 price india", "gta 6 on ps4"]
+last_modified_at: 2026-12-27
 image: /assets/blog/gta-6-price-india-pc-release-date-cover.jpg
 image_alt: "Hands holding a red PlayStation 5 DualSense controller"
 faq:

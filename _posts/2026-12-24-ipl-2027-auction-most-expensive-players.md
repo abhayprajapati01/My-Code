@@ -2,6 +2,9 @@
 title: "₹28 crore for one player? The 10 most expensive buys of the IPL 2027 auction"
 description: "Matheesha Pathirana broke the IPL auction record at ₹28 crore. See the top 10 buys of IPL 2027, the bargains, and why he won't get the full amount."
 tags: [ipl-2027, cricket, ipl-auction, trending, matheesha-pathirana, ipl-2027-sold-players-list]
+seo_title: "IPL 2027 auction: 10 most expensive players"
+keywords: ["ipl 2027 auction most expensive player", "ipl 2027 auction", "most expensive player in ipl history", "matheesha pathirana ipl 2027 price", "ipl 2027 sold players list"]
+last_modified_at: 2026-12-27
 image: /assets/blog/ipl-2027-auction-most-expensive-players-cover.jpg
 image_alt: "Cricket match at M. A. Chidambaram Stadium, Chennai"
 faq:

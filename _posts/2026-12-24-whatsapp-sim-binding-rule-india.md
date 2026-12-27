@@ -2,6 +2,9 @@
 title: "Will WhatsApp stop working if you remove your SIM? The new rule explained"
 description: "India's SIM binding rule starts on 1 January 2027 for new WhatsApp accounts. What it means for WhatsApp Web, two phones and travel abroad."
 tags: [whatsapp, sim-binding, telecom, privacy, trending, whatsapp-new-rule, dot]
+seo_title: "WhatsApp SIM binding rule in India explained"
+keywords: ["whatsapp sim binding", "whatsapp sim binding rule india", "whatsapp new rule 2027", "whatsapp without sim", "whatsapp web sim binding"]
+last_modified_at: 2026-12-27
 image: /assets/blog/whatsapp-sim-binding-rule-india-cover.jpg
 image_alt: "A SIM card in its plastic holder"
 faq:

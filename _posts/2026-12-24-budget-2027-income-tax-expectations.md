@@ -2,6 +2,9 @@
 title: "Budget 2027: will salary up to ₹13 lakh become tax-free?"
 description: "What salaried people could get in Budget 2027: a ₹1 lakh standard deduction, higher 80C limit and more. What's demanded, and what's decided so far."
 tags: [budget-2027, income-tax, salary, trending, standard-deduction, tax-slabs]
+seo_title: "Budget 2027 income tax expectations for salaried people"
+keywords: ["budget 2027 income tax", "budget 2027 expectations", "budget 2027 date", "standard deduction budget 2027", "budget 2027 for salaried employees"]
+last_modified_at: 2026-12-27
 image: /assets/blog/budget-2027-income-tax-expectations-cover.jpg
 image_alt: "Dome of the Secretariat Building, New Delhi"
 faq:

@@ -2,6 +2,9 @@
 title: "7 rules change on 1 January 2027. Number 1 could get you ₹25,000 back"
 description: "From 1 January 2027: compensation for online fraud, fewer bank SMS alerts, WhatsApp SIM checks, LPG prices and more. What changes and what to do."
 tags: [new-rules-2027, banking, upi, lpg, trending, rule-changes-january-2027, sms-alerts]
+seo_title: "New rules from 1 January 2027 in India: 7 changes"
+keywords: ["new rules from 1 january 2027", "rule changes january 2027 india", "new bank rules january 2027", "upi new rules january 2027", "lpg price january 2027"]
+last_modified_at: 2026-12-27
 image: /assets/blog/new-rules-1-january-2027-india-cover.jpg
 image_alt: "An Indian 500 rupee banknote"
 faq:

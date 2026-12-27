@@ -2,6 +2,9 @@
 title: "Sent money to the wrong UPI ID? Do this in the next 10 minutes"
 description: "Sent a UPI payment to the wrong person? Steps to get it back: contact the receiver, your app, your bank, NPCI and then the RBI Ombudsman."
 tags: [upi, banking, how-to, money, wrong-upi-payment, upi-refund]
+seo_title: "Wrong UPI transfer: how to get your money back"
+keywords: ["wrong upi transfer", "how to get money back from wrong upi transfer", "sent money to wrong upi id", "npci upi complaint", "wrong upi payment refund"]
+last_modified_at: 2026-12-27
 image: /assets/blog/wrong-upi-transfer-money-back-cover.jpg
 image_alt: "A person using a QR code on a phone at a gate"
 faq:

@@ -2,6 +2,9 @@
 title: "Earn ₹12.75 lakh? Your tax is zero. Earn ₹13 lakh? Here's what happens"
 description: "Why a ₹12.75 lakh salary pays no tax in the new regime, what marginal relief does just above it, and the tax at ₹13, 15, 18, 20 and 25 lakh."
 tags: [income-tax, salary, new-tax-regime, money, trending, marginal-relief, tax-slabs]
+seo_title: "Income tax on ₹12.75 lakh salary: why it is zero"
+keywords: ["income tax on 12.75 lakh salary", "zero tax up to 12.75 lakh", "marginal relief new tax regime", "tax on 13 lakh salary new regime", "12 lakh income tax free"]
+last_modified_at: 2026-12-27
 image: /assets/blog/zero-income-tax-12-75-lakh-salary-cover.jpg
 image_alt: "Three pocket calculators"
 faq:

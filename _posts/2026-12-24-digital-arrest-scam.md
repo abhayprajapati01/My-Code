@@ -2,6 +2,9 @@
 title: "\"You are under digital arrest\": the video call scam that fools smart people"
 description: "There is no such thing as digital arrest in Indian law. How the scam works, the exact lines callers use, and what to do if it happens to you."
 tags: [scams, cyber-crime, safety, explained, digital-arrest, 1930-helpline]
+seo_title: "Digital arrest scam: how it works and what to do"
+keywords: ["digital arrest scam", "digital arrest meaning", "what is digital arrest", "digital arrest complaint number", "cyber crime helpline 1930"]
+last_modified_at: 2026-12-27
 image: /assets/blog/digital-arrest-scam-cover.jpg
 image_alt: "Hands holding a smartphone in a dark room"
 faq:

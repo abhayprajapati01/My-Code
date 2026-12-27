@@ -2,6 +2,9 @@
 title: "PPF vs FD vs SIP: where should your first ₹5,000 a month go?"
 description: "PPF, FD or SIP? See what ₹5,000 a month could become in 15 years in each, the tax on each one, and a simple way to choose."
 tags: [ppf, fixed-deposit, sip, investing, money, ppf-interest-rate, savings]
+seo_title: "PPF vs FD vs SIP: which is better for ₹5,000 a month?"
+keywords: ["ppf vs fd vs sip", "ppf vs sip", "fd vs sip which is better", "ppf interest rate", "best investment for 5000 per month"]
+last_modified_at: 2026-12-27
 image: /assets/blog/ppf-vs-fd-vs-sip-cover.jpg
 image_alt: "Painted clay money banks"
 faq:

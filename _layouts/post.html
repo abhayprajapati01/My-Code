@@ -30,7 +30,7 @@
         "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
         "wordCount": {{ words }},
         "inLanguage": "en",
-        "keywords": {{ page.tags | jsonify }},
+        "keywords": {{ page.keywords | default: page.tags | jsonify }},
         "isPartOf": { "@type": "Blog", "@id": "https://www.abhayprajapati.in/blog/#blog", "name": "Abhay Prajapati — Blog", "url": "https://www.abhayprajapati.in/blog/" },
         "author": {
           "@type": "Person",

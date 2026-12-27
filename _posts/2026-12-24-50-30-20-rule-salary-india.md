@@ -2,6 +2,9 @@
 title: "₹30,000 salary and nothing left by the 20th? Try the 50-30-20 rule"
 description: "How to split a ₹30,000, ₹50,000 or ₹1 lakh salary with the 50-30-20 rule, how to adjust it for city rents, and the one step that makes it work."
 tags: [salary, budgeting, savings, money, 50-30-20-rule, personal-finance]
+seo_title: "50-30-20 rule for salary in India, with examples"
+keywords: ["50 30 20 rule", "50 30 20 rule india", "how to budget salary in india", "how to save money from salary", "30000 salary budget"]
+last_modified_at: 2026-12-27
 image: /assets/blog/50-30-20-rule-salary-india-cover.jpg
 image_alt: "Leather wallets on display"
 faq:

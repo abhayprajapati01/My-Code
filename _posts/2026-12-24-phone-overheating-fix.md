@@ -2,6 +2,9 @@
 title: "Phone too hot to hold? Never put it in the fridge. Do this instead"
 description: "Why phones overheat while charging, gaming or in the sun, how to cool one safely in five minutes, and the warning signs of a dangerous battery."
 tags: [overheating, smartphones, how-to, safety, tech, phone-heating-problem, battery]
+seo_title: "Phone overheating: why it happens and how to cool it"
+keywords: ["phone overheating", "phone heating problem solution", "how to cool down phone", "why is my phone hot while charging", "phone heating while gaming"]
+last_modified_at: 2026-12-27
 image: /assets/blog/phone-overheating-fix-cover.jpg
 image_alt: "A swollen mobile phone battery"
 faq:

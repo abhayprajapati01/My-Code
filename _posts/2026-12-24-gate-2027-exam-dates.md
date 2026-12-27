@@ -2,6 +2,9 @@
 title: "GATE 2027 is 6 weeks away: exam dates, and what to do with the time left"
 description: "GATE 2027 runs on 6, 7, 13, 14, 20 and 21 February. City slip and result dates, plus a realistic six-week plan for the final stretch."
 tags: [gate-2027, engineering, iit-madras, students, trending, gate-exam-date, gate-preparation]
+seo_title: "GATE 2027 exam dates and a 6-week study plan"
+keywords: ["gate 2027 exam date", "gate 2027 admit card", "gate 2027 schedule", "gate 2027 result date", "gate preparation in last 6 weeks"]
+last_modified_at: 2026-12-27
 image: /assets/blog/gate-2027-exam-dates-cover.jpg
 image_alt: "A building on the IIT Madras campus"
 faq:

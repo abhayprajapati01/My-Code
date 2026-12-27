@@ -2,6 +2,9 @@
 title: "₹5,000 a month in SIP: what you'd have after 10, 15, 20 and 25 years"
 description: "See what a ₹5,000 monthly SIP could grow to at 8%, 10% and 12% a year, how a 10% step-up nearly doubles it, and the mistakes that ruin it."
 tags: [sip, mutual-funds, money, investing, sip-calculator, compounding]
+seo_title: "SIP of ₹5,000 per month: returns in 10, 15 and 20 years"
+keywords: ["sip 5000 per month", "5000 sip for 10 years", "5000 sip for 20 years", "sip calculator 5000 per month", "step up sip"]
+last_modified_at: 2026-12-27
 image: /assets/blog/sip-5000-per-month-returns-cover.jpg
 image_alt: "Three tall stacks of coins"
 faq:

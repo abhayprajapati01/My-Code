@@ -2,6 +2,9 @@
 title: "Bank holidays January 2027: check these dates before you visit your branch"
 description: "Banks are closed nationwide on 9, 23 and 26 January 2027, plus all Sundays. State-wise holidays for Sankranti, Pongal and more, in one table."
 tags: [bank-holidays, banking, january-2027, trending, bank-holiday-list, rbi]
+seo_title: "Bank holidays in January 2027: state-wise list"
+keywords: ["bank holidays january 2027", "bank holiday list january 2027", "is bank open on 1 january 2027", "rbi bank holidays 2027", "january 2027 bank holiday state wise"]
+last_modified_at: 2026-12-27
 image: /assets/blog/bank-holidays-january-2027-cover.jpg
 image_alt: "A State Bank of India branch"
 faq:

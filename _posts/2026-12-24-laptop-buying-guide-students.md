@@ -2,6 +2,9 @@
 title: "Buying a laptop for college? Ignore the ads and check these 6 things"
 description: "What students really need in a laptop: RAM, SSD, screen and battery by course. Plus store tricks to avoid, and what you can upgrade later."
 tags: [laptops, students, buying-guide, tech, best-laptop-for-students, college]
+seo_title: "Laptop buying guide for students: 6 things to check"
+keywords: ["laptop buying guide for students", "best laptop for college students", "how much ram do i need for college", "laptop for engineering students", "windows or mac for students"]
+last_modified_at: 2026-12-27
 image: /assets/blog/laptop-buying-guide-students-cover.jpg
 image_alt: "A laptop and a glass of water on a wooden desk"
 faq:

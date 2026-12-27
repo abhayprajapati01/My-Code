@@ -2,6 +2,9 @@
 title: "Lost money to online fraud? From 1 January you may get up to ₹25,000 back"
 description: "RBI's new scheme pays 85% of small online fraud losses, up to ₹25,000, from 1 January 2027. Who qualifies, the 5-day rule and how to claim."
 tags: [rbi, online-fraud, upi, banking, trending, cyber-crime, rbi-new-rules]
+seo_title: "RBI online fraud compensation: who gets up to ₹25,000"
+keywords: ["rbi online fraud compensation", "rbi 25000 compensation scheme", "online fraud money back", "rbi new rules on digital fraud", "how to claim online fraud refund"]
+last_modified_at: 2026-12-27
 image: /assets/blog/rbi-online-fraud-compensation-25000-cover.jpg
 image_alt: "Reserve Bank of India building in Nagpur"
 faq:

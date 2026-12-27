@@ -2,6 +2,9 @@
 title: "Lost your phone? Do these 6 things before you buy a new one"
 description: "Lost or stolen phone in India? Lock it, block the SIM and UPI, file a complaint and block the IMEI free on Sanchar Saathi. Steps in the right order."
 tags: [lost-phone, ceir, sanchar-saathi, how-to, safety, block-imei, stolen-phone]
+seo_title: "Lost phone in India: how to block IMEI on CEIR"
+keywords: ["lost phone block imei", "ceir block imei", "sanchar saathi lost phone", "what to do if phone is stolen in india", "lost mobile complaint online"]
+last_modified_at: 2026-12-27
 image: /assets/blog/lost-phone-block-imei-ceir-cover.jpg
 image_alt: "A smartphone with a cracked screen"
 faq:

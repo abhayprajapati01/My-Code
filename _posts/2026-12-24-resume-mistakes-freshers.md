@@ -2,6 +2,9 @@
 title: "Applied to 100 jobs and heard nothing? 9 resume mistakes freshers make"
 description: "Nine resume mistakes that get freshers ignored, with before and after examples, a simple one-page layout and a five-minute final check."
 tags: [resume, jobs, freshers, career, placements, resume-tips, resume-for-freshers]
+seo_title: "9 resume mistakes freshers make, with examples"
+keywords: ["resume mistakes", "resume mistakes freshers make", "resume for freshers", "resume tips for freshers", "one page resume format"]
+last_modified_at: 2026-12-27
 image: /assets/blog/resume-mistakes-freshers-cover.jpg
 image_alt: "Desk with a laptop, an open notebook and books"
 faq:

@@ -2,6 +2,9 @@
 title: "Phone dying by 4 PM? 9 settings that are eating your battery"
 description: "Phone battery draining fast? Nine settings to check on Android and iPhone, how to find the app to blame, and when you need a new battery."
 tags: [battery, android, iphone, how-to, tech, battery-drain, battery-health]
+seo_title: "Phone battery draining fast? 9 settings to check"
+keywords: ["phone battery draining fast", "why is my phone battery draining so fast", "how to fix battery drain on android", "iphone battery draining fast", "how to check battery health"]
+last_modified_at: 2026-12-27
 image: /assets/blog/phone-battery-draining-fast-cover.jpg
 image_alt: "A smartphone charging from a power bank"
 faq:

@@ -2,6 +2,9 @@
 title: "CBSE date sheet 2027 is out: exams start 16 February. Your 8-week plan"
 description: "CBSE Class 10 and 12 board exams 2027 start on 16 February. Key dates, how to download the date sheet, and a week-by-week plan for the time left."
 tags: [cbse, board-exams-2027, students, education, trending, class-10, class-12, cbse-date-sheet]
+seo_title: "CBSE date sheet 2027: Class 10 and 12 exam dates"
+keywords: ["cbse date sheet 2027", "cbse class 10 date sheet 2027", "cbse class 12 date sheet 2027", "cbse board exam 2027 date", "cbse date sheet 2027 download"]
+last_modified_at: 2026-12-27
 image: /assets/blog/cbse-date-sheet-2027-cover.jpg
 image_alt: "Empty classroom with desks in India"
 faq:

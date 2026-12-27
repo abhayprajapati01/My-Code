@@ -2,6 +2,9 @@
 title: "The longest solar eclipse for decades is coming in 2027. What India will see"
 description: "On 2 August 2027 the Moon will cover the Sun for over six minutes in Egypt. India gets a partial eclipse. Timings, best cities and safe viewing tips."
 tags: [solar-eclipse, surya-grahan, science, 2027, trending, eclipse-timings-india, solar-eclipse-2027]
+seo_title: "Solar eclipse 2 August 2027 in India: time and cities"
+keywords: ["solar eclipse 2 august 2027 india", "solar eclipse 2027 india timings", "surya grahan 2027", "longest solar eclipse 2027", "2 august 2027 surya grahan time"]
+last_modified_at: 2026-12-27
 image: /assets/blog/solar-eclipse-2-august-2027-india-cover.jpg
 image_alt: "Partial solar eclipse seen through a filter"
 faq:

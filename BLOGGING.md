@@ -37,6 +37,8 @@ More text. **Bold**, *italic*, [a link](https://example.com).
 ## Optional extras in the top block
 
 ```yaml
+seo_title: "Slow Wi-Fi at home? How to fix it"   # title for Google, under 60 characters. The post keeps its own title
+keywords: ["slow wifi fix", "how to increase wifi speed"]   # phrases people search. The first is the one the dashboard tracks
 image: /assets/blog/my-cover.jpg   # cover image (also used when the post is shared)
 image_alt: "What the image shows"
 last_modified_at: 2027-02-01       # add this when you update an old post

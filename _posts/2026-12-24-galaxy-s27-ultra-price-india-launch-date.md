@@ -2,6 +2,9 @@
 title: "Galaxy S27 Ultra leaks: ₹1.5 lakh price, bigger battery. Wait or buy the S26?"
 description: "Samsung's Galaxy S27 Ultra is tipped for early 2027 with a 5,700mAh battery and 60W charging. Expected India price, launch window and who should wait."
 tags: [samsung, galaxy-s27-ultra, smartphones, trending, s27-ultra-price, upcoming-phones]
+seo_title: "Galaxy S27 Ultra price in India and expected launch date"
+keywords: ["galaxy s27 ultra price in india", "samsung s27 ultra launch date in india", "s27 ultra leaks", "s27 ultra battery", "s26 ultra vs s27 ultra"]
+last_modified_at: 2026-12-27
 image: /assets/blog/galaxy-s27-ultra-price-india-launch-date-cover.jpg
 image_alt: "Camera lenses on the back of a Samsung Galaxy S25 Ultra"
 faq:

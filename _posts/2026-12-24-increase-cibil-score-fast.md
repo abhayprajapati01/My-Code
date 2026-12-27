@@ -2,6 +2,9 @@
 title: "Stuck below 750? 7 things that lift your CIBIL score, and 3 that don't"
 description: "How to raise your CIBIL score: credit use, due dates, errors and old cards. Plus the myths that waste your time, and how often it now updates."
 tags: [cibil-score, credit-score, loans, money, improve-cibil-score, credit-report]
+seo_title: "How to increase your CIBIL score fast: 7 steps"
+keywords: ["how to increase cibil score", "increase cibil score fast", "cibil score 750", "how to correct cibil report errors", "how to improve credit score in india"]
+last_modified_at: 2026-12-27
 image: /assets/blog/increase-cibil-score-fast-cover.jpg
 image_alt: "A credit card lying on a laptop"
 faq:

@@ -2,6 +2,9 @@
 title: "20 final-year project ideas that aren't another library management system"
 description: "Twenty final-year project ideas for computer engineering and IT students, sorted by skill, with what makes each one stand out in a viva."
 tags: [projects, engineering, students, programming, placements, final-year-project, project-ideas]
+seo_title: "20 final-year project ideas for computer engineering"
+keywords: ["final year project ideas", "final year project ideas for computer engineering", "final year project for it students", "unique project ideas for students", "major project ideas for cse"]
+last_modified_at: 2026-12-27
 image: /assets/blog/final-year-project-ideas-computer-cover.jpg
 image_alt: "An Arduino project with a sensor and wires"
 faq:

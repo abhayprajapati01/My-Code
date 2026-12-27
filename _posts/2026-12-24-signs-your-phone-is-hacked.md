@@ -2,6 +2,9 @@
 title: "8 signs your phone is hacked, and the 5-minute check to be sure"
 description: "Battery drain, strange SMS, unknown apps? Eight signs of a hacked phone, a five-minute check for Android and iPhone, and what to do next."
 tags: [security, privacy, android, iphone, how-to, phone-hacked, malware]
+seo_title: "8 signs your phone is hacked and how to check"
+keywords: ["signs your phone is hacked", "how to know if my phone is hacked", "how to check phone is hacked or not", "what to do if phone is hacked", "phone hacked android"]
+last_modified_at: 2026-12-27
 image: /assets/blog/signs-your-phone-is-hacked-cover.jpg
 image_alt: "Hands using a smartphone in the dark"
 faq:

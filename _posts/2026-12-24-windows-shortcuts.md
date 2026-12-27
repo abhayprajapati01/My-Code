@@ -2,6 +2,9 @@
 title: "15 Windows shortcuts that make you look like a pro (Win + V is magic)"
 description: "Clipboard history, instant screenshots, window snapping and more. Fifteen Windows 11 keyboard shortcuts worth learning, and how to remember them."
 tags: [windows, shortcuts, productivity, tech, tips, windows-11, keyboard-shortcuts]
+seo_title: "15 Windows 11 keyboard shortcuts worth learning"
+keywords: ["windows 11 keyboard shortcuts", "windows shortcuts", "clipboard history windows", "windows screenshot shortcut", "useful windows shortcut keys"]
+last_modified_at: 2026-12-27
 image: /assets/blog/windows-shortcuts-cover.jpg
 image_alt: "A high-contrast computer keyboard on a desk"
 faq:

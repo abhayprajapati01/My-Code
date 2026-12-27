@@ -2,6 +2,9 @@
 title: "10 Excel formulas that cover most office work (with examples to copy)"
 description: "SUMIF, XLOOKUP, IF, TRIM and more. Ten Excel formulas for beginners with examples you can copy, plus fixes for common errors like #N/A."
 tags: [excel, office, productivity, jobs, how-to, excel-formulas, xlookup, google-sheets]
+seo_title: "10 basic Excel formulas for beginners, with examples"
+keywords: ["excel formulas for beginners", "basic excel formulas", "excel formulas with examples", "xlookup formula", "sumif formula in excel"]
+last_modified_at: 2026-12-27
 image: /assets/blog/excel-formulas-for-beginners-cover.jpg
 image_alt: "Man working on a laptop"
 faq:
