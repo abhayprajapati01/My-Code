@@ -2,6 +2,7 @@
 title: "What does 67 mean? The “six seven” meme explained"
 description: "“67” was India's top 'meaning' search on Google in 2026. What the six seven meme means, where it came from, the hand gesture and why kids keep saying it."
 tags: [67, meme, trending, slang, internet-culture]
+last_modified_at: 2026-12-27
 image: /assets/blog/67-meaning-six-seven-cover.jpg
 image_alt: "What does 67 mean? The six seven meme explained"
 ---
@@ -62,6 +63,8 @@ Both palms facing up, moving up and down alternately, like a weighing scale.
 
 **Was 67 the Word of the Year?**
 Yes. Dictionary.com named "67" its Word of the Year for 2025.
+
+*More memes explained: [Vasteguna Huiya](/blog/vasteguna-huiya-meaning/), [the nihilist penguin](/blog/nihilist-penguin-meme-meaning/), [Jaldi the late](/blog/ravi-kishan-jaldi-the-late-meme/), [mogging](/blog/mogging-meaning-slang/) and [clock it](/blog/clock-it-meaning-slang/).*
 
 ---
 
