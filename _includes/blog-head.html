@@ -42,6 +42,9 @@
   <meta name="description" content="{{ seo_desc | escape }}">
   <meta name="author" content="Abhay Prajapati">
   <meta name="robots" content="index, follow, max-image-preview:large">
+{%- if site.adsense.client and site.adsense.client != "" %}
+  <meta name="google-adsense-account" content="{{ site.adsense.client | escape }}">
+{%- endif %}
   <meta name="theme-color" content="#070709">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
 
