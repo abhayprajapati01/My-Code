@@ -16,7 +16,7 @@ faq:
 
 iPhones have a setting called **Reduce White Point** that makes bright whites softer. I wanted the same thing in Chrome, so I built a small extension called [White Point Reducer](https://github.com/abhaypry/Reduce-white-point-Extension). It dims pages, adds a warm tint, and changes contrast or removes colour.
 
-For this post I had it tested in a clean Chrome 159 profile, starting from the files on GitHub. The dimming works. Testing also turned up **three problems**, and one of them stops it from installing at all.
+For this post I had it tested in a clean Chrome 159 profile, starting from the files on GitHub. The dimming works. Testing also turned up **three problems**, and one of them stopped it from installing at all. Two are now fixed on GitHub.
 
 ![The extension popup with sliders for white point, blue light and contrast](/assets/blog/reduce-white-point-popup.png)
 
@@ -48,27 +48,27 @@ To see the effect in numbers, I used a plain page with a white background, a gre
 
 Everything drops by the same 30%. So this is a dimmer for the whole page, not something that touches only the whites. You notice it most on white because white has the furthest to fall.
 
-The **Night** preset adds the warm tint. White becomes red 178, green 158, blue 133. Blue falls the most, which is why the page looks brown.
+The **Night** preset adds the warm tint. White becomes red 175, green 156, blue 133. Blue falls the most, which is why the page looks brown.
 
 ![The same test page before and after the Night preset](/assets/blog/reduce-white-point-before-after.png)
 
-## Problem 1: it does not install
+## Problem 1: it did not install (fixed)
 
-Loading the folder from GitHub gives this error:
+Loading the folder from GitHub gave this error:
 
 ```text
 Could not load icon 'icons/icon-16.png' specified in 'icons'.
 ```
 
-The manifest lists three icon files, but the `icons` folder was never uploaded. Chrome refuses the whole extension because of it.
+The manifest listed three icon files, but the `icons` folder was never uploaded. Chrome refused the whole extension because of it.
 
-**Quick fix:** open `manifest.json` and delete the `"icons"` block, along with the comma before it. With that block gone, it loads.
+**The fix:** I removed the `"icons"` block from `manifest.json`. A fresh download now loads, and Chrome shows a plain default icon until I add real ones.
 
 **The lesson:** "it works on my computer" proves nothing about the copy on GitHub. Download your own project into an empty folder and follow your own README.
 
-## Problem 2: fixed headers scroll away
+## Problem 2: fixed headers scrolled away (fixed)
 
-Many sites have a header that stays at the top while you scroll. With contrast or grayscale on, that header **scrolls off the screen**.
+Many sites have a header that stays at the top while you scroll. With contrast or grayscale on, that header **scrolled off the screen**.
 
 | Setting | Header position after scrolling 500px |
 |---|---|
@@ -76,7 +76,7 @@ Many sites have a header that stays at the top while you scroll. With contrast o
 | Contrast lowered | -500 (gone) |
 | Grayscale on | -500 (gone) |
 
-The cause is this rule:
+The cause was this rule:
 
 ```css
 body { filter: contrast(0.95) !important; }
@@ -84,15 +84,15 @@ body { filter: contrast(0.95) !important; }
 
 Under the CSS specification, a filter makes its element the reference box for any fixed element inside it. The header is then fixed to the **body**, not the window, and the body scrolls.
 
-The specification makes one exception: the root element of the page. So the fix is one word.
+The specification makes one exception: the root element of the page. So the fix was one word.
 
 ```css
 html { filter: contrast(0.95) !important; }
 ```
 
-After that change, the header stayed at 0 in all three tests.
+After that change, the header stayed at 0 in all three tests. The filter now covers the tint layers too, which shifts the Night colours by a few points out of 255. You won't see it.
 
-## Problem 3: the numbers on the sliders are confusing
+## Problem 3: the numbers on the sliders are confusing (not fixed yet)
 
 Choose the Night preset and the popup shows **37%** for White Point. The real dimming is **30%**.
 
@@ -112,7 +112,7 @@ A better label would show the real effect, with normal contrast as 100%.
 2. Keep a small test page with a fixed header, a video and a long scroll.
 3. Write down what each number on screen means before drawing the slider.
 
-These fixes are not in the GitHub version as of 1 January 2027, so make the two small edits above if you try it.
+The first two fixes went to GitHub on 1 January 2027. To try it, download the code, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the folder.
 
 *Related: [Git commands that save a broken project](/blog/git-commands-for-beginners/) and [final-year project ideas](/blog/final-year-project-ideas-computer/).*
 
