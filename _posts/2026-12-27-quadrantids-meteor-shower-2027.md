@@ -1,11 +1,13 @@
 ---
 title: "Quadrantids 2027: when and how to see the year's first meteor shower"
-description: "The Quadrantid meteor shower peaks on 4 January 2027 with a thin Moon. When to look from India, where to look and what to realistically expect."
+description: "The Quadrantids peak on 4 January 2027. I calculated how high the shower will be from five Indian cities, and the best hour to look in each."
 tags: [space, science, meteor-shower, trending, how-to]
 seo_title: "Quadrantid meteor shower 2027: date and how to watch"
 keywords: ["quadrantid meteor shower 2027", "quadrantids 2027 peak time india", "meteor shower january 2027", "how to watch quadrantids"]
 image: /assets/blog/quadrantids-meteor-shower-2027-cover.jpg
 image_alt: "A meteor streaking across a starry sky above telescopes in Chile"
+last_modified_at: 2027-01-01
+section: trending
 faq:
   - q: "When do the Quadrantids peak in 2027?"
     a: "On 4 January 2027. The forecast is about 03:30 UTC, which is 9:00 am in India, but it could shift by a few hours."
@@ -13,7 +15,6 @@ faq:
     a: "Yes, mainly before dawn on 4 January, from a dark place. Expect far fewer than the headline numbers."
   - q: "Do I need a telescope?"
     a: "No. Your eyes are best because meteors can appear anywhere in a wide area of sky."
-section: trending
 ---
 
 **The Quadrantid meteor shower peaks on 4 January 2027, and the Moon should not spoil it.** For India, the best chance is the dark hours before sunrise that morning.
@@ -34,15 +35,39 @@ The Moon will be a thin crescent, with the new Moon on 7 January. A bright Moon 
 
 Under perfect skies at the exact peak, sources quote roughly **80 to 100 meteors an hour**, and sometimes more. Real life is usually much lower, especially if you are away from the peak time or near city lights. Treat those numbers as a ceiling, not a promise.
 
+## The best time in your city
+
+A meteor shower works only when its starting point is well above the horizon. I calculated its height for five cities on the morning of **4 January**:
+
+| City | At 3 am | At 5 am | Sky starts to lighten | Best time to look |
+|---|---|---|---|---|
+| Ahmedabad | 16° | 36° | 6:02 am | 4:30 to 6:00 am |
+| Delhi | 23° | 43° | 5:51 am | 4:15 to 5:45 am |
+| Mumbai | 13° | 33° | 5:55 am | 4:30 to 5:50 am |
+| Bengaluru | 12° | 31° | 5:27 am | 4:00 to 5:25 am |
+| Kolkata | 26° | 45° | 4:58 am | 3:30 to 5:00 am |
+
+*0° is the horizon and 90° is straight up. Your fist at arm's length covers about 10°.*
+
+**Don't bother at midnight.** In Ahmedabad, Mumbai and Bengaluru the point is still **below the horizon at 1 am**. Sleep first, and set an alarm.
+
+### So how many, really?
+
+The International Meteor Organization's forecast for 2027 is about **80 an hour**, for a perfect sky with the shower straight overhead. At 36° up, as in Ahmedabad at 5 am, geometry alone cuts that to **47 at the very most**. We'll also be about four hours before the peak, so the real number should be much lower. From a city terrace, seeing a handful in an hour would be a good result.
+
 ## How to watch
 
 1. Go somewhere dark, away from streetlights.
-2. Look after midnight. The shower's starting point, the radiant, rises in the **north-east** and climbs higher towards dawn.
+2. Look in the last 90 minutes of darkness. The shower's starting point, the radiant, is in the **north-east** and climbs higher towards dawn.
 3. Lie back and watch a wide patch of sky. No telescope or binoculars needed.
 4. Give your eyes about 20 minutes to adjust, and keep your phone screen off.
 5. Dress warmly. January nights can be cold.
 
 The radiant is in the constellation **Boötes**. It is highest for people in the Northern Hemisphere, so India is better placed than southern countries.
+
+### Trying to photograph one
+
+A phone can do it, with patience. Put it on something steady, use night mode or the longest exposure it offers, and point it north-east. Take one picture after another for half an hour. Most will show nothing, and that's normal.
 
 ## Why the odd name?
 
@@ -67,6 +92,4 @@ No. Your eyes are best because meteors can appear anywhere in a wide area of sky
 
 ---
 
-*Sources: [EarthSky](https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/), [Star Walk](https://starwalk.space/en/news/the-quadrantids-the-first-of-three-major-meteor-showers-of-2021).*
-
-*Cover photo: [A visitor to the VLT (vlt atudorica019-cc)](<https://commons.wikimedia.org/wiki/File:A_visitor_to_the_VLT_(vlt_atudorica019-cc).jpg>) by A. Tudorica/ESO, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons. Cropped.*
+*Sources: [EarthSky](https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/), [International Meteor Organization 2027 calendar](https://imo.net/files/meteor-shower/cal2027.pdf), [Star Walk](https://starwalk.space/en/news/the-quadrantids-the-first-of-three-major-meteor-showers-of-2021). Claude, an AI tool, helped draft this update.*

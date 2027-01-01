@@ -1,15 +1,29 @@
 ---
 title: "ChatGPT Skydive explained: OpenAI's voice-controlled computer use for Mac"
-description: "What ChatGPT Skydive is, how its live-video computer control works, how fast it really is, how to set it up, who can use it and how safe it is."
+description: "What ChatGPT Skydive is, how its live-video computer control works, what an hour really costs, whether it works on Windows, and how safe it is."
 tags: [ai, chatgpt, openai, productivity, tools]
 image: /assets/blog/chatgpt-skydive-cover.jpg
-image_alt: "ChatGPT Skydive explained: a live screen with a cursor and a voice waveform"
+image_alt: "An open MacBook Air, a phone and a notebook on a wooden table"
+last_modified_at: 2027-01-01
+seo_title: "ChatGPT Skydive: price, Windows, setup and safety"
+keywords: ["chatgpt skydive", "what is chatgpt skydive", "chatgpt skydive windows", "chatgpt skydive price", "openai skydive"]
 section: ai
+faq:
+  - q: "Is ChatGPT Skydive free?"
+    a: "Not normally. It's included with ChatGPT Pro and Business Premium. The free trial for Plus and Business Standard users was announced to end on 2 January 2027."
+  - q: "Does Skydive work on Windows?"
+    a: "It launched on the Mac. Reviews say it began reaching the Windows app on 18 December 2026. Update the official app to check."
+  - q: "Can Skydive see my passwords?"
+    a: "It sees whatever is on your screen while a session runs. OpenAI says it doesn't save the video. Even so, close password managers and private windows before you start."
+  - q: "How do I stop Skydive?"
+    a: "Click Stop, press Esc twice quickly, or move your mouse to take over."
 ---
 
 On 14 December 2026, OpenAI launched **Skydive**, a new mode in the ChatGPT app for Mac. You talk to your computer (or type), and ChatGPT moves the mouse, clicks, types and switches apps for you while you watch. It can also point at things on your screen, circle buttons and leave notes, so you can learn to do the task yourself.
 
-ChatGPT could already "use a computer" before. What's new is the **speed** and the **way it sees your screen**. I went through OpenAI's launch notes and the early coverage. Here's everything you need to know, in plain words.
+ChatGPT could already "use a computer" before. What's new is the **speed** and the **way it sees your screen**. I went through OpenAI's launch notes and the early coverage. Here's what you need to know, in plain words.
+
+> **Updated 1 January 2027:** the free holiday trial was announced to end on **2 January**. Skydive is also reported to be reaching the Windows app. I haven't used it myself. This post is based on OpenAI's notes and other people's tests.
 
 ## What is ChatGPT Skydive?
 
@@ -126,7 +140,21 @@ A few more things to know:
 
 - **Free, Go and Plus plans** don't get it as standard. There's a **holiday trial**: Plus and Business Standard users get **up to one hour a week free until 2 January**, according to [9to5Mac](https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/) and [The Decoder](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/).
 - **Regions:** Pro access isn't available yet in the **EEA, UK or Switzerland**. Business Premium works worldwide.
-- **Windows:** it launched on **Mac only**. OpenAI says it's coming to the Windows app too, and the holiday trial mentions Windows. Check the app before counting on it.
+- **Windows:** it launched on the Mac. Later reviews say it reached the Windows app from **18 December**, though one site still lists it as Mac only. Update your ChatGPT app and look for it in the sidebar. Don't download "Skydive for Windows" from any other website.
+
+### What does an hour really cost?
+
+The plans look very different, so I worked out the price per hour. A month has about 4.33 weeks:
+
+| Plan | Most hours per month | Price per hour |
+|---|---|---|
+| Pro 100 | about 22 | about $4.60 |
+| Pro 200 | about 43 | about $4.60 |
+| Pro 500 | about 108 | about $4.60 |
+
+They come out **the same**. A bigger plan gives you more time, not cheaper time. That's also the best case, because it assumes you use your whole allowance on Skydive and nothing else. Use it for two hours a month on Pro 100 and each hour costs you $50.
+
+So count the hours you'd really use before you upgrade.
 
 ## Skydive vs other AI agents
 
@@ -143,10 +171,10 @@ Have you tried Skydive yet? Tell me what worked for you on [X](https://x.com/abh
 ## Quick answers
 
 **Is ChatGPT Skydive free?**
-Not normally. It's included with ChatGPT Pro and Business Premium. Plus and Business Standard users get a free trial of up to one hour per week until 2 January.
+Not normally. It's included with ChatGPT Pro and Business Premium. The free trial for Plus and Business Standard users was announced to end on 2 January 2027.
 
 **Does Skydive work on Windows?**
-It launched on macOS. OpenAI has said it's bringing Skydive to the Windows ChatGPT app, so check your app for availability.
+It launched on the Mac. Reviews say it began reaching the Windows app on 18 December 2026. Update the official app to check.
 
 **Can Skydive see my passwords?**
 It sees whatever is on your screen while a session runs. OpenAI says it doesn't save the video. Even so, close password managers and private windows before you start.
@@ -156,4 +184,6 @@ Click Stop, press Esc twice quickly, or move your mouse to take over.
 
 ---
 
-*Sources: OpenAI's [Skydive announcement](https://openai.com/index/meet-skydive/), plus reporting by [9to5Mac](https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/), [MacRumors](https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/), [The Decoder](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/), [DataCamp](https://www.datacamp.com/blog/openai-skydive), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed) and [CNBC](https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html). Details were current as of 20 December 2026; plans, limits and the trial may change. All images are my own illustrations.*
+*Sources: OpenAI's [Skydive announcement](https://openai.com/index/meet-skydive/), plus reporting by [9to5Mac](https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/), [MacRumors](https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/), [The Decoder](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/), [DataCamp](https://www.datacamp.com/blog/openai-skydive), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed) and [CNBC](https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html). Windows details: [Tom's Guide](https://www.tomsguide.com/ai/chatgpt/openais-skydive-lets-chatgpt-control-your-windows-pc-heres-why-im-not-ready-to-trust-it), [PCWorld](https://www.pcworld.com/article/3314093/chatgpt-just-showed-microsoft-what-copilot-should-have-been.html). Checked on 1 January 2027; plans and limits may change. The diagrams are my own. Claude, an AI tool from a competing company, helped draft this update.*
+
+*Cover photo: [Late 2010 MacBook Air](<https://commons.wikimedia.org/w/index.php?curid=55091684>) by Alejandro Escamilla, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), via Wikimedia Commons. Cropped.*

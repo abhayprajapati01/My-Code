@@ -2,10 +2,10 @@
 title: "Abhay Prajapati: official Instagram, LinkedIn, GitHub, Twitter and LeetCode links"
 description: "Official social media links of Abhay Prajapati, full-stack developer and UI/UX designer from Ahmedabad: Instagram @abhaypry, LinkedIn, GitHub, Twitter/X and LeetCode."
 tags: [abhay-prajapati, social-media, instagram, linkedin, about-me]
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ads: false
 image: /assets/blog/abhay-prajapati-social-links-cover.jpg
-image_alt: "Abhay Prajapati official social media links"
+image_alt: "Abhay Prajapati on a rooftop in a red printed shirt"
 section: about
 ---
 
@@ -62,10 +62,24 @@ I practise data structures and algorithms on **[LeetCode](https://leetcode.com/u
 
 The quickest ways to reach me are a **LinkedIn message** or an **Instagram DM**. For project work, see my [portfolio](/portfolio/), which has a contact section.
 
+## Which Abhay Prajapati is this?
+
+It's a common name in Gujarat. I'm the one who matches all of these:
+
+| Check | Me |
+|---|---|
+| City | Ahmedabad |
+| College | U.V. Patel College of Engineering, Ganpat University, 2022 to 2026 |
+| Username | **abhaypry** everywhere except LinkedIn |
+| LinkedIn address | ends in **abhaypr** |
+| Website | abhayprajapati.in, linked from my GitHub profile |
+
+The last row is the strongest check. Anyone can copy a photo, but only the owner can make a profile and a website link **to each other**.
+
 ## Beware of fake accounts
 
 I only use the accounts listed above. I will **never** ask you for money, OTPs or passwords. If you see an account using my name or photos that isn't on this list, please report it on that platform.
 
 ---
 
-*This page is kept up to date. Last checked: December 2026.*
+*This page is kept up to date. Last edited: 1 January 2027.*
