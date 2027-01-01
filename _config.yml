@@ -24,6 +24,9 @@ adsense:
 # Every post lives at /blog/<post-name>/
 permalink: /blog/:title/
 
+# Keep posts with a future date hidden until that day. GitHub Pages shows them at once without this.
+future: false
+
 markdown: kramdown
 kramdown:
   input: GFM

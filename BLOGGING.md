@@ -68,6 +68,13 @@ To add an image, upload it to `assets/blog/` first (Add file → Upload files), 
 - Google finds new posts through `sitemap.xml`, which updates on its own.
 - To speed things up, open Google Search Console → **URL Inspection**, paste the post's link and click **Request indexing**.
 
+## Schedule a post
+
+1. Name the file with the future date, for example `2027-01-12-my-post.md`, and commit it. It stays hidden because `_config.yml` has `future: false`.
+2. On Tuesdays and Fridays at about 9 am India time, a cloud task (https://claude.ai/code/routines) checks for a post with that day's date and starts a new build, so the post appears.
+
+Use a Tuesday or Friday date. A post with any other date appears at the next build. The file is public on GitHub before its date, so don't put secrets in it.
+
 ## Hide or delete a post
 
 - **Unpublish without deleting:** add `published: false` to the top block.

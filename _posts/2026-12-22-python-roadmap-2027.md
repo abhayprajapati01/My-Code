@@ -2,8 +2,9 @@
 title: "Python roadmap for beginners in 2027: what to learn, in what order"
 description: "A 12-week Python roadmap for beginners in 2027: setup, basics, projects, and how to pick between web, data and automation. Free resources only."
 tags: [python, programming, roadmap, students, trending]
+last_modified_at: 2027-01-01
 image: /assets/blog/python-roadmap-2027-cover.jpg
-image_alt: "Python roadmap for beginners 2027"
+image_alt: "A man working on a laptop at a small table"
 section: career
 ---
 
@@ -42,6 +43,57 @@ print("Most spent on:", biggest(expenses))
 
 It prints a total of 770 and "books". Type it out, then change it to print the smallest one.
 
+### Now break it
+
+Add these two lines at the end and run it again:
+
+```python
+empty = {}
+print(biggest(empty))
+```
+
+Python stops with this:
+
+```text
+ValueError: max() arg is an empty sequence
+```
+
+There is no biggest item in an empty list, so `max()` gives up. This will happen in a real expense tracker on the first day, before anything is saved. Fix it by checking first:
+
+```python
+def biggest(items):
+    if not items:
+        return "nothing yet"
+    return max(items, key=items.get)
+```
+
+### Week 6: make it remember
+
+So far the program forgets everything when it closes. The `json` module that comes with Python fixes that:
+
+```python
+import json
+
+with open("expenses.json", "w") as f:
+    json.dump(expenses, f)
+
+with open("expenses.json") as f:
+    expenses = json.load(f)
+```
+
+Open `expenses.json` in a text editor and you'll see your data in plain text. Those few lines turn an exercise into a small app you can use.
+
+## How to know you're ready to move on
+
+Don't go by the calendar. Move on when you can do these without looking anything up:
+
+- **After week 4:** write a function that takes a list and returns the average, and say what happens if the list is empty.
+- **After week 6:** save a dictionary to a file, close the program, and load it back.
+- **After week 8:** explain what `self` is, and push a project to GitHub.
+- **After week 10:** call an API and handle the case where the internet is off.
+
+If one of these is hard, spend another week there.
+
 ## Pick one path after week 10
 
 - **Web development:** FastAPI or Django, plus SQL.
@@ -78,4 +130,6 @@ Yes. It's the main language for data and AI work, and it's a friendly first lang
 
 ---
 
-*Sources: [What's new in Python 3.15](https://docs.python.org/3/whatsnew/3.15.html), [Python 3.15.3 release](https://blog.python.org/2026/12/python-3153-31411/), [gogi.in on India's search trends](https://www.gogi.in/google-search-trends-india-2026.html). Cover is my own design.*
+*Sources: [What's new in Python 3.15](https://docs.python.org/3/whatsnew/3.15.html), [Python 3.15.3 release](https://blog.python.org/2026/12/python-3153-31411/), [gogi.in on India's search trends](https://www.gogi.in/google-search-trends-india-2026.html).*
+
+*Cover photo: [......Wikimania 2025 — Day 15](<https://commons.wikimedia.org/wiki/File:......Wikimania_2025_%E2%80%94_Day_15.jpg>) by نعيم قربوسي, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons. Cropped.*

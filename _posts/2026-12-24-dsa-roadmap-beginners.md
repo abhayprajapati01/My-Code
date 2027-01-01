@@ -4,7 +4,7 @@ description: "A 16-week DSA roadmap for beginners: topics in order, how many pro
 tags: [dsa, leetcode, programming, placements, students, dsa-roadmap, data-structures, coding-interview]
 seo_title: "DSA roadmap for beginners: 16-week plan"
 keywords: ["dsa roadmap for beginners", "dsa roadmap", "how to start dsa", "dsa topics in order", "how many leetcode problems to solve"]
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 image: /assets/blog/dsa-roadmap-beginners-cover.jpg
 image_alt: "Whiteboard with diagrams and notes"
 faq:
@@ -55,6 +55,42 @@ Segment trees, Fenwick trees, advanced string algorithms and very hard DP. They'
 
 After each problem, write one line: *"Sorted array and a target, so binary search."* After 100 problems, those lines are worth more than your solve count.
 
+## Why this matters: a test you can run
+
+"Find two numbers that add up to a target" has an obvious answer: try every pair. It also has a better one: remember the numbers you've already seen in a hash map. I timed both in Python 3.11 on my laptop, for the worst case where no pair exists:
+
+| Numbers in the list | Try every pair | Hash map |
+|---|---|---|
+| 1,000 | 46 ms | 0.1 ms |
+| 5,000 | 1,346 ms | 1.4 ms |
+| 10,000 | 5,038 ms | 2.6 ms |
+
+Look at the last two rows. The list **doubled**, and the slow version took almost **four times** as long. The fast one only doubled. That is what O(n²) and O(n) mean in practice.
+
+The fast version is short:
+
+```python
+def two_sum(nums, target):
+    seen = {}
+    for i, x in enumerate(nums):
+        if target - x in seen:
+            return seen[target - x], i
+        seen[x] = i
+```
+
+In an interview, give the slow answer first, say why it's slow, then improve it. That shows how you think.
+
+## A sample day
+
+Two problems a day sounds vague, so here is one way to spend 90 minutes:
+
+- **10 minutes:** solve an old problem again from memory.
+- **35 minutes:** one new problem, with the 25-minute rule above.
+- **35 minutes:** a second one on the same topic.
+- **10 minutes:** write the one-line pattern for each.
+
+On a bad day, do only the first step. It keeps the habit alive.
+
 ## Common mistakes
 
 - Doing only easy problems because they feel good
@@ -71,6 +107,8 @@ C++, Java or Python. Choose the one you know best.
 Yes. Many companies and startups care more about projects. For large product companies, you'll need it.
 
 New to coding altogether? Start with my [Python roadmap](/blog/python-roadmap-2027/).
+
+*The tests above were run on my laptop with help from Claude, an AI tool.*
 
 ---
 

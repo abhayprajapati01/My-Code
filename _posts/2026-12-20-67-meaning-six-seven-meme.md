@@ -2,9 +2,9 @@
 title: "What does 67 mean? The “six seven” meme explained"
 description: "“67” was India's top 'meaning' search on Google in 2026. What the six seven meme means, where it came from, the hand gesture and why kids keep saying it."
 tags: [67, meme, trending, slang, internet-culture]
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 image: /assets/blog/67-meaning-six-seven-cover.jpg
-image_alt: "What does 67 mean? The six seven meme explained"
+image_alt: "LaMelo Ball holding a basketball at the 2022 NBA All-Star weekend"
 section: trending
 ---
 
@@ -34,12 +34,32 @@ From there it spread across TikTok, Instagram Reels and YouTube Shorts, and into
 
 The rapper behind the song has suggested it means going from **"negative to positive"**. Other theories online (police codes, street references and so on) are **just guesses**. Most people who say it don't mean anything specific.
 
-## Why did India search "67 meaning" so much?
+## The timeline
 
-- **Reels and Shorts:** the meme spread through short videos that Indian teens watch every day.
-- **Classrooms:** teachers and parents heard kids say it and Googled it.
-- **Cricket and sports edits:** creators started putting "six seven" over Indian cricket clips too.
-- **Pure confusion:** a phrase with no meaning makes everyone search for one!
+| When | What happened |
+|---|---|
+| December 2024 | Skrilla's "Doot Doot (6 7)" comes out |
+| Early 2025 | Fans add the "6-7" line to LaMelo Ball clips |
+| March to April 2025 | The "67 Kid" basketball video spreads the shout and the hand move |
+| From June 2025 | Searches for 67 on Dictionary.com grow more than sixfold |
+| 29 October 2025 | Dictionary.com names 67 its Word of the Year |
+| December 2025 | Google adds its wobble effect |
+| 2026 | "67 meaning" tops India's "meaning" searches |
+
+The gap is interesting. The joke peaked in American schools in 2025, yet it was India's top "meaning" search a year later. Many people here met it as a finished joke, without the song or the basketball clips that explain it.
+
+## What people mean when they say it
+
+| You hear | What it probably means |
+|---|---|
+| "How was the movie?" "Six seven." | It was okay, nothing special |
+| Someone shouts it when a 6 or 7 appears | They spotted the number. That's the whole joke |
+| A whole class says it together | They want a reaction from the teacher |
+| The hand move with no words | Same joke, silent version |
+
+## For parents and teachers
+
+It isn't a secret code, and it isn't a swear word. The joke works because adults look confused, so a big reaction makes it last longer. A calm "six seven" back, with the hand move, usually ends it faster than a ban.
 
 ## Google's "67" Easter egg
 
@@ -69,4 +89,6 @@ Yes. Dictionary.com named "67" its Word of the Year for 2025.
 
 ---
 
-*Sources: [Dictionary.com: 67](https://www.dictionary.com/e/slang/67/), [Know Your Meme: 67 / Six Seven](https://knowyourmeme.com/memes/67-meme-six-seven), [NBC: What do kids mean by 67?](https://www.nbcnewyork.com/news/national-international/what-do-kids-mean-67/6383058/), [Daily Pioneer: Year in Search 2026 India](https://dailypioneer.com/trending-news/google-year-in-search-2026-india-67-meaning-gold-rate-ipl-what-searches-reveal). The cover is my own design.*
+*Sources: [Dictionary.com: 67](https://www.dictionary.com/e/slang/67/), [Know Your Meme: 67 / Six Seven](https://knowyourmeme.com/memes/67-meme-six-seven), [NPR: 67 is the 2025 Word of the Year](https://npr.org/2025/10/31/nx-s1-5593052/67-dictionary-word-of-the-year-2025), [NBC: What do kids mean by 67?](https://www.nbcnewyork.com/news/national-international/what-do-kids-mean-67/6383058/), [Daily Pioneer: Year in Search 2026 India](https://dailypioneer.com/trending-news/google-year-in-search-2026-india-67-meaning-gold-rate-ipl-what-searches-reveal).*
+
+*Cover photo: [LaMelo Ball (51914959337)](<https://commons.wikimedia.org/w/index.php?curid=116076906>) by Erik Drost, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons. Cropped.*
