@@ -2,17 +2,22 @@
 title: "My college: U.V. Patel College of Engineering (UVPCE), Ganpat University, Mehsana"
 description: "A student's guide to U.V. Patel College of Engineering, Ganpat University: courses, CSBS with TCS, fees, admission, campus, hostels, clubs and my experience."
 tags: [college, uvpce, ganpat-university, engineering, gujarat]
+seo_title: "UVPCE Ganpat University: fees, CSBS and my review"
+keywords: ["uv patel college of engineering", "uvpce fees", "ganpat university csbs", "uvpce admission"]
+last_modified_at: 2027-01-01
 image: /assets/blog/uv-patel-college-of-engineering-cover.jpg
-image_alt: "U.V. Patel College of Engineering, Ganpat University, Mehsana: a student guide by Abhay Prajapati"
+image_alt: "A Ganpat University campus building with the Indian flag in front"
+faq:
+  - q: "Which university is U.V. Patel College of Engineering under?"
+    a: "Ganpat University (GUNI), Mehsana, Gujarat."
+  - q: "What is the B.Tech fee at UVPCE?"
+    a: "For the 2025 intake, tuition was 80,000 rupees per semester, plus small registration and exam fees. Check the official site for the latest fees."
 section: career
 ---
 
-People often ask me which college I study at. The answer is **U.V. Patel College of Engineering (UVPCE)**, part of **Ganpat University** in Mehsana, Gujarat. I'm doing a **B.Tech / B.E. in Computer Science & Business Systems (CSBS)**, batch **2022–2026**.
+People often ask me which college I went to. The answer is **U.V. Patel College of Engineering (UVPCE)**, part of **Ganpat University** in Mehsana, Gujarat. I studied **B.E. Computer Science & Business Systems (CSBS)** there, batch **2022–2026**.
 
 This post covers what I wish I had known before joining: courses, fees, admission, campus life and what my own branch is like. College details come from the official UVPCE and Ganpat University websites; the opinions are mine.
-
-![Main building of Ganpat University campus at Ganpat Vidyanagar, Mehsana](/assets/blog/ganpat-university-campus-mehsana.webp)
-*Ganpat University campus, Mehsana. Photo: Nishpatel810, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ganpat_University_Campus.jpg), public domain (CC0).*
 
 ## UVPCE at a glance
 
@@ -43,6 +48,10 @@ There are also M.Tech programmes, for example in Computer Engineering (AI), Embe
 
 In my four years I studied **DSA, DBMS & SQL, OOP, operating systems, compiler design, machine learning and business strategy**. My honest take: the business side helped me a lot in my internship. When you build software for a company, you need to understand *why* a feature matters, not only how to code it.
 
+**CSBS suits you if** you like coding but also want to know how companies run. **Choose CSE or Computer Engineering instead if** you want the most technical electives, or you know you don't enjoy management subjects.
+
+The subjects did turn up at work. In my internship I wrote SQL queries for filtering and paging long lists, which is DBMS in real life, and I worked in two-week sprints with code reviews.
+
 Ganpat also runs CSE specialisations (AI, cloud, big data, cyber security) in collaboration with **IBM**.
 
 ## UVPCE admission process
@@ -59,6 +68,22 @@ According to UVPCE's fee page, for students admitted in **2025**:
 - **One-time fees:** ₹1,000 alumni fee and ₹3,500 convocation fee
 
 Hostel and mess fees are extra. Fees are set by a state fee committee and can change each year, so check the [official fee structure](https://uvpce.guni.ac.in/about/fees-structure).
+
+### What the whole degree costs
+
+The per-semester figure hides the total, so I added it up using the 2025 fees:
+
+| | Amount |
+|---|---|
+| Tuition, 8 semesters × ₹80,000 | ₹6,40,000 |
+| Registration, 8 × ₹2,500 | ₹20,000 |
+| Exam fees, 8 × ₹2,500 | ₹20,000 |
+| One-time fees | ₹4,500 |
+| **Total without hostel and food** | **₹6,84,500** |
+
+This assumes the fee stays the same for four years. College listing websites show very different totals, some of them much lower, so use the college's own page and ask for the full amount **in writing**.
+
+Ganpat University has other institutes on the same campus with their own fees. The Institute of Computer Technology, for example, is a separate college, so check that the fee page you're reading says UVPCE.
 
 ## Campus life, hostels and clubs
 
@@ -94,6 +119,18 @@ My honest view after four years:
 - It's a self-financed college, so fees are higher than government colleges
 - Your growth depends a lot on how much you build on your own
 
+### Seven questions to ask on your visit
+
+1. What is the **total** cost for four years, with hostel and food?
+2. How many students **from my branch** were placed last year, out of how many?
+3. What was the **median** package, not the highest?
+4. Which companies came for my branch, and for which roles?
+5. How many students are in one lab batch?
+6. Can I do an internship in the final semester?
+7. Can I speak to a second-year student without staff present?
+
+Question 2 matters most. "90% placed" can mean 90% of those who registered, not of the whole class.
+
 If you're from Gujarat and want an engineering college with a full campus experience, UVPCE is worth shortlisting. Visit the campus, talk to current students, and check the official sites for this year's fees and cutoffs.
 
 ## Frequently asked questions
@@ -110,6 +147,10 @@ Yes. Ganpat University offers the B.Tech in CSBS in collaboration with TCS.
 **What is the B.Tech fee at UVPCE?**
 For the 2025 intake, tuition was ₹80,000 per semester, plus small registration and exam fees. Check the official site for the latest fees.
 
+*Already studying there? See [final-year project ideas](/blog/final-year-project-ideas-computer/) and [resume mistakes freshers make](/blog/resume-mistakes-freshers/).*
+
 ---
 
-*Sources: [UVPCE official website](https://uvpce.guni.ac.in/), [Ganpat University Faculty of Engineering & Technology](https://www.ganpatuniversity.ac.in/faculty/engineering-technology), [Ganpat University on Wikipedia](https://en.wikipedia.org/wiki/Ganpat_University). Figures were checked in December 2026 and may change. Photos are from Wikimedia Commons under the licences shown; the cover is my own design.*
+*Sources: [UVPCE official website](https://uvpce.guni.ac.in/), [Ganpat University Faculty of Engineering & Technology](https://www.ganpatuniversity.ac.in/faculty/engineering-technology), [Ganpat University on Wikipedia](https://en.wikipedia.org/wiki/Ganpat_University). Figures were checked in December 2026 and may change. Photos are from Wikimedia Commons under the licences shown; fee totals are my own sums. Claude, an AI tool, helped draft this update.*
+
+*Cover photo: [Ganpat University Campus](<https://commons.wikimedia.org/wiki/File:Ganpat_University_Campus.jpg>) by Nishpatel810, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), via Wikimedia Commons. Cropped.*
