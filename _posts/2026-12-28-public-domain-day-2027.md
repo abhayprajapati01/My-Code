@@ -13,6 +13,7 @@ faq:
   - q: "Can I copy any version of Dracula after this?"
     a: "No. The 1931 film becomes free in the US. Later versions can still be protected."
 image: /assets/blog/public-domain-day-2027-cover.jpg
+published: false
 ---
 
 **On 1 January 2027, works from 1931 enter the public domain in the United States.** That includes the films *Dracula*, *Frankenstein* and *City Lights*, so anyone there can copy, share and build on them without asking.

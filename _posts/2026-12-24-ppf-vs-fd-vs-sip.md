@@ -12,6 +12,7 @@ faq:
     a: "7.1%. The government reviews it every quarter, and it hasn't changed since April 2020."
   - q: "Are FDs safe?"
     a: "Bank deposits are insured up to ₹5 lakh per person, per bank."
+published: false
 ---
 
 There's no single winner. It depends on **when you need the money**. Under three years, choose an FD. For 15 years with no risk, PPF. For 10 years or more, when you can handle ups and downs, an SIP.

@@ -13,6 +13,7 @@ faq:
   - q: "What were the colours for 2025 and 2026?"
     a: "Mocha Mousse for 2025 and Cloud Dancer for 2026."
 image: /assets/blog/pantone-color-of-the-year-2027-aqua-splash-cover.jpg
+published: false
 ---
 
 **The Pantone Color of the Year 2027 is Aqua Splash, code PANTONE 14-4812.** It is a bright blue-green that brings to mind clear water and pool days.

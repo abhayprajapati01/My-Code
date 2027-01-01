@@ -12,6 +12,7 @@ faq:
     a: "A logout doesn't delete your backup. Take one today to be safe."
   - q: "Does my laptop need a SIM?"
     a: "No, according to the 12 December release."
+section: tech
 ---
 
 **It might, but not overnight.** WhatsApp began showing Indian users a notice on 18 December 2026 saying it "will check your SIM card regularly". From **1 January 2027**, new accounts need the registered SIM in the phone.

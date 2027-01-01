@@ -4,6 +4,7 @@ description: "Central government holidays in 2027 with days, plus the best long 
 tags: [holidays-2027, long-weekends, travel, calendar, trending]
 image: /assets/blog/holidays-2027-long-weekends-india-cover.jpg
 image_alt: "India holidays 2027 and long weekends"
+published: false
 ---
 
 The best long weekend of 2027 is **15 to 19 April**: **five days off for one day of leave**. If you can take three days, **15 to 23 May** gives you **nine**.

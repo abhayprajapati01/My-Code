@@ -13,6 +13,7 @@ faq:
   - q: "Can I watch it online?"
     a: "Yes. The Times Square Alliance offers a free webcast."
 image: /assets/blog/times-square-ball-drop-2027-india-time-cover.jpg
+section: trending
 ---
 
 **The Times Square ball starts dropping at 11:59 pm on Thursday, 31 December 2026, New York time.** In India that is **10:29 am on Friday, 1 January 2027**, and midnight in New York is 10:30 am here.
@@ -53,8 +54,6 @@ Rules can change, so check the organisers' page on the day.
 ## One easy mistake
 
 The "2027" ball drop happens on **31 December 2026**. If you are booking travel, book for that date, not the end of 2027.
-
-Want something to sing at midnight? Read what [Auld Lang Syne means](/blog/auld-lang-syne-meaning/).
 
 ## A short checklist for watching from India
 

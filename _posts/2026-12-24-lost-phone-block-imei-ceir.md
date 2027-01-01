@@ -10,6 +10,7 @@ image_alt: "A smartphone with a cracked screen"
 faq:
   - q: "Can I block the IMEI without a police complaint?"
     a: "The official form asks for one."
+published: false
 ---
 
 The phone can be replaced. Your **bank account and photos** are the real worry. Do these in order, starting with the first hour.

@@ -13,6 +13,7 @@ faq:
     a: "Trying to look as good as possible, from skincare and haircuts to extreme and unsafe methods."
   - q: "Why is maxxing spelled with two x's?"
     a: "It's an internet spelling that stuck. The word is short for \"maximizing\"."
+published: false
 ---
 
 Sleeping nine hours? **Sleepmaxxing.** Wrapped in a blanket with chai? **Cozymaxxing.** Revising the night before the exam? Panicmaxxing, probably.

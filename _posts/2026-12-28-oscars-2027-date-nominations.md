@@ -13,6 +13,7 @@ faq:
   - q: "When are the Oscar nominations announced?"
     a: "On Thursday, 21 January 2027."
 image: /assets/blog/oscars-2027-date-nominations-cover.jpg
+published: false
 ---
 
 **The Oscars 2027 are on Sunday, 14 March 2027, at the Dolby Theatre in Hollywood.** In India, the show starts at **4:30 am on Monday, 15 March**.

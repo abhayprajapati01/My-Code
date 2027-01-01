@@ -12,6 +12,7 @@ faq:
     a: "For residents in the new regime, on normal income. Salaried people get ₹75,000 more."
   - q: "Do I still need to file a return?"
     a: "Yes. The rebate is claimed by filing."
+published: false
 ---
 
 In the new tax regime, a **₹12.75 lakh salary pays no income tax**. At ₹13 lakh, the bill is **₹26,000**. It isn't the ₹60,000-plus shock many people fear.

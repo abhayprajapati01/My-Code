@@ -12,6 +12,7 @@ faq:
     a: "The one your team knows best. The deadline matters more than the trend."
   - q: "Can I use AI tools to build it?"
     a: "If your college allows it, yes. Make sure you can explain every part."
+section: career
 ---
 
 Your examiner has seen the library management system a hundred times. A good project solves **one small, real problem** for people you can actually talk to.

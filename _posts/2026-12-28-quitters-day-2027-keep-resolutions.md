@@ -13,6 +13,7 @@ faq:
   - q: "What should I do if I miss a day?"
     a: "Start again the next day. One miss doesn't undo your progress."
 image: /assets/blog/quitters-day-2027-keep-resolutions-cover.jpg
+published: false
 ---
 
 **Quitter's Day is the day in January when many people are said to give up their New Year resolution.** In 2027 it is usually given as **Friday, 8 January**, the second Friday of the month.

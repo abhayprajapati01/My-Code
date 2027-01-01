@@ -13,6 +13,7 @@ faq:
   - q: "Do I need to read the prequels?"
     a: "No. Frank Herbert's six books work on their own."
 image: /assets/blog/dune-books-in-order-cover.jpg
+published: false
 ---
 
 **Read Frank Herbert's Dune books in the order they were published, starting with *Dune*.** There are **six** of them, and the story runs in the same order.

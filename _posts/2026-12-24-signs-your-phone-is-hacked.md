@@ -12,6 +12,7 @@ faq:
     a: "For ordinary people, answering a call isn't the risk. What you install or share during it is."
   - q: "Does a factory reset remove malware?"
     a: "In nearly all cases, yes. Don't restore unknown apps afterwards."
+section: tech
 ---
 
 One sign on its own usually means nothing. An old battery drains fast too. But if you spot **three or more** of these together, check your phone today.

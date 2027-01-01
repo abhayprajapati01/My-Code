@@ -12,6 +12,7 @@ faq:
     a: "Not directly, but a high balance does. See how to lift your CIBIL score."
   - q: "What's the interest rate on my card?"
     a: "It's in the \"Most Important Terms\" on your statement."
+published: false
 ---
 
 Your bill says: *Total due ₹50,000. Minimum due ₹2,500.* That second number looks like a favour. It isn't.

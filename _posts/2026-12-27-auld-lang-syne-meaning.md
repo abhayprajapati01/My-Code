@@ -13,6 +13,7 @@ faq:
     a: "He wrote the well-known version in 1788, but he built on older material."
   - q: "What language is Auld Lang Syne?"
     a: "Scots, a language spoken in Scotland that is closely related to English."
+published: false
 ---
 
 **"Auld Lang Syne" is Scots for "old long since". In plain English it means "for old times' sake".** It is a song about remembering old friends and good days, which is why millions sing it as a year ends.

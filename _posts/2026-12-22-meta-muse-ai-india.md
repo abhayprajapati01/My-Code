@@ -4,6 +4,7 @@ description: "Meta's Muse AI agent is live in India on iPhone and WhatsApp. What
 tags: [ai, meta, muse, whatsapp, trending]
 image: /assets/blog/meta-muse-ai-india-cover.jpg
 image_alt: "Meta Muse AI agent in India"
+section: ai
 ---
 
 **Muse** is Meta's personal **AI agent**. It launched in India on **16 December 2026** and can order food, book travel and send emails for you. It's free for basic use, on **iPhone and WhatsApp**. The Android app is listed as "coming soon".

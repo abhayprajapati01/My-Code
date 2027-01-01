@@ -13,6 +13,7 @@ faq:
     a: "Yes, mainly before dawn on 4 January, from a dark place. Expect far fewer than the headline numbers."
   - q: "Do I need a telescope?"
     a: "No. Your eyes are best because meteors can appear anywhere in a wide area of sky."
+section: trending
 ---
 
 **The Quadrantid meteor shower peaks on 4 January 2027, and the Moon should not spoil it.** For India, the best chance is the dark hours before sunrise that morning.
@@ -51,7 +52,7 @@ The source of the debris is thought to be an object called **2003 EH1**, an idea
 
 ## Next in the sky
 
-Later in the year, there is a much rarer event. Read about the [solar eclipse of 2 August 2027](/blog/solar-eclipse-2-august-2027-india/).
+Later in the year, there is a much rarer event. A solar eclipse takes place on 2 August 2027.
 
 ## FAQ
 

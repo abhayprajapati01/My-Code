@@ -4,6 +4,7 @@ description: "India beat Sri Lanka 2-1 in the ODI series with hundreds from Kohl
 tags: [cricket, india-vs-sri-lanka, virat-kohli, shubman-gill, trending]
 image: /assets/blog/india-vs-sri-lanka-2026-cover.jpg
 image_alt: "India vs Sri Lanka 2026 ODI series results"
+published: false
 ---
 
 India won the ODI series against Sri Lanka **2-1**, after losing the first match. **Shubman Gill's 172\*** and **Virat Kohli's 107\*** finished it in **Ahmedabad** on 19 December 2026.

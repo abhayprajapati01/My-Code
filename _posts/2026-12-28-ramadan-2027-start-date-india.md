@@ -13,6 +13,7 @@ faq:
   - q: "Why does Ramadan come earlier each year?"
     a: "The Islamic calendar follows the moon, and its year is about 11 days shorter than the solar year."
 image: /assets/blog/ramadan-2027-start-date-india-cover.jpg
+published: false
 ---
 
 **Ramadan 2027 is expected to begin around Monday, 8 February 2027.** Eid al-Fitr is expected about a month later, around **9 or 10 March**, but the final dates depend on the sighting of the crescent moon.

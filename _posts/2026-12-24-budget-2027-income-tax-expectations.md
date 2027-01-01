@@ -12,6 +12,7 @@ faq:
     a: "1 February 2027 is expected. The official date was still to be notified when I wrote this."
   - q: "Should I wait for the Budget to plan my taxes?"
     a: "No. Budget changes usually apply from the next April. Plan this year with today's rules."
+published: false
 ---
 
 It could, if one demand is accepted. The accountants' body ICAI wants the **standard deduction raised from ₹75,000 to ₹1 lakh** in the new regime. With today's rebate, that would make a salary of **₹13 lakh** tax-free, up from ₹12.75 lakh.

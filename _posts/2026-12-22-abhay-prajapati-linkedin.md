@@ -4,6 +4,7 @@ description: "Abhay Prajapati's LinkedIn is linkedin.com/in/abhaypr. Full-stack 
 tags: [abhay-prajapati, linkedin, career, profiles]
 image: /assets/blog/abhay-prajapati-linkedin-cover.jpg
 image_alt: "Abhay Prajapati on LinkedIn"
+section: about
 ---
 
 My LinkedIn profile is **[linkedin.com/in/abhaypr](https://www.linkedin.com/in/abhaypr/)**. The address ends in **abhaypr**, not "abhaypry" like my other accounts.

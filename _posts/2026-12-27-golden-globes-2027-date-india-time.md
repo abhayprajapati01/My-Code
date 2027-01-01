@@ -13,6 +13,7 @@ faq:
     a: "Comedian Nikki Glaser, for the third year in a row."
   - q: "Which film has the most nominations?"
     a: "Christopher Nolan's The Odyssey, with nine."
+published: false
 ---
 
 **The 84th Golden Globes are on Sunday, 10 January 2027.** The show is listed for 7:30 pm US Eastern time, which is **6:00 am on Monday, 11 January in India**.

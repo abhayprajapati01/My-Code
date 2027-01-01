@@ -12,6 +12,7 @@ faq:
     a: "No. It covers frauds from 1 January 2027."
   - q: "What if I shared the OTP myself?"
     a: "Reports say the compensation can still apply where the customer was careless. Report it anyway."
+published: false
 ---
 
 For frauds on or after **1 January 2027**, the RBI has a new safety net. If you lose up to **₹50,000**, you can get **85% of your net loss or ₹25,000, whichever is lower**. It can apply even if you were careless.

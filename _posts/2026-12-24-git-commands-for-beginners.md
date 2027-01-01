@@ -12,6 +12,7 @@ faq:
     a: "Git is the tool on your computer. GitHub is a website that hosts Git projects. Here's mine."
   - q: "git fetch or git pull?"
     a: "Fetch downloads changes without touching your files. Pull downloads and merges them."
+section: career
 ---
 
 Git feels scary until you learn one fact: **once something is committed, it's very hard to lose.** So commit often.

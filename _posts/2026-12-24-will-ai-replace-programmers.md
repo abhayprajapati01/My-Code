@@ -12,6 +12,7 @@ faq:
     a: "Yes, if you enjoy solving problems. If it's only for the salary, think harder."
   - q: "Is DSA still worth it?"
     a: "Yes. Interviews still ask for it, and it trains you to judge code. Here's a DSA roadmap."
+section: career
 ---
 
 I'm a full-stack developer, so this isn't an abstract question for me. My honest answer: **AI is replacing tasks, not whole developers. But it does raise the bar for beginners.**

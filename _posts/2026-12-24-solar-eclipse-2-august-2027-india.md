@@ -12,6 +12,7 @@ faq:
     a: "Yes, as a partial eclipse, if the sky is clear."
   - q: "Will it get dark in India?"
     a: "No. With about a third of the Sun covered, you'd barely notice without glasses."
+published: false
 ---
 
 On **2 August 2027**, parts of North Africa will go dark for **more than six minutes** in the middle of the day. That's one of the longest total solar eclipses of this century.

@@ -10,6 +10,7 @@ image_alt: "Hands holding a smartphone in a dark room"
 faq:
   - q: "Can the police question me on a video call?"
     a: "A call can't arrest you, and no agency takes money to clear your name."
+published: false
 ---
 
 Remember one line from this post: **there is no such thing as a "digital arrest" in India.** No police officer, CBI officer or judge can arrest you over a video call. If someone says so, it's a scam. Hang up.

@@ -13,6 +13,7 @@ faq:
     a: "It is an industry trade show, not a public fair, and the media days are only for invited or accredited press, creators and analysts."
   - q: "Who organises CES?"
     a: "The Consumer Technology Association, known as CTA."
+published: false
 ---
 
 **CES 2027 runs from 6 to 9 January 2027 in Las Vegas.** Press events start before the doors open, so most big gadget news should begin around 4 January (US time).

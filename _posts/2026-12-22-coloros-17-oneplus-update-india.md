@@ -4,6 +4,7 @@ description: "ColorOS 17 replaces OxygenOS on OnePlus phones in India. Month-wis
 tags: [oneplus, coloros-17, android-17, oxygenos, trending]
 image: /assets/blog/coloros-17-oneplus-update-india-cover.jpg
 image_alt: "ColorOS 17 OnePlus update schedule in India"
+section: tech
 ---
 
 OnePlus phones in India are moving from **OxygenOS to ColorOS 17**, based on **Android 17**. The rollout began on **29 October 2026** and runs into early 2027. If you were waiting for OxygenOS 17, ColorOS 17 is that update.

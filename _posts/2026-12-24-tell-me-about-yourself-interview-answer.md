@@ -12,6 +12,7 @@ faq:
     a: "One line, if it's real and you can talk about it."
   - q: "What if I'm nervous and forget?"
     a: "Pause and breathe. Say, \"Let me start with what I'm doing now.\""
+section: career
 ---
 
 It's usually the first question, and it's the one you can fully prepare. Don't recite your resume or your family background. Use three parts: **present, past, future**.

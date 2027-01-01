@@ -4,6 +4,7 @@ description: "IIM Indore hasn't announced the CAT 2026 result date yet. What the
 tags: [cat-2026, iim, mba, exams, trending]
 image: /assets/blog/cat-2026-result-date-cover.jpg
 image_alt: "CAT 2026 result date and scorecard"
+published: false
 ---
 
 **As of 22 December 2026, IIM Indore has not announced the CAT 2026 result date.** The exam was held on **29 November 2026**. The only place to get your scorecard is **iimcat.ac.in**.

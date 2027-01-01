@@ -4,6 +4,7 @@ description: "Avengers: Doomsday made about Rs 358.65 crore net in India in 4 da
 tags: [avengers, doomsday, marvel, box-office, trending]
 image: /assets/blog/avengers-doomsday-box-office-india-cover.jpg
 image_alt: "Avengers Doomsday box office in India"
+section: trending
 ---
 
 **Avengers: Doomsday** earned about **₹358.65 crore net** in India in its first four days, and more than **$975 million worldwide**. This post has **no plot spoilers**.

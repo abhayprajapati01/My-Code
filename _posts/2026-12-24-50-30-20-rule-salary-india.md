@@ -12,6 +12,7 @@ faq:
     a: "In-hand, after tax and PF."
   - q: "What if I can only save 5%?"
     a: "Start there. Add 1% every month. The habit matters more than the number."
+published: false
 ---
 
 If your salary disappears before the month ends, you probably don't need a complicated app. You need a split you can remember: **50% needs, 30% wants, 20% savings**.

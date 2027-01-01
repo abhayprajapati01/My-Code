@@ -13,6 +13,7 @@ faq:
   - q: "Who is on the Artemis III crew?"
     a: "Randy Bresnik, Luca Parmitano, Frank Rubio and Andre Douglas, with Bob Hines as backup."
 image: /assets/blog/artemis-3-mission-2027-explained-cover.jpg
+published: false
 ---
 
 **Artemis III is a NASA crewed test flight planned for 2027, and it will not land on the Moon.** Instead, astronauts will stay in **low Earth orbit** and practise meeting and docking with the new landers built to carry people down to the lunar surface.

@@ -13,6 +13,7 @@ faq:
   - q: "How many teams are playing?"
     a: "24, more than ever before."
 image: /assets/blog/rugby-world-cup-2027-australia-cover.jpg
+published: false
 ---
 
 **The men's Rugby World Cup 2027 will be held in Australia from 1 October to 13 November 2027.** It will have **24 teams**, the most in the tournament's history.

@@ -13,6 +13,7 @@ faq:
   - q: "Is it safe to let an AI agent act for me?"
     a: "Use limits. Give it only the access it needs and check anything involving money or messages."
 image: /assets/blog/agentic-ai-meaning-cover.jpg
+section: ai
 ---
 
 **Agentic AI is artificial intelligence that can plan and carry out a series of steps to reach a goal, instead of only replying to a question.** A chatbot tells you how to do something. An agent can go and do parts of it.
@@ -62,7 +63,7 @@ Sensible habits:
 
 ## Why the word is everywhere
 
-It is part of why Merriam-Webster chose **"agency"** as its 2026 word, as we cover in the [Word of the Year 2026 list](/blog/word-of-the-year-2026-list/). If you're wondering what this means for jobs, read [will AI replace programmers?](/blog/will-ai-replace-programmers/)
+It is part of why Merriam-Webster chose **"agency"** as its 2026 word. If you're wondering what this means for jobs, read [will AI replace programmers?](/blog/will-ai-replace-programmers/)
 
 ## Try it safely
 

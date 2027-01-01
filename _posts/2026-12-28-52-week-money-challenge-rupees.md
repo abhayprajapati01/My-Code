@@ -13,6 +13,7 @@ faq:
   - q: "What if I miss a week?"
     a: "Carry on. Add the missed amount later in small pieces, or accept a slightly lower total."
 image: /assets/blog/52-week-money-challenge-rupees-cover.jpg
+section: trending
 ---
 
 **The 52-week money challenge means saving a small amount in week 1 and a bit more every week for a year.** Start with ₹10 and add ₹10 each week, and you'll have **₹13,780** after 52 weeks.
@@ -60,8 +61,6 @@ Look at the middle column before you choose. The last weeks are the hard ones.
 ## Is a jar enough?
 
 A jar is great for building the habit, but it earns nothing and can be raided. Once the amount grows, you may prefer to keep it in a bank. Compare options and charges before you choose.
-
-For the next step, read [how much emergency fund you need](/blog/emergency-fund-how-much-to-save/) and the [50-30-20 rule](/blog/50-30-20-rule-salary-india/).
 
 ## A tip for students
 

@@ -12,6 +12,7 @@ faq:
     a: "No. You still need a number to register."
   - q: "Will my old contacts lose my number?"
     a: "No."
+published: false
 ---
 
 Selling something online? Joining a class group? Until now, that meant handing over your phone number. **WhatsApp usernames** fix that by letting people reach you through a name instead.

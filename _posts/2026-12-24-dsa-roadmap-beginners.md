@@ -12,6 +12,7 @@ faq:
     a: "C++, Java or Python. Choose the one you know best."
   - q: "Can I get a job without DSA?"
     a: "Yes. Many companies and startups care more about projects. For large product companies, you'll need it."
+section: career
 ---
 
 You don't need 1,000 problems. For most placement interviews, **150 to 200 problems that you truly understand** beat 600 copied ones.

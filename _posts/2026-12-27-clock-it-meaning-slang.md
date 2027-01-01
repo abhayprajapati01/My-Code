@@ -13,6 +13,7 @@ faq:
     a: "Notice that gossip or truth. \"Tea\" is slang for gossip."
   - q: "Is clock it rude?"
     a: "Not usually. It depends on what you're pointing out. Calling out someone's insecurity isn't funny."
+section: trending
 ---
 
 A friend says exactly what everyone was thinking. You tap two fingers together and say, **"Clock it."**

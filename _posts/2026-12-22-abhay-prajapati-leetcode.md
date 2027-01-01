@@ -4,6 +4,7 @@ description: "Abhay Prajapati's LeetCode is abhaypry: 369 problems solved, mostl
 tags: [abhay-prajapati, leetcode, dsa, cpp, profiles]
 image: /assets/blog/abhay-prajapati-leetcode-cover.jpg
 image_alt: "Abhay Prajapati on LeetCode, abhaypry"
+section: about
 ---
 
 My LeetCode profile is **[leetcode.com/u/abhaypry](https://leetcode.com/u/abhaypry/)**. As of **22 December 2026** I've solved **369 problems**, almost all of them in **C++**.

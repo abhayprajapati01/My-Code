@@ -12,6 +12,7 @@ faq:
     a: "Only in some states. It isn't a holiday across India."
   - q: "Are banks open on Saturdays?"
     a: "Yes, on the first, third and fifth Saturday of the month."
+published: false
 ---
 
 Banks across India will be closed on **9, 23 and 26 January 2027**, along with every Sunday. Your state may add more days around **14 and 15 January**.

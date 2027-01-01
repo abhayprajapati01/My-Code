@@ -10,6 +10,7 @@ image_alt: "An old key in the lock of a wooden door"
 faq:
   - q: "When is the best time to prepay?"
     a: "As early as possible. The first five to seven years save the most."
+published: false
 ---
 
 A ₹50 lakh home loan at 8.5% for 20 years costs about **₹54 lakh in interest**. You pay for the house twice. Paying **one extra EMI a year** cuts that by about **₹10.3 lakh** and ends the loan **over three years early**.

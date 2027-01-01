@@ -12,6 +12,7 @@ faq:
     a: "High card usage can recover within a month or two. Missed payments take much longer."
   - q: "I have no credit history. How do I start?"
     a: "A credit card against a fixed deposit is the simplest way. Use it a little and pay in full."
+published: false
 ---
 
 A score above **750** usually gets you easier approvals and better rates. If you're below it, there's good news: banks now report your data **more often**, so good habits show up faster than they used to.

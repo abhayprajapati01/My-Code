@@ -13,6 +13,7 @@ faq:
   - q: "Where is Super Bowl LXI being played?"
     a: "At SoFi Stadium in Inglewood, California."
 image: /assets/blog/super-bowl-2027-date-halftime-show-india-time-cover.jpg
+published: false
 ---
 
 **Super Bowl 2027 is on Sunday, 14 February 2027, at SoFi Stadium in Inglewood, California.** Kickoff is **6:30 pm ET**, which is **5 am on Monday, 15 February in India**.

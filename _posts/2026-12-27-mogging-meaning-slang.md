@@ -13,6 +13,7 @@ faq:
     a: "Roughly \"saamne waale ko feeka kar dena\", to make the other person look dull beside you."
   - q: "Is mogging an insult?"
     a: "Among friends it's usually a joke. Used to rank people's bodies or faces, it can hurt."
+published: false
 ---
 
 Two friends take a photo. One looks like a film poster, the other like a passport photo. The comments say: **"Bro got mogged."**

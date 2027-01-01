@@ -4,6 +4,7 @@ description: "A student's guide to U.V. Patel College of Engineering, Ganpat Uni
 tags: [college, uvpce, ganpat-university, engineering, gujarat]
 image: /assets/blog/uv-patel-college-of-engineering-cover.jpg
 image_alt: "U.V. Patel College of Engineering, Ganpat University, Mehsana: a student guide by Abhay Prajapati"
+section: career
 ---
 
 People often ask me which college I study at. The answer is **U.V. Patel College of Engineering (UVPCE)**, part of **Ganpat University** in Mehsana, Gujarat. I'm doing a **B.Tech / B.E. in Computer Science & Business Systems (CSBS)**, batch **2022–2026**.

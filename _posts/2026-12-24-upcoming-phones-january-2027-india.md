@@ -12,6 +12,7 @@ faq:
     a: "7 January 2027, together with the iQOO 16s. It will be sold on Amazon."
   - q: "Is the OnePlus 16 launching in January?"
     a: "Nothing is confirmed for India."
+section: tech
 ---
 
 If you're about to buy a phone, wait two weeks. **Three launches are confirmed for the first week of January 2027**, and new phones usually push older ones down in price.
@@ -26,7 +27,7 @@ If you're about to buy a phone, wait two weeks. **Three launches are confirmed f
 | Xiaomi 18 Pro | 7 January | Confirmed | ₹1.5 to 1.7 lakh (leaks) |
 | OPPO Reno 17 series | Around 7 January | Not official | ₹70,000 to 1 lakh (leak) |
 
-The **OnePlus 16** has no India date yet. The **Galaxy S27** is expected later, and I've covered that in [my S27 Ultra post](/blog/galaxy-s27-ultra-price-india-launch-date/).
+The **OnePlus 16** has no India date yet. The **Galaxy S27** is expected later.
 
 ## The one for gamers: iQOO 16
 

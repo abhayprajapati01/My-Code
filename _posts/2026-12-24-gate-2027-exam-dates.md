@@ -12,6 +12,7 @@ faq:
     a: "On 6, 7, 13, 14, 20 and 21 February 2027."
   - q: "When will the admit card come out?"
     a: "IIT Madras hasn't given a date. The city slip comes first, on 4 January."
+published: false
 ---
 
 GATE 2027 starts on **6 February**, six weeks from now. IIT Madras is conducting it across three weekends.

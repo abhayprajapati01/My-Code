@@ -4,6 +4,7 @@ description: "Claude was a top-10 Google search in India in 2026. What Claude AI
 tags: [claude, anthropic, ai, trending, india]
 image: /assets/blog/claude-ai-india-2026-cover.jpg
 image_alt: "Why Claude AI trended in India in 2026"
+section: ai
 ---
 
 In Google's **Year in Search 2026 for India**, **Claude** came in at **#10** of the country's top trending searches, right after Gemini. A couple of years ago most Indians had never heard of it. So what happened?

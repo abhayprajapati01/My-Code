@@ -10,6 +10,7 @@ image_alt: "An Indian 500 rupee banknote"
 faq:
   - q: "Is there a new UPI charge from 1 January 2027?"
     a: "I found no such rule. Be careful with forwarded messages that claim one."
+published: false
 ---
 
 Several money and phone rules change with the new year. Here's what matters, and what you should do before **1 January 2027**.

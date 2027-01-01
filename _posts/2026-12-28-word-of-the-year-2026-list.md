@@ -13,6 +13,7 @@ faq:
   - q: "What is the Collins Word of the Year 2026?"
     a: "Mogging, which means outshining or outperforming someone or something."
 image: /assets/blog/word-of-the-year-2026-list-cover.jpg
+published: false
 ---
 
 There isn't one Word of the Year 2026, because each dictionary picks its own. **The five big picks are slopaganda (Oxford), agency (Merriam-Webster), human (Cambridge), mogging (Collins) and maxxing (Dictionary.com).**

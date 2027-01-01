@@ -4,6 +4,7 @@ description: "Gemini was one of India's top Google searches of 2026. Here's what
 tags: [gemini, google, ai, trending, india]
 image: /assets/blog/google-gemini-2026-cover.jpg
 image_alt: "Google Gemini in 2026: new features and why it trended in India"
+section: ai
 ---
 
 **Google Gemini** was one of the **top 10 trending Google searches in India in 2026**, ranked **#9** in Google's Year in Search report. That's no surprise: Google shipped a huge number of Gemini features for Indian users this year, including a **free plan for students**.

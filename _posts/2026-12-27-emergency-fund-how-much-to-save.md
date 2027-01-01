@@ -13,6 +13,7 @@ faq:
     a: "DICGC insures up to ₹5 lakh per depositor per bank, including principal and interest."
   - q: "Should I count my credit card as an emergency fund?"
     a: "No. It is borrowed money, and it can cost a lot if you cannot repay in full."
+published: false
 ---
 
 **An emergency fund is money kept aside for surprises, and a common target is 3 to 6 months of essential expenses.** It helps you handle a job loss, a repair or a sudden bill without borrowing.

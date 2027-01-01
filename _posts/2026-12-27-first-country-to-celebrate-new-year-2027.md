@@ -13,6 +13,7 @@ faq:
     a: "At 3:30 pm on 31 December 2026 in India."
   - q: "Which is the last place to reach the New Year?"
     a: "Baker Island and Howland Island, which have no residents. American Samoa and Niue are among the last places where people live."
+section: trending
 ---
 
 **The Pacific nation of Kiribati reaches 2027 first.** Its Line Islands, including Kiritimati (also called Christmas Island), hit midnight at **3:30 pm India time on 31 December**.
@@ -56,7 +57,7 @@ These two are close neighbours with almost the same name. Yet Samoa is among the
 
 On 31 December you can wish friends "Happy New Year" from your sofa in India all day. New Zealand starts in the afternoon, Japan at dinner time, and New York the next morning.
 
-Planning time off for next year? See our list of [2027 holidays and long weekends](/blog/holidays-2027-long-weekends-india/). And if you want to know the song people sing at midnight, read [what Auld Lang Syne means](/blog/auld-lang-syne-meaning/).
+Watching from India? Here is [how to see the Times Square ball drop in India time](/blog/times-square-ball-drop-2027-india-time/).
 
 ## FAQ
 

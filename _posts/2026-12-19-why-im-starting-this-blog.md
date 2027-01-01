@@ -2,6 +2,7 @@
 title: "Why I'm starting this blog"
 description: "Why I, Abhay Prajapati, a full-stack developer from Ahmedabad, am starting a blog, and what I'll write about: real products, design and learning."
 tags: [personal, career, learning]
+section: about
 ---
 
 Hi, I'm **Abhay Prajapati**, a full-stack developer, app developer and UI/UX designer from Ahmedabad, India. If you've found this page, you've probably already seen [my homepage](/) or [my portfolio](/portfolio/). This blog is the part of the site where I think out loud.

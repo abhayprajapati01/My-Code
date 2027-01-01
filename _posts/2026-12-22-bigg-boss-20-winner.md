@@ -4,6 +4,7 @@ description: "Yung DSA (Harsh Machare) won Bigg Boss 20, beating Qazi Touqeer. F
 tags: [bigg-boss, bigg-boss-20, entertainment, trending]
 image: /assets/blog/bigg-boss-20-winner-cover.jpg
 image_alt: "Bigg Boss 20 winner Yung DSA"
+section: trending
 ---
 
 **Yung DSA**, the rapper whose real name is **Harsh Machare**, won **Bigg Boss 20**. He beat **Qazi Touqeer** in the final two and took home the trophy and **₹50 lakh**. Salman Khan announced the result late on **20 December 2026**.

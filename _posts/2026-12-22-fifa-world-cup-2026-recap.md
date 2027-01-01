@@ -4,6 +4,7 @@ description: "Spain beat Argentina 1-0 after extra time to win the FIFA World Cu
 tags: [fifa-world-cup, football, spain, mbappe, trending]
 image: /assets/blog/fifa-world-cup-2026-recap-cover.jpg
 image_alt: "FIFA World Cup 2026 recap"
+published: false
 ---
 
 **Spain won the FIFA World Cup 2026**, beating **Argentina 1–0 after extra time** on **19 July 2026** at MetLife Stadium, near New York. **Ferran Torres** scored in the **106th minute**. It was Spain's second title, after 2010.

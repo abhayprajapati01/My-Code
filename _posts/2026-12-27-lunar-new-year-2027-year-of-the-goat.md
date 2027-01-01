@@ -13,6 +13,7 @@ faq:
     a: "Both names are used for the same sign. Ram is also common."
   - q: "When does the celebration end?"
     a: "With the Lantern Festival on 20 February 2027."
+published: false
 ---
 
 **Lunar New Year 2027 falls on Saturday, 6 February.** It begins the **Year of the Goat**, also called the Year of the Sheep or Ram.

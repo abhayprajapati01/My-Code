@@ -12,6 +12,7 @@ faq:
     a: "Sunday, 10 October 2027, in Johannesburg."
   - q: "Where is the 2027 World Cup final?"
     a: "Wanderers Stadium, Johannesburg."
+published: false
 ---
 
 Save the date. **India play Pakistan on Sunday, 10 October 2027 in Johannesburg.** The ODI World Cup runs from **2 October to 21 November** in South Africa, Zimbabwe and Namibia.

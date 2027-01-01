@@ -12,6 +12,7 @@ faq:
     a: "No. Equity funds can fall for years, and you can lose money."
   - q: "Can I stop an SIP anytime?"
     a: "Yes, in most funds. Tax-saving ELSS units stay locked for three years."
+published: false
 ---
 
 Put ₹5,000 a month into an SIP for 20 years and you'll have invested **₹12 lakh**. At 12% a year, it would grow to about **₹50 lakh**. At 8%, it's about ₹30 lakh.

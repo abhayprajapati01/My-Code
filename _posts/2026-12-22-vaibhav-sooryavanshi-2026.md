@@ -4,6 +4,7 @@ description: "Vaibhav Sooryavanshi topped India's most searched people in 2026. 
 tags: [vaibhav-sooryavanshi, cricket, ipl, trending]
 image: /assets/blog/vaibhav-sooryavanshi-2026-cover.jpg
 image_alt: "Vaibhav Sooryavanshi 2026 records"
+published: false
 ---
 
 **Vaibhav Sooryavanshi** was India's **top trending person on Google in 2026**. At **15**, he won the IPL Orange Cap, hit a record 72 sixes in the season and became the **youngest man to play for India**.

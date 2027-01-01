@@ -12,6 +12,7 @@ faq:
     a: "On 16 February 2027 for both classes."
   - q: "Is the 2027 date sheet final?"
     a: "It was released in November 2026. Boards can still revise dates, so check the site again in January."
+published: false
 ---
 
 CBSE board exams for **Class 10 and Class 12 both start on 16 February 2027**. From today, that's just under **eight weeks**.

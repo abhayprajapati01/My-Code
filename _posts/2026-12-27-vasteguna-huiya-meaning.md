@@ -13,6 +13,7 @@ faq:
     a: "Congress MP Deepender Singh Hooda used it in the Lok Sabha in July 2026, during a debate on the Anti-Paper Leak Bill."
   - q: "Is it Vasteguna, Vastuguna or Vaste Gana Huiya?"
     a: "All three are used. It's a spoken joke, so there is no official spelling."
+section: trending
 ---
 
 Someone says **"Vasteguna Huiya?"** with a straight face, and everyone laughs except you. You're not missing a word of Hindi. **It doesn't mean anything.**

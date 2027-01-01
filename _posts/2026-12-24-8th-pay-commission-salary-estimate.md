@@ -14,6 +14,7 @@ faq:
     a: "63% of basic pay, from 1 July 2026."
   - q: "Should I take a loan expecting the hike?"
     a: "I wouldn't. The amount and the date are both unknown."
+published: false
 ---
 
 The number everyone wants is the **fitment factor**, and it **hasn't been announced**. The Commission's report is expected around **May 2027**. Until then, every "final" salary chart online is a guess.

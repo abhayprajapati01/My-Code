@@ -12,6 +12,7 @@ faq:
     a: "No, entry is free."
   - q: "Is 14 January a holiday in Gujarat?"
     a: "Yes. Banks and many offices are closed."
+section: trending
 ---
 
 The **International Kite Festival 2027** is in Ahmedabad from **10 to 15 January**, and entry is **free**. Uttarayan itself is on **Thursday, 14 January**, when most of the city moves to its rooftops.

@@ -12,6 +12,7 @@ faq:
     a: "Yes. You can be tricked into reading out an OTP. You can't read out a passkey."
   - q: "Can I still use my password?"
     a: "On most sites, yes. It stays as a backup."
+section: tech
 ---
 
 A **passkey** lets you sign in with your fingerprint, face or screen lock. There's nothing to remember and nothing to type, so there's **nothing for a scammer to steal**.

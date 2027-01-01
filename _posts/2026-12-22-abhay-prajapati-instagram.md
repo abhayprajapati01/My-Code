@@ -4,6 +4,7 @@ description: "The official Instagram of Abhay Prajapati, developer and UI/UX des
 tags: [abhay-prajapati, instagram, abhaypry, profiles]
 image: /assets/blog/abhay-prajapati-instagram-cover.jpg
 image_alt: "Abhay Prajapati on Instagram, @abhaypry"
+section: about
 ---
 
 My official Instagram is **[@abhaypry](https://www.instagram.com/abhaypry/)**. I'm **Abhay Prajapati**, a full-stack developer and UI/UX designer from **Ahmedabad, Gujarat**.

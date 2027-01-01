@@ -4,6 +4,7 @@ description: "What ChatGPT Skydive is, how its live-video computer control works
 tags: [ai, chatgpt, openai, productivity, tools]
 image: /assets/blog/chatgpt-skydive-cover.jpg
 image_alt: "ChatGPT Skydive explained: a live screen with a cursor and a voice waveform"
+section: ai
 ---
 
 On 14 December 2026, OpenAI launched **Skydive**, a new mode in the ChatGPT app for Mac. You talk to your computer (or type), and ChatGPT moves the mouse, clicks, types and switches apps for you while you watch. It can also point at things on your screen, circle buttons and leave notes, so you can learn to do the task yourself.

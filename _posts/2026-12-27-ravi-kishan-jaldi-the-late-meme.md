@@ -13,6 +13,7 @@ faq:
     a: "Ravi Kishan, on Raj Shamani's podcast, when asked to choose between recognition and money."
   - q: "Who is Ravi Kishan?"
     a: "An actor in Bhojpuri and Hindi films, and the BJP MP from Gorakhpur."
+published: false
 ---
 
 Some people make memes. **Ravi Kishan just speaks,** and the internet does the rest.

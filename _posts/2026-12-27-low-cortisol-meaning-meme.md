@@ -13,6 +13,7 @@ faq:
     a: "Agnes Tachyon, a character from the game Uma Musume: Pretty Derby."
   - q: "Is low cortisol good for you?"
     a: "As a joke, yes. Medically, no. Very low cortisol can point to a serious condition such as adrenal insufficiency."
+section: trending
 ---
 
 **"Low cortisol"** is slang for being **calm, relaxed and completely unbothered**. The opposite, "high cortisol", means stressed, tense or panicking.
@@ -49,7 +50,7 @@ This is where the meme gets it wrong. Cortisol isn't a villain. You **need** it 
 
 Truly low cortisol can be a sign of **adrenal insufficiency**, which needs a doctor. So don't buy "cortisol detox" drinks because of a dancing cartoon. If you're tired or stressed all the time, get checked instead of guessing.
 
-For the everyday kind of stress, start with sleep and [less screen time](/blog/phone-addiction-reduce-screen-time/).
+For the everyday kind of stress, start with sleep and less screen time.
 
 ## FAQ
 

@@ -13,6 +13,7 @@ faq:
   - q: "What are aura points?"
     a: "A joke score for coolness. You gain them for smooth moments and lose them for awkward ones."
 image: /assets/blog/aura-farming-meaning-cover.jpg
+published: false
 ---
 
 **Aura farming means deliberately doing things to look effortlessly cool.** The joke is in the contradiction: someone is working quite hard at looking like they aren't trying.

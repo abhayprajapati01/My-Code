@@ -4,6 +4,7 @@ description: "Abhay Prajapati's GitHub is github.com/abhaypry. A guide to the pr
 tags: [abhay-prajapati, github, projects, profiles]
 image: /assets/blog/abhay-prajapati-github-cover.jpg
 image_alt: "Abhay Prajapati on GitHub, abhaypry"
+section: about
 ---
 
 My GitHub is **[github.com/abhaypry](https://github.com/abhaypry)**. I joined in September 2023 and have **32 public repositories** as of December 2026.

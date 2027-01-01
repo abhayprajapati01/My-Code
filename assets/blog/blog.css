@@ -91,6 +91,9 @@ img { max-width: 100%; display: block; }
 .post-card p { color: var(--muted); }
 .post-card .read { display: inline-block; margin-top: 14px; font-size: 13px; font-weight: 600; color: var(--badge-text); }
 .empty { color: var(--dim); }
+.section-head { grid-column: 1 / -1; margin-top: 34px; scroll-margin-top: 90px; }
+.section-head h2 { font-size: 26px; line-height: 1.25; letter-spacing: -0.02em; }
+.section-head p { color: var(--muted); margin-top: 4px; }
 
 /* list / grid switch */
 .view-bar { display: flex; align-items: center; gap: 6px; }

@@ -4,6 +4,7 @@ description: "CM Kamal Yojana registration is open at cmkamal.up.gov.in. Who can
 tags: [cm-kamal-yojana, uttar-pradesh, government-schemes, trending]
 image: /assets/blog/cm-kamal-yojana-up-cover.jpg
 image_alt: "CM Kamal Yojana UP registration guide"
+section: trending
 ---
 
 **CM Kamal Yojana** is an Uttar Pradesh government scheme for women. Registration opened on **15 December 2026** on one official site: **cmkamal.up.gov.in**. Applying online is reported to be **free**.

@@ -13,6 +13,7 @@ faq:
     a: "Carlos Alcaraz (men's singles) and Elena Rybakina (women's singles), who won in 2026."
   - q: "Where is it played?"
     a: "At Melbourne Park in Melbourne, Australia."
+published: false
 ---
 
 **The Australian Open 2027 is listed from 11 to 31 January at Melbourne Park.** The first week, 11 to 16 January, is Opening Week. The main draw starts on 17 January.

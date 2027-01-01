@@ -4,6 +4,7 @@ description: "Abhay Prajapati's official X (Twitter) account is @abhaypry. What 
 tags: [abhay-prajapati, twitter, x, abhaypry, profiles]
 image: /assets/blog/abhay-prajapati-twitter-x-cover.jpg
 image_alt: "Abhay Prajapati on X, @abhaypry"
+section: about
 ---
 
 My official X account, still called Twitter by most people, is **[@abhaypry](https://x.com/abhaypry)**. Both **x.com/abhaypry** and **twitter.com/abhaypry** lead to the same profile.

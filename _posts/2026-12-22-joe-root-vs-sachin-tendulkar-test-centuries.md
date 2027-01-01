@@ -4,6 +4,7 @@ description: "Joe Root has 42 Test hundreds; Sachin Tendulkar has 51. How far aw
 tags: [cricket, joe-root, sachin-tendulkar, records, trending]
 image: /assets/blog/joe-root-vs-sachin-tendulkar-test-centuries-cover.jpg
 image_alt: "Joe Root vs Sachin Tendulkar Test centuries"
+section: trending
 ---
 
 **Joe Root** has **42 Test centuries**. **Sachin Tendulkar** has **51**. Root needs **nine more to equal** the record and **ten more to break** it.
@@ -57,8 +58,6 @@ He has the most Test **fifties**, 69 to Tendulkar's 68. That's also why he trail
 
 **Who has the most Test runs?**
 Sachin Tendulkar, with 15,921.
-
-*Also read: [India vs Sri Lanka 2026 results](/blog/india-vs-sri-lanka-2026/).*
 
 ---
 

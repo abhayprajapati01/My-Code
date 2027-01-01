@@ -4,6 +4,7 @@ description: "Delimitation means redrawing constituency boundaries. What India's
 tags: [delimitation, lok-sabha, india, explained, trending]
 image: /assets/blog/delimitation-meaning-india-2026-cover.jpg
 image_alt: "Delimitation meaning explained"
+published: false
 ---
 
 **Delimitation** means **redrawing the boundaries of constituencies**, and deciding how many seats each state gets, so that seats reflect population. It was India's **second most searched "meaning"** in 2026, after [67](/blog/67-meaning-six-seven-meme/).

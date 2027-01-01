@@ -13,6 +13,7 @@ faq:
   - q: "Do I need a telescope?"
     a: "No. You can see it clearly with your eyes. Binoculars show more detail."
 image: /assets/blog/wolf-moon-january-2027-supermoon-cover.jpg
+published: false
 ---
 
 **The Wolf Moon 2027 is the full moon of Friday, 22 January, and it peaks at 5:47 pm India time.** It is also a supermoon, the **closest full moon of the whole year**.

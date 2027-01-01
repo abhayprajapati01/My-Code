@@ -12,6 +12,7 @@ faq:
     a: "To polish it, yes. Don't let it invent experience."
   - q: "What about low marks?"
     a: "Leave them out if they aren't asked for, and never lie if they are."
+section: career
 ---
 
 If you've sent 100 applications and got silence, the problem may be **the page, not you**. Recruiters skim quickly, so your best points have to be easy to find.

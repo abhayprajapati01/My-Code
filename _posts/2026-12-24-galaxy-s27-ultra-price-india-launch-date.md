@@ -12,6 +12,7 @@ faq:
     a: "Not announced. Leaks point to January or February 2027, with late February mentioned most for the event."
   - q: "Will the S27 Ultra cost more than the S26 Ultra?"
     a: "Probably a little, going by estimates. No official price exists."
+published: false
 ---
 
 Samsung hasn't confirmed anything about the **Galaxy S27 Ultra**. The leaks do agree on two points: it arrives in **early 2027**, and it'll cost **around ₹1.4 to 1.5 lakh**.

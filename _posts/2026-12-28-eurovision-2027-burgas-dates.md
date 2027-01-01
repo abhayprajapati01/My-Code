@@ -13,6 +13,7 @@ faq:
   - q: "Why is Bulgaria hosting?"
     a: "Bulgaria won the 2026 contest, and the winning country usually hosts the next one."
 image: /assets/blog/eurovision-2027-burgas-dates-cover.jpg
+published: false
 ---
 
 **Eurovision 2027 will be held in Burgas, Bulgaria, with the Grand Final on Saturday, 15 May 2027.** It is the **71st Eurovision Song Contest**, and the venue is Arena Burgas.

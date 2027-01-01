@@ -12,6 +12,7 @@ faq:
     a: "Not announced. February 2027 is an estimate, based on the usual four-month gap."
   - q: "Is e-KYC free?"
     a: "It's free on the website. A service centre may charge a small fee."
+published: false
 ---
 
 The 24th PM Kisan instalment was paid on **30 October 2026**. The next one, the **25th, is expected around February 2027**. The government hasn't announced a date.

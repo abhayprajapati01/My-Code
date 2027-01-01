@@ -4,6 +4,7 @@ description: "Javokhir Sindarov beat Gukesh 7.5-5.5 in Geneva to become the 19th
 tags: [chess, gukesh, sindarov, sports, trending]
 image: /assets/blog/gukesh-vs-sindarov-world-chess-championship-2026-cover.jpg
 image_alt: "Gukesh vs Sindarov World Chess Championship 2026"
+published: false
 ---
 
 **Javokhir Sindarov** of Uzbekistan is the new world chess champion. He beat India's **D. Gukesh** **7½–5½** in **Geneva**. A draw in **game 13 on 10 December 2026** settled the match.

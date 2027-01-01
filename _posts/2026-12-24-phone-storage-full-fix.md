@@ -12,6 +12,7 @@ faq:
     a: "It's logs, caches and update files. Restarting and installing pending updates often shrinks it."
   - q: "How much free space should I keep?"
     a: "About 10 to 15%. Phones slow down when they're nearly full."
+published: false
 ---
 
 Don't start deleting photos one by one. Most of the space is usually taken by things you've **never looked at twice**. Go in this order and stop when you have enough.

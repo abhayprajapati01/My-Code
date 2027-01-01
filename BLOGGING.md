@@ -20,6 +20,7 @@ Your blog lives at **https://www.abhayprajapati.in/blog/**. GitHub builds it for
 title: "What I learned building production dashboards"
 description: "One or two sentences that sum up the post. Google shows this under the title in results."
 tags: [angular, career]
+section: career
 ---
 
 Your first paragraph goes here.
@@ -33,6 +34,8 @@ More text. **Bold**, *italic*, [a link](https://example.com).
 ```
 
 5. Click **Commit changes**. Done.
+
+`section` is the topic the post appears under on the blog page: `career`, `ai`, `tech`, `trending` or `about`. The list is in `_data/sections.yml`. A post without one goes under "More posts".
 
 ## Optional extras in the top block
 
@@ -57,7 +60,7 @@ To add an image, upload it to `assets/blog/` first (Add file → Upload files), 
 - **Always fill in `description`.** Keep it under about 155 characters.
 - **Use `##` headings** to break up long posts.
 - **Link to your other posts and your portfolio** where it makes sense.
-- **Post regularly.** One good post a month beats ten rushed ones.
+- **Post regularly.** One or two good posts a week is plenty. One good post beats ten rushed ones.
 - **Share each post** on LinkedIn, X and Instagram with the link. Visits and links from real people help ranking.
 
 ## After posting
@@ -68,6 +71,7 @@ To add an image, upload it to `assets/blog/` first (Add file → Upload files), 
 ## Hide or delete a post
 
 - **Unpublish without deleting:** add `published: false` to the top block.
+- **Bring it back:** remove the `published: false` line.
 - **Delete:** open the file on GitHub, click the trash icon and commit.
 
 ## Ads (Google AdSense)
@@ -78,10 +82,18 @@ Ads are off until `adsense:` in `_config.yml` has your publisher ID and at least
 2. After Google approves the site, create two **Display** ad units in AdSense and put their numbers in `slot_in_article` and `slot_end`.
 3. To keep one post free of ads, add `ads: false` to its top block.
 
+### If AdSense says "Low value content"
+
+This happened on 31 December 2026, after 125 mostly short posts went up in 10 days. On 1 January 2027, 76 posts with few views were hidden with `published: false`. Before asking for another review:
+
+- Add posts only you could write: what you built, broke, fixed or learned, with your own screenshots and code.
+- Post steadily for a few weeks, and keep old posts up to date.
+- Stay on the blog's main topics.
+
 **Never click your own ads or ask others to.** Google closes accounts for it.
 
 ## Daily automatic posts
 
-A cloud scheduled task (https://claude.ai/code/routines) writes posts every morning at 6 AM and publishes them. To pause it, change the time or read a run, open that page.
+A cloud scheduled task (https://claude.ai/code/routines) can write and publish posts on its own. It is **paused**. Leave it off while the site is waiting for AdSense approval: its instructions still ask for 20 posts a day.
 
-The scripts it uses are in `tools/daily/`: `photo.py` finds openly licensed real photos, `check.py` refuses posts with missing tags, sources, credits or repeated topics, and `publish.py` publishes only that day's checked posts, 20 a day at most.
+The scripts it uses are in `tools/daily/`: `photo.py` finds openly licensed real photos, `check.py` refuses posts with missing tags, sections, sources or credits, repeated topics, links to hidden posts and posts under 700 words, and `publish.py` publishes only that day's checked post, one a day at most.

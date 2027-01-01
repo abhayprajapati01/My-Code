@@ -1,0 +1,18 @@
+{%- comment -%} One post on the blog list. Needs a variable named post. {%- endcomment -%}
+      {%- assign words = post.content | number_of_words -%}
+      {%- assign minutes = words | divided_by: 200 | plus: 1 %}
+      <article class="post-card">
+        <a href="{{ post.url }}">
+          <img class="thumb" src="{{ post.image | default: '/assets/brand/og-image.jpg' }}" alt="" width="1200" height="630" loading="lazy" decoding="async">
+          <div class="meta">
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b %Y' }}</time>
+            <span>· {{ minutes }} min read</span>
+          </div>
+          <h2>{{ post.title | escape_once }}</h2>
+          <p>{% if post.description %}{{ post.description | escape_once }}{% else %}{{ post.excerpt | strip_html | normalize_whitespace | truncate: 180 }}{% endif %}</p>
+          {%- if post.tags.size > 0 %}
+          <ul class="tags">{% for tag in post.tags %}<li>{{ tag | escape_once }}</li>{% endfor %}</ul>
+          {%- endif %}
+          <span class="read">Read post →</span>
+        </a>
+      </article>

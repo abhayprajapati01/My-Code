@@ -14,6 +14,7 @@ faq:
     a: "Do one 25-minute round now. It saves the day, and it makes tomorrow easier."
   - q: "Nothing helps, and I feel low most days?"
     a: "Talk to someone. You can call Tele-MANAS on 14416, a free mental health helpline run by the government."
+published: false
 ---
 
 You're not lazy. You're trying to focus with a machine built to interrupt you sitting next to your book. Start by changing that, not your willpower.

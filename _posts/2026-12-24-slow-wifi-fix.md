@@ -12,6 +12,7 @@ faq:
     a: "Usually a little. Turn it off while testing."
   - q: "What speed do I need?"
     a: "About 25 Mbps for one 4K stream. For a family of four, 100 Mbps is comfortable."
+published: false
 ---
 
 Your internet plan may be fine. In most homes, the problem is the **last ten metres** between the router and you.

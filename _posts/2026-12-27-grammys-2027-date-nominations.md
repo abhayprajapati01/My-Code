@@ -13,6 +13,7 @@ faq:
     a: "RAYE, with 11."
   - q: "Which number Grammys are these?"
     a: "The 69th Annual Grammy Awards."
+published: false
 ---
 
 **The 69th Grammy Awards are set for 7 February 2027 at Crypto.com Arena in Los Angeles.** Singer **RAYE** leads with **11 nominations**.

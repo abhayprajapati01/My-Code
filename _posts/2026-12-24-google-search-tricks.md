@@ -12,6 +12,7 @@ faq:
     a: "Yes, all of them."
   - q: "Is there a page for this without symbols?"
     a: "Yes. Search for \"Google advanced search\" to fill in a form instead."
+section: tech
 ---
 
 Most people type a full question and scroll. A few small symbols can take you straight to the answer. Copy any of these and change the words.

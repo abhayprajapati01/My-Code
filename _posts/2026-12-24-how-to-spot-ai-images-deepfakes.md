@@ -12,6 +12,7 @@ faq:
     a: "Using one to cheat, impersonate or harass can break several laws. Get legal advice for a real case."
   - q: "What's the quickest check?"
     a: "A reverse image search. It takes ten seconds."
+section: ai
 ---
 
 The old trick was counting fingers. **That doesn't work any more.** Good AI images now get hands right, so you need better habits than spotting glitches.

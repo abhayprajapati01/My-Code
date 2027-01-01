@@ -4,6 +4,7 @@ description: "Ragebait is content made to make you angry so you comment and shar
 tags: [ragebait, internet-slang, social-media, explained, trending]
 image: /assets/blog/ragebait-meaning-cover.jpg
 image_alt: "Ragebait meaning explained"
+section: trending
 ---
 
 **Ragebait** (or "rage bait") is **online content made to make you angry on purpose**, so that you comment, share and keep watching. It was one of India's **top three "meaning" searches** in 2026, and Oxford's **Word of the Year for 2025**.
@@ -53,7 +54,7 @@ Both are used. Oxford writes it as "rage bait".
 **What is rage farming?**
 Posting ragebait regularly to grow an audience.
 
-*More internet words: [what 67 means](/blog/67-meaning-six-seven-meme/) and [delimitation](/blog/delimitation-meaning-india-2026/).*
+*More internet words: [what 67 means](/blog/67-meaning-six-seven-meme/) and [clock it](/blog/clock-it-meaning-slang/).*
 
 ---
 

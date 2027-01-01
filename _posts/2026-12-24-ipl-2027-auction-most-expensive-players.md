@@ -12,6 +12,7 @@ faq:
     a: "Matheesha Pathirana, at ₹28 crore, bought by Mumbai Indians for IPL 2027."
   - q: "How much did Ben Stokes get?"
     a: "₹14 crore, from Kolkata Knight Riders."
+published: false
 ---
 
 **Matheesha Pathirana** is now the most expensive player in IPL auction history. Mumbai Indians bought the Sri Lankan fast bowler for **₹28 crore** in Goa on 16 December 2026. His base price was ₹2 crore.

@@ -14,6 +14,7 @@ faq:
     a: "With the English (India) keyboard, press Ctrl + Alt + 4 or right Alt + 4. Otherwise, use Win + . and look under symbols."
   - q: "Where's the full list?"
     a: "On Microsoft's site, linked below."
+published: false
 ---
 
 If you learn only one, make it **Win + V**. It shows your clipboard history, so you can paste something you copied ten minutes ago. Press it once and click **Turn on**.

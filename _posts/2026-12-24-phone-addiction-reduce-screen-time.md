@@ -14,6 +14,7 @@ faq:
     a: "Look at it separately. Two hours of maps and email isn't the same as two hours of reels."
   - q: "What if I can't stop, and it's hurting my life?"
     a: "That deserves real help. Talk to a doctor, or call Tele-MANAS on 14416, which is free."
+published: false
 ---
 
 Guess how many hours you used your phone yesterday. Now check: **Settings → Digital Wellbeing** on Android, or **Settings → Screen Time** on iPhone. Most people guess low.

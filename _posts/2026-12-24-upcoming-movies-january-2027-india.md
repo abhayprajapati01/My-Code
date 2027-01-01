@@ -12,6 +12,7 @@ faq:
     a: "Friday, 8 January 2027."
   - q: "When is Love & War releasing?"
     a: "Thursday, 21 January 2027."
+section: trending
 ---
 
 January 2027 opens with a Rashmika Mandanna action film, then puts **Golmaal 5 and Mahakali on the same day**, and ends with Sanjay Leela Bhansali's **Love & War**.
@@ -52,8 +53,6 @@ Friday, 8 January 2027.
 
 **When is Love & War releasing?**
 Thursday, 21 January 2027.
-
-Planning a trip around these? See my list of [2027 long weekends](/blog/holidays-2027-long-weekends-india/).
 
 ---
 

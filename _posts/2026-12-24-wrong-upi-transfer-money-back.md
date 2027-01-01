@@ -10,6 +10,7 @@ image_alt: "A person using a QR code on a phone at a gate"
 faq:
   - q: "How long does a refund take?"
     a: "It can take a few days or several weeks, depending on the receiver."
+published: false
 ---
 
 Act fast, and stay calm. A UPI payment **can't be cancelled** once it succeeds, but many people do get their money back. The quicker you report it, the better your chances.

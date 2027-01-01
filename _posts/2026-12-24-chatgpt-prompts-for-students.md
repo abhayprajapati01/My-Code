@@ -12,6 +12,7 @@ faq:
     a: "Using it to learn usually isn't. Handing in its work as yours usually is. Follow your college's rules."
   - q: "Do I need a paid plan?"
     a: "No. The free versions handle all of these."
+section: ai
 ---
 
 Asking AI to "write my assignment" gets you marks for something you don't understand. These prompts do the opposite and make **you** do the thinking. They work in ChatGPT, Gemini and Claude.

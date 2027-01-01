@@ -13,6 +13,7 @@ faq:
     a: "The character Jameel Jamali, played by Rakesh Bedi."
   - q: "What does Baccha hai tu mera mean in English?"
     a: "Word for word, \"you are my child\". In the meme it means \"you're still a kid compared to me\"."
+published: false
 ---
 
 You beat your friend at Ludo, lean back and say: **"Baccha hai tu mera."** No other words needed.

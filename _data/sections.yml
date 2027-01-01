@@ -1,0 +1,16 @@
+# Blog topics, in the order shown on /blog/. Posts pick one with "section: <key>" in their top block.
+- key: career
+  title: Coding and careers
+  intro: Learning to code, final-year projects, resumes and interviews.
+- key: ai
+  title: AI explained
+  intro: What the new AI tools do, and how students and developers can use them.
+- key: tech
+  title: Phones, apps and online safety
+  intro: Practical tech help and the changes that affect your phone.
+- key: trending
+  title: What people are searching for
+  intro: Short explainers on memes, events and news.
+- key: about
+  title: About me
+  intro: Who I am and where else to find me.

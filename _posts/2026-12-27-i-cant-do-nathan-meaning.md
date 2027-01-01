@@ -13,6 +13,7 @@ faq:
     a: "Fortnite. It comes from a video by YouTuber Blitzerz."
   - q: "When did I can't do Nathan go viral?"
     a: "In late August and early September 2026, on TikTok and Instagram."
+published: false
 ---
 
 Someone fails a test, drops their phone or loses a match, sighs and says: **"I can't do Nathan."**

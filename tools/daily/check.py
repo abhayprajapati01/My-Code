@@ -6,7 +6,8 @@ from PIL import Image
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-PAGES = {"/", "/blog/", "/portfolio/", "/privacy/", "/blog/subscribe/"}
+PAGES = {"/", "/about/", "/blog/", "/portfolio/", "/privacy/", "/blog/subscribe/"}
+MIN_WORDS = 700
 # Raw HTML, hidden characters, template code and kramdown attributes (list numbering is fine).
 UNSAFE = re.compile(r'<\s*/?\s*[a-z!?]|&(#|colon|tab|newline)|javascript:|\{%|\{\{|\{:(?!\s*start="\d+"\s*\})', re.I)
 
@@ -44,6 +45,9 @@ def new_posts(day):
 
 def check(day):
     new, bad = new_posts(day), []
+    with open(os.path.join(ROOT, "_data", "sections.yml"), encoding="utf-8") as fh:
+        sections = {s["key"] for s in yaml.safe_load(fh)}
+    hidden = set()  # posts with "published: false": their pages do not exist
     names = {os.path.basename(f) for f in new}
     slugs, titles, kws, covers = {}, {}, {}, {}
     for f in glob.glob(os.path.join(ROOT, "_posts", "*.md")):
@@ -56,6 +60,8 @@ def check(day):
             if b in names:
                 bad.append(f"{b}: cannot read front matter: {e}")
             continue
+        if d.get("published") is False:
+            hidden.add(slug)
         titles.setdefault(str(d.get("title", "")).lower(), []).append(b)
         titles.setdefault(str(d.get("seo_title", d.get("title", ""))).lower(), []).append(b)
         if d.get("keywords"):
@@ -77,6 +83,8 @@ def check(day):
         for k in ("title", "description", "tags", "seo_title", "keywords", "image", "image_alt", "faq"):
             if not d.get(k):
                 say("missing " + k)
+        if d.get("section") not in sections:
+            say("section must be one of: " + ", ".join(sorted(sections)))
         if not 70 <= len(str(d.get("description", ""))) <= 160:
             say(f"description is {len(str(d.get('description', '')))} characters, needs 70-160")
         if len(str(d.get("seo_title", ""))) > 60:
@@ -112,8 +120,8 @@ def check(day):
             say("needs a *Sources: ...* line linking at least 2 different sites")
         text = re.sub(r"^\*(Sources|Cover photo):.*$", "", body, flags=re.M)
         words = len(re.findall(r"\w+", re.sub(r"\]\([^)]*\)", "]", text)))
-        if words < 350:
-            say(f"only {words} words, needs 350")
+        if words < MIN_WORDS:
+            say(f"only {words} words, needs {MIN_WORDS}")
         if len(re.findall(r"^## ", body, re.M)) < 3:
             say("needs at least 3 ## headings")
         if re.search(r"^# ", body, re.M):
@@ -133,7 +141,7 @@ def check(day):
             if x in PAGES or x.startswith("/assets/") and os.path.exists(ROOT + x):
                 continue
             m = re.fullmatch(r"/blog/([^/]+)/", x)
-            if not m or m[1] not in slugs:
+            if not m or m[1] not in slugs or m[1] in hidden:
                 say("broken internal link " + x)
     return new, bad
 

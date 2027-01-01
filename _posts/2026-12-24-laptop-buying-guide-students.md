@@ -12,6 +12,7 @@ faq:
     a: "For light use, yes. For four years of college, choose 16 GB."
   - q: "Windows or Mac?"
     a: "Ask seniors which software your course uses. Some engineering tools are Windows-only."
+published: false
 ---
 
 Shops sell stickers: "AI PC", "gaming", "12 cores". Your four years will depend on duller things: **memory, storage, screen, battery, weight and service**.

@@ -13,6 +13,7 @@ faq:
   - q: "Is all AI content slopaganda?"
     a: "No. It has to be pushing a message or a side. Cheap AI content with no agenda is usually just called AI slop."
 image: /assets/blog/slopaganda-meaning-cover.jpg
+published: false
 ---
 
 **Slopaganda means low-quality propaganda made with generative AI and spread widely online.** It joins two words, "slop" and "propaganda", and Oxford University Press named it the **Oxford Word of the Year 2026**.

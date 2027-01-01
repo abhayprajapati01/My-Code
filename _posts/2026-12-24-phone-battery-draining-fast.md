@@ -12,6 +12,7 @@ faq:
     a: "Modern phones manage it. Use the optimised charging setting and keep the phone cool."
   - q: "Is a battery replacement worth it?"
     a: "Usually. It costs far less than a new phone. Use an authorised centre."
+published: false
 ---
 
 Before you blame the battery, find the culprit. Go to **Settings → Battery** and look at **usage by app**. If one app is far ahead of the rest, you've probably found your problem.

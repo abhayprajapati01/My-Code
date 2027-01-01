@@ -13,6 +13,7 @@ faq:
     a: "Pintu Prasad from Jamshedpur, Jharkhand, also known online as Dhoom."
   - q: "What does Krrish ka gaana sunega mean?"
     a: "\"Will you listen to a song from Krrish?\" As a meme, it's a playful way to tease a friend."
+section: trending
 ---
 
 **"Le beta, Krrish ka gaana sunega?"** If you read that in his voice and the song started playing in your head, you were online in 2026.
@@ -44,7 +45,7 @@ There was no studio, script or budget. He was enjoying himself, and people could
 - **Patna Police:** used the line in a post warning people about cyber fraud.
 - **Ranchi:** in August 2026, he sang it at a student protest.
 
-The Patna Police version makes a good point, by the way. A stranger offering you something fun on the phone is how many [online scams](/blog/digital-arrest-scam/) begin.
+The Patna Police version makes a good point, by the way. A stranger offering you something fun on the phone is how many online scams begin.
 
 ## Why this one worked
 

@@ -6,6 +6,7 @@ last_modified_at: 2026-12-22
 ads: false
 image: /assets/blog/abhay-prajapati-social-links-cover.jpg
 image_alt: "Abhay Prajapati official social media links"
+section: about
 ---
 
 Hi, I'm **Abhay Prajapati**, a **full-stack developer, app developer and UI/UX designer from Ahmedabad, Gujarat**. There are a few people with my name online, so this page lists my **official accounts** in one place. If an account isn't listed here, it isn't me.

@@ -13,6 +13,7 @@ faq:
     a: "The Moon covers the middle of the Sun but looks slightly too small to hide it all, leaving a bright ring."
   - q: "Can I look at the ring without protection?"
     a: "No. An annular eclipse is never safe to view with bare eyes, even at its peak."
+published: false
 ---
 
 **On 6 February 2027, a "ring of fire" solar eclipse will cross parts of South America and West Africa.** It will **not** be visible from India.

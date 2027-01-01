@@ -4,6 +4,7 @@ description: "Gold was India's top trending Google search of 2026. The January r
 tags: [gold-rate, silver, money, trending]
 image: /assets/blog/gold-rate-2026-india-cover.jpg
 image_alt: "Gold rate in India in 2026"
+section: trending
 ---
 
 **"Gold rate today" was India's number one trending Google search in 2026.** Gold hit a record of about **₹1.75 lakh per 10 grams** in January, then fell. On **22 December 2026**, 24K gold was around **₹1.28 lakh per 10 grams**.
@@ -28,7 +29,7 @@ From the January record to 20 November, the IBJA rate fell about **29%**. The tw
 - **The world price**, set in US dollars.
 - **The rupee.** A weaker rupee makes imported gold costlier.
 - **Import duty.** It's been reported at 15% since May 2026.
-- **Interest rates.** Gold pays no interest, so higher rates can make deposits look better. The RBI [raised rates in December](/blog/rbi-repo-rate-hike-home-loan-emi/).
+- **Interest rates.** Gold pays no interest, so higher rates can make deposits look better. The RBI raised rates in December.
 
 ## Why your jeweller's bill is higher than the rate
 

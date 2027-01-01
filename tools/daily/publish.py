@@ -12,7 +12,7 @@ SITE = "https://www.abhayprajapati.in"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 DAY = datetime.datetime.now(IST).date().isoformat()  # the site runs on India time
 CLOUD = os.environ.get("CLAUDE_CODE_REMOTE") == "true"  # cloud run: fresh checkout, its own GitHub access
-LIMIT = 20
+LIMIT = 1  # posts a day. Many short posts at once led AdSense to reject the site for "low value content"
 
 
 def git(*a, ok=True):

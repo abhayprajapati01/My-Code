@@ -13,6 +13,7 @@ faq:
   - q: "What is first-footing?"
     a: "A Scottish custom where the first visitor after midnight is said to bring the year's luck."
 image: /assets/blog/new-year-traditions-around-the-world-cover.jpg
+published: false
 ---
 
 **New Year traditions around the world are mostly about two wishes: good luck and a fresh start.** People act them out with food, visitors, noise and sometimes a suitcase.

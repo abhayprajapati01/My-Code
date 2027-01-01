@@ -4,6 +4,7 @@ description: "A 12-week Python roadmap for beginners in 2027: setup, basics, pro
 tags: [python, programming, roadmap, students, trending]
 image: /assets/blog/python-roadmap-2027-cover.jpg
 image_alt: "Python roadmap for beginners 2027"
+section: career
 ---
 
 "**Python programming tutorial**" was India's top trending **new interest** on Google in 2026. If you want to start, here's a 12-week order to learn things in. An hour a day is enough.

@@ -12,6 +12,7 @@ faq:
     a: "Apple says to use iPhones where it's between 0 and 35°C. Most phones are similar."
   - q: "Do cooling apps work?"
     a: "No. An app can't cool hardware. At best, it closes other apps."
+published: false
 ---
 
 A hot phone is telling you something. It's usually harmless, sometimes a bad app, and now and then a failing battery. Whatever the cause, **don't put it in the fridge or freezer**. The sudden cold can cause moisture inside the phone and damage it.

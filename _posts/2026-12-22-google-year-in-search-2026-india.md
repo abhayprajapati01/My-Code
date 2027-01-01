@@ -4,6 +4,7 @@ description: "Google Year in Search 2026 India: top 10 trending searches, movies
 tags: [google, year-in-search, trending, india]
 image: /assets/blog/google-year-in-search-2026-india-cover.jpg
 image_alt: "Google Year in Search 2026 India list"
+section: trending
 ---
 
 Google released its **Year in Search 2026** for India on **9 December 2026**. **Gold rate today** came first, ahead of the IPL, and two AI assistants made the overall top 10.
@@ -15,12 +16,12 @@ These are **trending** searches: the ones that grew most compared with last year
 | Rank | Search | Why people searched |
 |---|---|---|
 | 1 | Gold rate today | [Prices hit a record in January, then fell](/blog/gold-rate-2026-india/) |
-| 2 | Indian Premier League | [RCB won IPL 2026](/blog/ipl-2026-recap/) |
+| 2 | Indian Premier League | RCB won IPL 2026 |
 | 3 | Women's Premier League | RCB beat Delhi Capitals in the final |
-| 4 | FIFA World Cup | [Spain beat Argentina 1-0](/blog/fifa-world-cup-2026-recap/) |
+| 4 | FIFA World Cup | Spain beat Argentina 1-0 |
 | 5 | NPCI | [New UPI and payment rules](/blog/upi-rules-2026/) |
 | 6 | Silver rate today | Prices moved sharply, like gold |
-| 7 | T20 World Cup | [India won at home](/blog/t20-world-cup-2026-recap/) |
+| 7 | T20 World Cup | India won at home |
 | 8 | 67 | [The "six seven" meme](/blog/67-meaning-six-seven-meme/) |
 | 9 | Google Gemini | [Google's AI assistant](/blog/google-gemini-2026-india/) |
 | 10 | Claude | [Anthropic's AI assistant](/blog/claude-ai-india-2026/) |
@@ -44,11 +45,11 @@ ChatGPT isn't on the list. A tool can be hugely popular and still not trend, bec
 
 ## People
 
-**[Vaibhav Sooryavanshi](/blog/vaibhav-sooryavanshi-2026/)**, the 15-year-old batter, led the people list, which is mostly cricketers. England bowler **Lauren Bell** topped the women's list.
+**Vaibhav Sooryavanshi**, the 15-year-old batter, led the people list, which is mostly cricketers. England bowler **Lauren Bell** topped the women's list.
 
 ## Meanings, memes and slang
 
-- **Meanings:** 67, [delimitation](/blog/delimitation-meaning-india-2026/), [ragebait](/blog/ragebait-meaning/), Epstein Files, oligarch
+- **Meanings:** 67, delimitation, [ragebait](/blog/ragebait-meaning/), Epstein Files, oligarch
 - **Memes:** 67, Ravi Kishan, Varun Dhawan, Nihilist Penguin
 - **Slang:** larp (pretending to be something you're not), lmao, clock it (to notice and call something out)
 

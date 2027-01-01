@@ -14,6 +14,7 @@ faq:
     a: "No. It needs a PS5 or an Xbox Series X or S."
   - q: "What is the GTA 6 price in India?"
     a: "₹5,999 for the Standard Edition on console."
+section: tech
 ---
 
 GTA 6 launched on **19 November 2026** for **PS5 and Xbox Series X|S only**. Rockstar hasn't announced a PC version, a PC price or PC requirements.

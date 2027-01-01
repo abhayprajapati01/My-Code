@@ -13,6 +13,7 @@ faq:
   - q: "How many teams play?"
     a: "32 teams, in eight groups of four."
 image: /assets/blog/fifa-womens-world-cup-2027-brazil-cover.jpg
+published: false
 ---
 
 **The FIFA Women's World Cup 2027 will be played in Brazil from 24 June to 25 July 2027.** It is the 10th edition and the first Women's World Cup held in South America.

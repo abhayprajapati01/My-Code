@@ -13,6 +13,7 @@ faq:
   - q: "Are microdrama apps free?"
     a: "Often the first episodes are free, then you pay with coins or a subscription."
 image: /assets/blog/microdrama-meaning-cover.jpg
+published: false
 ---
 
 **A microdrama is a scripted series told in very short episodes, filmed upright for phone screens.** An episode usually runs **about one to three minutes** and ends on a cliffhanger.

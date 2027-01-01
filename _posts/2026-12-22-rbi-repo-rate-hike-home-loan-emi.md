@@ -4,6 +4,7 @@ description: "RBI raised the repo rate by 0.50% to 6% in December 2026. EMI tabl
 tags: [rbi, repo-rate, home-loan, emi, trending]
 image: /assets/blog/rbi-repo-rate-hike-home-loan-emi-cover.jpg
 image_alt: "RBI repo rate 6 percent and home loan EMI"
+published: false
 ---
 
 The **RBI raised the repo rate from 5.50% to 6.00%** at its **2 to 4 December 2026** meeting. If your bank passes on the full increase, the EMI on a **₹50 lakh, 20-year** loan goes up by about **₹1,569 a month**.

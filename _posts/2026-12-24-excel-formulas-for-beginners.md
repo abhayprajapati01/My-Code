@@ -12,6 +12,7 @@ faq:
     a: "These ten, yes. Practise on your own expenses, not on a sample file."
   - q: "Is Google Sheets enough?"
     a: "For learning, yes. It's free."
+published: false
 ---
 
 You don't need 400 functions. These ten handle most of what an office will ask from you, and they work in **Google Sheets** too.
